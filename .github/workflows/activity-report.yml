@@ -1,0 +1,17 @@
+name: Activity Report
+on:
+  workflow_dispatch: 
+
+permissions:
+  issues: write
+  
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: wow-actions/activity-report@v1.1.2
+        with:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          publish_top_liked_issues: 0
+          publish_top_hot_issues: 0
+          add_labels: 'activity'
