@@ -1,6 +1,7 @@
 name: Activity Report
 on:
-  workflow_dispatch: 
+  schedule:
+    - cron: 0 8 * * *
 
 permissions:
   issues: write
@@ -12,6 +13,3 @@ jobs:
       - uses: wow-actions/activity-report@v1.1.2
         with:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          publish_top_liked_issues: 0
-          publish_top_hot_issues: 0
-          add_labels: 'activity'
