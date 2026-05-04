@@ -19,7 +19,10 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       title: 'FoodSaver',
-      home: const CounterScreen(),
+      theme: ThemeData(
+        useMaterial3: true,
+      ),
+      home: const MainScreen(),
     );
   }
 }

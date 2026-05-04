@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 
 class MainScreenViewModel extends ChangeNotifier {
-  int _counter = 0;
 
-  int get counter => _counter;
+  int _foodInDataBaseCounter = 0;
+  int get foodInDataBaseCounter => _foodInDataBaseCounter;
 
   void incrementCounter() {
-    _counter++;
+    _foodInDataBaseCounter++;
     notifyListeners();
   }
 }
