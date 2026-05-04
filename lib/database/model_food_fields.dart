@@ -1,0 +1,14 @@
+class FoodFields {
+  static const String tableName = 'food';
+
+  static const String id = 'id';
+  static const String name = 'food_name';
+  static const String description = 'food_desc';
+  static const String img = 'food_img';
+  static const String dateAdded = 'date_added';
+  static const String dateExpiration = 'date_expiration';
+
+  static const String typeInt = 'INTEGER NOT NULL';
+  static const String typeText = 'TEXT NOT NULL';
+  static const String typeId = 'INTEGER PRIMARY KEY AUTOINCREMENT';
+}
