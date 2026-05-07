@@ -3,9 +3,9 @@ import 'package:flutter/material.dart';
 import 'package:foodsaver/database/database.dart';
 import 'package:foodsaver/database/model_food.dart';
 
-class FoodScreenViewModel extends ChangeNotifier {
+class FoodViewModel extends ChangeNotifier {
 
-  FoodScreenViewModel() {
+  FoodViewModel() {
     _initAndLoadFoods();
   }
 
@@ -46,7 +46,24 @@ class FoodScreenViewModel extends ChangeNotifier {
     final existingFood = await _db.retrieveFood();
     final existingIds = existingFood.map((e) => e.id).toList();
 
-    final seedFood = <Food>[];
+    final seedFood = <Food>[
+      Food(
+        id: 0,
+        name: "Pomidor",
+        description: "Malinowy",
+        img: 'https://cebule-kwiatowe.pl/files/fotom-5981/pomidor-malinowy-ber-1.jpg?ts=1674833046',
+        dateAdded: DateTime.now().subtract(const Duration(days: 1)),
+        dateExpiration: DateTime.now().add(const Duration(days: 10)),
+      ),
+      Food(
+        id: 1,
+        name: "Kiełki słonecznika jajajajajajajjajaaj",
+        description: "Trzeba zjesc co sie bedzie marnowac",
+        img: 'https://wegepedia.pl/wp-content/uploads/2025/03/kielki-slonecznika-jak-hodowac-uprawiac.jpg',
+        dateAdded: DateTime.now().subtract(const Duration(days: 10)),
+        dateExpiration: DateTime.now().add(const Duration(days: 2)),
+      )
+    ];
 
     final missingFood = seedFood.where((e) => !existingIds.contains(e.id)).toList();
 

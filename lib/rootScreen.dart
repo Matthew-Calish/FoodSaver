@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
-import 'foodScreen/food_screen.dart';
+import 'food/food_screen.dart';
+import 'recipes/recipesScreen.dart';
 
 class RootScreen extends StatefulWidget {
   const RootScreen({super.key});
@@ -13,6 +14,7 @@ class _RootScreenState extends State<RootScreen> {
 
   final List<Widget> _screens = const [
     FoodScreen(),
+    RecipesScreen(),
   ];
 
   @override
@@ -42,17 +44,25 @@ class _RootScreenState extends State<RootScreen> {
       child: BottomNavigationBar(
         backgroundColor: Colors.transparent,
         elevation: 0,
-
         selectedItemColor: Colors.white,
         unselectedItemColor: Colors.white70,
 
+        currentIndex: _currentIndex,
+        onTap: (index) {
+          setState(() {
+            _currentIndex = index;
+          });
+        },
+
         items: const <BottomNavigationBarItem>[
           BottomNavigationBarItem(
-            icon: Icon(Icons.home),
+            icon: Icon(Icons.home_outlined),
+            activeIcon: Icon(Icons.home),
             label: 'Spiżarnia',
           ),
           BottomNavigationBarItem(
-            icon: Icon(Icons.receipt_long),
+            icon: Icon(Icons.menu_book_outlined),
+            activeIcon: Icon(Icons.menu_book),
             label: 'Przepisy',
           ),
         ],

@@ -19,7 +19,7 @@ class DataBase {
     }
 
     String databasePath = await getDatabasesPath();
-    final path = '$databasePath/food.db';
+    final path = '$databasePath/food_db.db';
 
     _database = await openDatabase(
       path,

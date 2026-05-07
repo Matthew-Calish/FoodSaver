@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import '../database/model_food.dart';
 import 'food_screen_viewmodel.dart';
 import 'foodItemCard.dart';
-import 'package:foodsaver/food/FoodItem.dart';
+import 'package:foodsaver/food_db/FoodItem.dart';
+import 'add&edit_food_screen.dart';
 
 class FoodScreen extends StatelessWidget {
   const FoodScreen({super.key});
@@ -11,7 +11,7 @@ class FoodScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
 
-    final viewModel = context.watch<FoodScreenViewModel>();
+    final viewModel = context.watch<FoodViewModel>();
 
     return Scaffold(
         appBar: AppBar(
@@ -35,8 +35,7 @@ class FoodScreen extends StatelessWidget {
 
         floatingActionButton: FloatingActionButton(
           onPressed: () {
-            // Tutaj w przyszłości np. Navigator.push do ekranu dodawania,
-            // a po powrocie np. viewModel.refreshData();
+            Navigator.push(context, MaterialPageRoute(builder: (context) => const AddEditFoodScreen()));
           },
           backgroundColor: Colors.green,
           child: const Icon(Icons.add, color: Colors.white),
@@ -45,7 +44,8 @@ class FoodScreen extends StatelessWidget {
   }
 
 
-  Widget _buildBody(FoodScreenViewModel viewModel) {
+  Widget _buildBody(FoodViewModel viewModel) {
+
     if (viewModel.isLoading) {
       return const Center(child: CircularProgressIndicator(color: Colors.green));
     }
@@ -73,6 +73,7 @@ class FoodScreen extends StatelessWidget {
       padding: const EdgeInsets.all(16),
       itemCount: viewModel.foods.length,
       itemBuilder: (BuildContext context, int index) {
+
         final food = viewModel.foods[index];
 
         return Padding(
@@ -89,10 +90,7 @@ class FoodScreen extends StatelessWidget {
               // Logika edycji
             },
             onDelete: () {
-              // Zobacz jak proste staje się usuwanie!
-              if (food.id != null) {
-                viewModel.deleteFood(food.id!);
-              }
+              viewModel.deleteFood(food.id);
             },
           ),
         );
