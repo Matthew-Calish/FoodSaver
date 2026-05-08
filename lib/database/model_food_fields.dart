@@ -1,5 +1,5 @@
 class FoodFields {
-  static const String tableName = 'food';
+  static const String tableName = 'food_db';
 
   static const String id = 'id';
   static const String name = 'food_name';

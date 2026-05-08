@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:foodsaver/food/FoodItem.dart';
+import 'package:foodsaver/food_db/FoodItem.dart';
 
 class FoodItemCard extends StatelessWidget {
 
@@ -100,62 +100,96 @@ class FoodItemCard extends StatelessWidget {
 
 
           Padding(
-            padding: const EdgeInsets.all(16.0),
-            child: Row(
-              // ZMIANA: Wyrównanie do dołu, by ilość dni przylegała do dolnej krawędzi
-              crossAxisAlignment: CrossAxisAlignment.end,
+            padding: const EdgeInsets.fromLTRB(16, 10, 16, 12),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                // Lewa strona: Tytuł, Opis i Data ważności
-                Expanded(
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Text(
-                        item.title,
-                        style: const TextStyle(
-                          fontSize: 25,
-                          fontWeight: FontWeight.bold,
-                        ),
-                      ),
-                      if (item.description != null && item.description!.isNotEmpty) ...[
-                        const SizedBox(height: 6),
-                        Text(
-                          item.description!,
-                          style: TextStyle(
-                            fontSize: 14,
-                            color: Colors.grey[600],
-                          ),
-                        ),
-                      ],
-                      const SizedBox(height: 8),
-
-                      Text(
-                        'Data ważności: ${item.formattedExpirationDate}',
-                        style: TextStyle(
-                          fontSize: 13,
-                          fontWeight: FontWeight.w600,
-                          color: Colors.grey[800],
-                        ),
-                      ),
-                    ],
-                  ),
-                ),
-
-                const SizedBox(width: 16),
 
 
                 Text(
-                  '${item.daysLeft} dni',
-                  style: TextStyle(
-                    fontSize: 22,
+                  item.title,
+                  style: const TextStyle(
+                    fontSize: 25,
+                    height: 1.2,
                     fontWeight: FontWeight.bold,
-                    height: 1.0,
-                    color: _getProgressColor(item.daysLeft),
                   ),
                 ),
+
+                const SizedBox(height: 6),
+
+                if (item.description != null && item.description!.isNotEmpty) ...[
+
+                  Text(
+                    item.description!,
+                    style: TextStyle(
+                      fontSize: 14,
+                      color: Colors.grey[600],
+                    ),
+                  ),
+                ],
+
+
+                const SizedBox(height: 8),
+
+
+                Column(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    // Wiersz 1: Etykiety (Nagłówki)
+                    Row(
+                      mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                      children: [
+                        Text(
+                          'TERMIN WAŻNOŚCI',
+                          style: TextStyle(
+                            fontSize: 13,
+                            fontWeight: FontWeight.w600,
+                            color: Colors.grey[500],
+                          ),
+                        ),
+                        Text(
+                          'POZOSTAŁO',
+                          style: TextStyle(
+                            fontSize: 13,
+                            fontWeight: FontWeight.w600,
+                            color: Colors.grey[500],
+                          ),
+                        ),
+                      ],
+                    ),
+                    const SizedBox(height: 2), // Opcjonalny odstęp między nagłówkiem a wartością
+                    // Wiersz 2: Wartości
+                    Row(
+                      mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                      crossAxisAlignment: CrossAxisAlignment.start, // Wyrównuje wartości do dolnej linii
+                      children: [
+                        Text(
+                          item.formattedExpirationDate,
+                          style: TextStyle(
+                            fontSize: 14,
+                            fontWeight: FontWeight.w600,
+                            height: 1.0,
+                            color: Colors.grey[800],
+                          ),
+                        ),
+                        Text(
+                          '${item.daysLeft} dni',
+                          style: TextStyle(
+                            fontSize: 22,
+                            fontWeight: FontWeight.bold,
+                            height: 1.0,
+                            color: _getProgressColor(item.daysLeft),
+                          ),
+                        ),
+                      ],
+                    ),
+                  ],
+                )
               ],
             ),
           ),
+
+
 
           LinearProgressIndicator(
             value: item.remainingLifePercentage,
