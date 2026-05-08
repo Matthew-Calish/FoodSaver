@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'food/food_screen_viewmodel.dart';
 import 'recipes/recipes_viewmodel.dart';
+import 'themes/mainTheme.dart';
 
 import 'rootScreen.dart';
 
@@ -29,10 +30,7 @@ class MyApp extends StatelessWidget {
 
     return MaterialApp(
       title: 'FoodSaver',
-      theme: ThemeData(
-        useMaterial3: true,
-        colorScheme: ColorScheme.fromSeed(seedColor: Colors.green),
-      ),
+      theme: AppTheme.mainTheme,
       home: const RootScreen(),
     );
   }

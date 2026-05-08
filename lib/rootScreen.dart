@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'food/food_screen.dart';
 import 'recipes/recipesScreen.dart';
+import 'common/widgets.dart';
 
 class RootScreen extends StatefulWidget {
   const RootScreen({super.key});
@@ -12,35 +13,33 @@ class RootScreen extends StatefulWidget {
 class _RootScreenState extends State<RootScreen> {
   int _currentIndex = 0;
 
-  final List<Widget> _screens = const [
-    FoodScreen(),
-    RecipesScreen(),
-  ];
+  final List<Widget> _screens = const [FoodScreen(), RecipesScreen()];
 
   @override
   Widget build(BuildContext context) {
-
     return Scaffold(
-      body: IndexedStack(
-        index: _currentIndex,
-        children: _screens,
+      appBar: AppBar(
+        title: const Text(
+          'FoodSaver',
+          style: TextStyle(
+            fontSize: 26,
+            fontWeight: FontWeight.w800,
+            color: Colors.white,
+          ),
+        ),
+        backgroundColor: Colors.transparent,
+        flexibleSpace: foodSaverGradientContainer(
+          borderRadius: 0,
+          child: Container() //bubel
+        )
       ),
-      bottomNavigationBar: _foodSaverBottomBar()
+      body: IndexedStack(index: _currentIndex, children: _screens),
+      bottomNavigationBar: _foodSaverBottomBar(),
     );
   }
 
-  Widget _foodSaverBottomBar(){
-    return Container(
-      decoration: const BoxDecoration(
-        gradient: LinearGradient(
-          colors: [
-            Color(0xFF66BB6A), // Jasny zielony
-            Color(0xFF2E7D32), // Ciemny zielony
-          ],
-          begin: Alignment.topLeft,
-          end: Alignment.bottomRight,
-        ),
-      ),
+  Widget _foodSaverBottomBar() {
+    return foodSaverGradientContainer(
       child: BottomNavigationBar(
         backgroundColor: Colors.transparent,
         elevation: 0,

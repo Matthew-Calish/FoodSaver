@@ -14,28 +14,42 @@ class FoodScreen extends StatelessWidget {
     final viewModel = context.watch<FoodViewModel>();
 
     return Scaffold(
-        appBar: AppBar(
-          title: const Text(
-            'FoodSaver',
-            style: TextStyle(fontSize: 26, fontWeight: FontWeight.w800, color: Colors.white),
-          ),
-          backgroundColor: Colors.transparent,
-          flexibleSpace: Container(
-            decoration: const BoxDecoration(
-              gradient: LinearGradient(
-                colors: [Color(0xFF66BB6A), Color(0xFF2E7D32)],
-                begin: Alignment.topLeft,
-                end: Alignment.bottomRight,
-              ),
-            ),
-          ),
-        ),
 
         body: _buildBody(viewModel),
 
         floatingActionButton: FloatingActionButton(
           onPressed: () {
-            Navigator.push(context, MaterialPageRoute(builder: (context) => const AddEditFoodScreen()));
+            Navigator.push(
+              context,
+                PageRouteBuilder(
+
+                  pageBuilder: (context, animation, secondaryAnimation) {
+                    return const AddEditFoodScreen();
+                  },
+
+                  transitionDuration: const Duration(milliseconds: 300),
+
+                  transitionsBuilder: (context, animation, secondaryAnimation, child) {
+                    const begin = Offset(1.0, 0.0);
+                    const end = Offset.zero;
+
+                    var curvedAnimation = CurvedAnimation(
+                      parent: animation,
+                      curve: Curves.easeOutCubic,
+                    );
+
+                    var slideTween = Tween(begin: begin, end: end);
+
+                    return FadeTransition(
+                      opacity: curvedAnimation,
+                      child: SlideTransition(
+                        position: slideTween.animate(curvedAnimation),
+                        child: child,
+                      ),
+                    );
+                  },
+                )
+            );
           },
           backgroundColor: Colors.green,
           child: const Icon(Icons.add, color: Colors.white),

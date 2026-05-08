@@ -12,23 +12,7 @@ class RecipesScreen extends StatelessWidget {
     final viewModel = context.watch<RecipesViewModel>();
 
     return Scaffold(
-        appBar: AppBar(
-          title: const Text(
-            'FoodSaver',
-            style: TextStyle(
-                fontSize: 26, fontWeight: FontWeight.w800, color: Colors.white),
-          ),
-          backgroundColor: Colors.transparent,
-          flexibleSpace: Container(
-            decoration: const BoxDecoration(
-              gradient: LinearGradient(
-                colors: [Color(0xFF66BB6A), Color(0xFF2E7D32)],
-                begin: Alignment.topLeft,
-                end: Alignment.bottomRight,
-              ),
-            ),
-          ),
-        ),
+
 
         body: _buildBody(viewModel),
     );
