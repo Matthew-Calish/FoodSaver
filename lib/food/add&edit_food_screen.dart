@@ -211,7 +211,11 @@ class _AddEditFoodScreen extends State<AddEditFoodScreen> {
           child: Text(
             'Brak wyników',
             textAlign: TextAlign.center,
-            style: TextStyle(color: Colors.grey, fontSize: 16),
+            style: TextStyle(
+                color: Colors.grey,
+                fontSize: 16,
+              fontWeight: FontWeight.w600
+            ),
           ),
         );
       },
@@ -262,7 +266,11 @@ class _AddEditFoodScreen extends State<AddEditFoodScreen> {
           children: [
             Text(
               label,
-              style: TextStyle(fontSize: 12, color: Colors.grey[600]),
+              style: TextStyle(
+                  fontSize: 12,
+                  color: Colors.grey[700],
+                  fontWeight: FontWeight.w600
+              ),
             ),
 
             const SizedBox(height: 4),
@@ -343,7 +351,7 @@ class _AddEditFoodScreen extends State<AddEditFoodScreen> {
                     'Zrób zdjęcie produktu',
                     style: TextStyle(
                       color: Colors.grey,
-                      fontWeight: FontWeight.w500,
+                      fontWeight: FontWeight.w700,
                     ),
                   ),
                 ],

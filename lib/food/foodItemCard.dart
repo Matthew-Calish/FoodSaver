@@ -55,7 +55,10 @@ class FoodItemCard extends StatelessWidget {
                     item.description!.isNotEmpty) ...[
                   Text(
                     item.description!,
-                    style: TextStyle(fontSize: 14, color: Colors.grey[600]),
+                    style: TextStyle(
+                        fontWeight: FontWeight.w600,
+                        fontSize: 14,
+                        color: Colors.grey[600]),
                   ),
                 ],
 
@@ -71,7 +74,7 @@ class FoodItemCard extends StatelessWidget {
                           'TERMIN WAŻNOŚCI',
                           style: TextStyle(
                             fontSize: 13,
-                            fontWeight: FontWeight.w600,
+                            fontWeight: FontWeight.w700,
                             color: Colors.grey[500],
                           ),
                         ),
@@ -79,7 +82,7 @@ class FoodItemCard extends StatelessWidget {
                           item.isExpired ? 'PO TERMINIE' : 'POZOSTAŁO',
                           style: TextStyle(
                             fontSize: 13,
-                            fontWeight: FontWeight.w600,
+                            fontWeight: FontWeight.w700,
                             color: Colors.grey[500],
                           ),
                         ),
