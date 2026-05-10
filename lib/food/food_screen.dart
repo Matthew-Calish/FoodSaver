@@ -84,7 +84,7 @@ class FoodScreen extends StatelessWidget {
     }
 
     return ListView.builder(
-      padding: const EdgeInsets.all(16),
+      padding: const EdgeInsets.fromLTRB(16, 20, 16, 80),
       itemCount: viewModel.foods.length,
       itemBuilder: (BuildContext context, int index) {
 
@@ -93,6 +93,7 @@ class FoodScreen extends StatelessWidget {
         return Padding(
           padding: const EdgeInsets.only(bottom: 10),
           child: FoodItemCard(
+            viewModel: viewModel,
             item: FoodItem(
               imageUrl: food.img,
               title: food.name,
@@ -110,5 +111,7 @@ class FoodScreen extends StatelessWidget {
         );
       },
     );
+    
+    
   }
 }

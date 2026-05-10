@@ -1,7 +1,13 @@
+import 'dart:ui';
+
 import 'package:flutter/material.dart';
 import 'package:foodsaver/food_db/FoodItem.dart';
+import 'dart:math' as math;
+
+import 'food_screen_viewmodel.dart';
 
 class FoodItemCard extends StatelessWidget {
+  final FoodViewModel viewModel;
 
   final FoodItem item;
 
@@ -9,103 +15,31 @@ class FoodItemCard extends StatelessWidget {
   final VoidCallback onDelete;
 
   const FoodItemCard({
-    Key? key,
+    super.key,
+    required this.viewModel,
     required this.item,
     required this.onEdit,
     required this.onDelete,
-  }) : super(key: key);
-
-  Color _getProgressColor(int daysLeft) {
-    if (daysLeft >= 5) {
-      double t = (daysLeft - 5) / 5.0;
-      return Color.lerp(Colors.yellow, Colors.green, t.clamp(0.0, 1.0)) ?? Colors.green;
-
-    } else if (daysLeft >= 3) {
-      double t = (daysLeft - 3) / 2.0;
-      return Color.lerp(Colors.orange, Colors.yellow, t.clamp(0.0, 1.0)) ?? Colors.yellow;
-
-    } else if (daysLeft > 0) {
-      double t = daysLeft / 3.0;
-      return Color.lerp(Colors.red, Colors.orange, t.clamp(0.0, 1.0)) ?? Colors.red;
-
-    } else {
-      return Colors.red.shade900;
-    }
-  }
+  });
 
   @override
   Widget build(BuildContext context) {
     return Card(
       elevation: 4,
-      shape: RoundedRectangleBorder(
-        borderRadius: BorderRadius.circular(16),
-      ),
+      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
 
       clipBehavior: Clip.antiAlias,
       child: Column(
         mainAxisSize: MainAxisSize.min,
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-
-          Stack(
-            fit: StackFit.passthrough,
-            children: [
-
-              Image.network(
-                item.imageUrl,
-                height: 130,
-                fit: BoxFit.cover,
-                errorBuilder: (context, error, stackTrace) => Container(
-                  height: 130,
-                  color: Colors.grey[200],
-                  child: const Icon(Icons.fastfood, size: 50, color: Colors.grey),
-                ),
-              ),
-
-              // Przyciski akcji nałożone na zdjęcie
-              Positioned(
-                top: 10,
-                right: 15,
-                child: Column(
-                  mainAxisSize: MainAxisSize.min,
-                  children: [
-                    // Przycisk edycji
-                    Material(
-                      type: MaterialType.circle,
-                      color: Colors.white,
-                      elevation: 2,
-                      child: IconButton(
-                        icon: const Icon(Icons.edit_outlined, color: Colors.blue, size: 20),
-                        onPressed: onEdit,
-                      ),
-                    ),
-
-                    const SizedBox(height: 10),
-
-                    Material(
-                      type: MaterialType.circle,
-                      color: Colors.white,
-                      elevation: 2,
-                      child: IconButton(
-                        icon: const Icon(Icons.delete_outline, color: Colors.red, size: 20),
-                        onPressed: onDelete,
-                      ),
-                    ),
-                  ],
-                ),
-              ),
-            ],
-          ),
-
-
+          _imageAndActionButtons(),
 
           Padding(
             padding: const EdgeInsets.fromLTRB(16, 10, 16, 12),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-
-
                 Text(
                   item.title,
                   style: const TextStyle(
@@ -117,25 +51,19 @@ class FoodItemCard extends StatelessWidget {
 
                 const SizedBox(height: 6),
 
-                if (item.description != null && item.description!.isNotEmpty) ...[
-
+                if (item.description != null &&
+                    item.description!.isNotEmpty) ...[
                   Text(
                     item.description!,
-                    style: TextStyle(
-                      fontSize: 14,
-                      color: Colors.grey[600],
-                    ),
+                    style: TextStyle(fontSize: 14, color: Colors.grey[600]),
                   ),
                 ],
 
-
                 const SizedBox(height: 8),
-
 
                 Column(
                   mainAxisSize: MainAxisSize.min,
                   children: [
-                    // Wiersz 1: Etykiety (Nagłówki)
                     Row(
                       mainAxisAlignment: MainAxisAlignment.spaceBetween,
                       children: [
@@ -148,7 +76,7 @@ class FoodItemCard extends StatelessWidget {
                           ),
                         ),
                         Text(
-                          'POZOSTAŁO',
+                          item.isExpired ? 'PO TERMINIE' : 'POZOSTAŁO',
                           style: TextStyle(
                             fontSize: 13,
                             fontWeight: FontWeight.w600,
@@ -157,11 +85,12 @@ class FoodItemCard extends StatelessWidget {
                         ),
                       ],
                     ),
-                    const SizedBox(height: 2), // Opcjonalny odstęp między nagłówkiem a wartością
-                    // Wiersz 2: Wartości
+
+                    const SizedBox(height: 2),
+
                     Row(
                       mainAxisAlignment: MainAxisAlignment.spaceBetween,
-                      crossAxisAlignment: CrossAxisAlignment.start, // Wyrównuje wartości do dolnej linii
+                      crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
                         Text(
                           item.formattedExpirationDate,
@@ -173,31 +102,165 @@ class FoodItemCard extends StatelessWidget {
                           ),
                         ),
                         Text(
-                          '${item.daysLeft} dni',
+                          '${item.daysLeft.abs()} dni',
                           style: TextStyle(
                             fontSize: 22,
                             fontWeight: FontWeight.bold,
                             height: 1.0,
-                            color: _getProgressColor(item.daysLeft),
+                            color: viewModel.getProgressColor(item.daysLeft),
                           ),
                         ),
                       ],
                     ),
                   ],
-                )
+                ),
               ],
             ),
           ),
 
-
-
           LinearProgressIndicator(
             value: item.remainingLifePercentage,
             backgroundColor: Colors.grey[300],
-            color: _getProgressColor(item.daysLeft),
+            color: viewModel.getProgressColor(item.daysLeft),
             minHeight: 10,
           ),
         ],
+      ),
+    );
+  }
+
+  Widget _imageAndActionButtons() {
+    return Stack(
+      fit: StackFit.passthrough,
+      children: [
+        Image.network(
+          item.imageUrl,
+          height: 130,
+          color: item.isExpired ? Colors.black : null,
+          colorBlendMode: item.isExpired
+              ? BlendMode.saturation
+              : BlendMode.color,
+          fit: BoxFit.cover,
+          errorBuilder: (context, error, stackTrace) => Container(
+            height: 130,
+            color: Colors.grey[200],
+            child: const Icon(Icons.fastfood, size: 50, color: Colors.grey),
+          ),
+        ),
+
+        if (item.isExpired) _expirationStamp(),
+
+        _actionButtons(),
+      ],
+    );
+  }
+
+  Widget _actionButtons() {
+    return Positioned(
+      top: 10,
+      right: 15,
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          // Przycisk edycji
+          Material(
+            type: MaterialType.circle,
+            color: Colors.white,
+            elevation: 2,
+            child: IconButton(
+              icon: const Icon(
+                Icons.edit_outlined,
+                color: Colors.blue,
+                size: 20,
+              ),
+              onPressed: onEdit,
+            ),
+          ),
+
+          const SizedBox(height: 10),
+
+          Material(
+            type: MaterialType.circle,
+            color: Colors.white,
+            elevation: 2,
+            child: IconButton(
+              icon: const Icon(
+                Icons.delete_outline,
+                color: Colors.red,
+                size: 20,
+              ),
+              onPressed: onDelete,
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
+  Widget _expirationStamp() {
+    return Positioned.fill(
+      child: Container(
+        color: Colors.black.withOpacity(0.4),
+        child: Center(
+          child: Transform.rotate(
+            angle: -math.pi / 20,
+            child: Stack(
+              clipBehavior: Clip.none,
+              children: [
+                //Cień ramki
+                Positioned(
+                  top: 2,
+                  left: 2,
+                  bottom: -2,
+                  right: -2,
+                  child: ImageFiltered(
+                    imageFilter: ImageFilter.blur(
+                      sigmaX: 1.0,
+                      sigmaY: 1.0,
+                    ),
+                    child: Container(
+                      decoration: BoxDecoration(
+                        border: Border.all(
+                          color: Colors.black87,
+                          width: 3,
+                        ),
+                        borderRadius: BorderRadius.circular(8),
+                      ),
+                    ),
+                  ),
+                ),
+
+                Container(
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 12,
+                    vertical: 6,
+                  ),
+                  decoration: BoxDecoration(
+                    border: Border.all(color: Colors.redAccent, width: 3),
+                    borderRadius: BorderRadius.circular(8),
+                  ),
+                  child: const Text(
+                    "PO TERMINIE\nWAŻNOŚCI",
+                    textAlign: TextAlign.center,
+                    style: TextStyle(
+                      color: Colors.redAccent,
+                      fontSize: 19,
+                      fontWeight: FontWeight.w900,
+                      letterSpacing: 1.6,
+                      shadows: [
+                        Shadow(
+                          color: Colors.black87,
+                          offset: Offset(2, 2),
+                          blurRadius: 2,
+                        ),
+                      ],
+                    ),
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ),
       ),
     );
   }

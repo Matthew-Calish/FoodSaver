@@ -62,6 +62,14 @@ class FoodViewModel extends ChangeNotifier {
         img: 'https://wegepedia.pl/wp-content/uploads/2025/03/kielki-slonecznika-jak-hodowac-uprawiac.jpg',
         dateAdded: DateTime.now().subtract(const Duration(days: 10)),
         dateExpiration: DateTime.now().add(const Duration(days: 2)),
+      ),
+      Food(
+        id: 2,
+        name: "Marchew",
+        description: "Dobra na oczy",
+        img: 'https://az.przepisy.pl/www-przepisy-pl/www.przepisy.pl/przepisy3ii/img/variants/1280x0/marchewka253216.jpg',
+        dateAdded: DateTime.now().subtract(const Duration(days: 10)),
+        dateExpiration: DateTime.now().subtract(const Duration(days: 2)),
       )
     ];
 
@@ -69,6 +77,24 @@ class FoodViewModel extends ChangeNotifier {
 
     if (missingFood.isNotEmpty) {
       await _db.insertFood(missingFood);
+    }
+  }
+
+  Color getProgressColor(int daysLeft) {
+    if (daysLeft >= 5) {
+      double t = (daysLeft - 5) / 5.0;
+      return Color.lerp(Colors.yellow, Colors.green, t.clamp(0.0, 1.0)) ?? Colors.green;
+
+    } else if (daysLeft >= 3) {
+      double t = (daysLeft - 3) / 2.0;
+      return Color.lerp(Colors.orange, Colors.yellow, t.clamp(0.0, 1.0)) ?? Colors.yellow;
+
+    } else if (daysLeft > 0) {
+      double t = daysLeft / 3.0;
+      return Color.lerp(Colors.red, Colors.orange, t.clamp(0.0, 1.0)) ?? Colors.red;
+
+    } else {
+      return Colors.red.shade900;
     }
   }
 
