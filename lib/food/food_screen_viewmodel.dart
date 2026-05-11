@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/material.dart';
 import 'package:foodsaver/database/database.dart';
 import 'package:foodsaver/database/model_food.dart';
+import 'package:foodsaver/common/categories.dart';
 
 class FoodViewModel extends ChangeNotifier {
 
@@ -97,6 +98,13 @@ class FoodViewModel extends ChangeNotifier {
       return Colors.red.shade900;
     }
   }
+
+  String getCategoryImage(String category) {
+    final foodName = category.toLowerCase().replaceAll(' ', '_');
+    return "sa";
+  }
+
+  List<Category> get availableCategories => categories;
 
   @override
   void dispose() {
