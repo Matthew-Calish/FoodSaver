@@ -1,4 +1,7 @@
 import 'dart:math';
+import 'dart:ui';
+
+import 'package:flutter/material.dart';
 
 class FoodItem {
   final String imageUrl;
@@ -23,12 +26,15 @@ class FoodItem {
     return expiration.difference(today).inDays;
   }
 
+  bool get isExpired {
+    return daysLeft < 0;
+  }
+
   String get formattedExpirationDate {
     final day = expirationDate.day.toString().padLeft(2, '0');
     final month = expirationDate.month.toString().padLeft(2, '0');
     return "$day.$month.${expirationDate.year}";
   }
-
 
   double get remainingLifePercentage {
 
@@ -43,5 +49,6 @@ class FoodItem {
     double percentage = daysLeft / totalDays;
     return percentage.clamp(0.0, 1.0);
   }
+
 }
 

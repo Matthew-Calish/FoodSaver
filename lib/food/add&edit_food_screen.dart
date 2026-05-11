@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_typeahead/flutter_typeahead.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:intl/intl.dart';
+import '../common/categories.dart';
 import 'food_screen_viewmodel.dart';
 import 'package:provider/provider.dart';
 import '../common/widgets.dart';
@@ -27,25 +28,20 @@ class _AddEditFoodScreen extends State<AddEditFoodScreen> {
   final _descriptionController = TextEditingController();
   final _categoryController = TextEditingController();
 
-  String? _selectedCategory;
+  Category? _selectedCategory;
+
   DateTime _purchaseDate = DateTime.now();
   DateTime? _expirationDate;
   bool _expirationDateIsFirstTime = true;
-  File? _imageFile;
 
-  final List<String> _categories = [
-    'Nabiał',
-    'Mięso',
-    'Warzywa',
-    'Owoce',
-    'Pieczywo',
-    'Napoje',
-    'Słodycze',
-    'Inne',
-  ];
+  File? _imageFile;
+  String? _imageAsset;
 
   @override
   Widget build(BuildContext context) {
+
+    final viewModel = context.watch<FoodViewModel>();
+
     return Scaffold(
       appBar: _buildAppBar(),
       body: GestureDetector(
@@ -83,7 +79,7 @@ class _AddEditFoodScreen extends State<AddEditFoodScreen> {
 
                     const SizedBox(height: 20),
 
-                    _categorySelector(),
+                    _categorySelector(viewModel),
 
                     const SizedBox(height: 20),
 
@@ -178,7 +174,7 @@ class _AddEditFoodScreen extends State<AddEditFoodScreen> {
     );
   }
 
-  Widget _categorySelector() {
+  Widget _categorySelector(FoodViewModel viewModel) {
     return TypeAheadField<String>(
       direction: VerticalDirection.up,
       // autoFlipDirection: true,
@@ -211,19 +207,17 @@ class _AddEditFoodScreen extends State<AddEditFoodScreen> {
           child: Text(
             'Brak wyników',
             textAlign: TextAlign.center,
-            style: TextStyle(color: Colors.grey, fontSize: 16),
+            style: TextStyle(
+              color: Colors.grey,
+              fontSize: 16,
+              fontWeight: FontWeight.w600,
+            ),
           ),
         );
       },
 
-      // transitionBuilder: (context, animation, child) {
-      //   return FadeTransition(
-      //     opacity: animation,
-      //     child: child,
-      //   );
-      // },
       suggestionsCallback: (pattern) {
-        return _categories
+        return viewModel.availableCategories.map((e) => e.name)
             .where((c) => c.toLowerCase().contains(pattern.toLowerCase()))
             .take(10)
             .toList();
@@ -231,8 +225,10 @@ class _AddEditFoodScreen extends State<AddEditFoodScreen> {
 
       onSelected: (String suggestion) {
         setState(() {
-          _selectedCategory = suggestion;
+          _selectedCategory = viewModel.availableCategories.firstWhere((s) => s.name == suggestion);
+          _imageAsset = _selectedCategory?.assetPath;
         });
+
 
         _categoryController.text = suggestion;
         FocusManager.instance.primaryFocus?.unfocus();
@@ -262,7 +258,11 @@ class _AddEditFoodScreen extends State<AddEditFoodScreen> {
           children: [
             Text(
               label,
-              style: TextStyle(fontSize: 12, color: Colors.grey[600]),
+              style: TextStyle(
+                fontSize: 12,
+                color: Colors.grey[700],
+                fontWeight: FontWeight.w600,
+              ),
             ),
 
             const SizedBox(height: 4),
@@ -317,10 +317,16 @@ class _AddEditFoodScreen extends State<AddEditFoodScreen> {
   }
 
   Widget _buildImagePicker() {
+    final state = (
+      hasImage: _imageFile != null,
+      hasCategory: _selectedCategory != null && _imageAsset != null && _imageAsset!.isNotEmpty,
+    );
+
     return GestureDetector(
       onTap: _takePicture,
       child: Container(
         height: 180,
+        // width: double.infinity,
         decoration: BoxDecoration(
           color: Colors.grey[200],
           borderRadius: BorderRadius.circular(16),
@@ -329,25 +335,63 @@ class _AddEditFoodScreen extends State<AddEditFoodScreen> {
             style: BorderStyle.solid,
           ),
         ),
-        child: _imageFile != null
-            ? ClipRRect(
-                borderRadius: BorderRadius.circular(16),
-                child: Image.file(_imageFile!, fit: BoxFit.cover),
-              )
-            : const Column(
-                mainAxisAlignment: MainAxisAlignment.center,
-                children: [
-                  Icon(Icons.camera_alt_outlined, size: 48, color: Colors.grey),
-                  SizedBox(height: 8),
-                  Text(
-                    'Zrób zdjęcie produktu',
-                    style: TextStyle(
-                      color: Colors.grey,
-                      fontWeight: FontWeight.w500,
+        child: ClipRRect(
+          borderRadius: BorderRadius.circular(15),
+          child: switch (state) {
+            (hasImage: true, hasCategory: _) => Stack(
+              fit: StackFit.expand,
+              children: [
+
+                Image.file(_imageFile!, fit: BoxFit.cover),
+
+                Container(
+                  color: Colors.black.withOpacity(0.2),
+                  child: const Center(
+                    child: Icon(
+                      Icons.edit,
+                      color: Colors.white70,
+                      size: 40,
                     ),
                   ),
-                ],
-              ),
+                ),
+              ],
+            ),
+
+            (hasImage: false, hasCategory: true) => Stack(
+              fit: StackFit.expand,
+              children: [
+
+                Image.asset(_imageAsset!, fit: BoxFit.cover),
+
+                Container(
+                  color: Colors.black.withOpacity(0.2),
+                  child: const Center(
+                    child: Icon(
+                      Icons.edit,
+                      color: Colors.white70,
+                      size: 40,
+                    ),
+                  ),
+                ),
+              ],
+            ),
+
+            _ => const Column(
+              mainAxisAlignment: MainAxisAlignment.center,
+              children: [
+                Icon(Icons.camera_alt_outlined, size: 48, color: Colors.grey),
+                SizedBox(height: 8),
+                Text(
+                  'Zrób zdjęcie produktu',
+                  style: TextStyle(
+                    color: Colors.grey,
+                    fontWeight: FontWeight.w700,
+                  ),
+                ),
+              ]
+            )
+          },
+        ),
       ),
     );
   }

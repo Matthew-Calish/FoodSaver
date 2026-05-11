@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:google_fonts/google_fonts.dart';
 import 'food/food_screen.dart';
 import 'recipes/recipesScreen.dart';
 import 'common/widgets.dart';
@@ -19,11 +20,12 @@ class _RootScreenState extends State<RootScreen> {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text(
+        centerTitle: true,
+        title: Text(
           'FoodSaver',
           style: TextStyle(
             fontSize: 26,
-            fontWeight: FontWeight.w800,
+            fontWeight: FontWeight.w700,
             color: Colors.white,
           ),
         ),
@@ -41,10 +43,6 @@ class _RootScreenState extends State<RootScreen> {
   Widget _foodSaverBottomBar() {
     return foodSaverGradientContainer(
       child: BottomNavigationBar(
-        backgroundColor: Colors.transparent,
-        elevation: 0,
-        selectedItemColor: Colors.white,
-        unselectedItemColor: Colors.white70,
 
         currentIndex: _currentIndex,
         onTap: (index) {
@@ -55,13 +53,25 @@ class _RootScreenState extends State<RootScreen> {
 
         items: const <BottomNavigationBarItem>[
           BottomNavigationBarItem(
-            icon: Icon(Icons.home_outlined),
-            activeIcon: Icon(Icons.home),
+            icon: Padding(
+              padding: EdgeInsets.only(top: 8.0),
+              child: Icon(Icons.home_outlined),
+            ),
+            activeIcon: Padding(
+              padding: EdgeInsets.only(top: 8.0),
+              child: Icon(Icons.home),
+            ),
             label: 'Spiżarnia',
           ),
           BottomNavigationBarItem(
-            icon: Icon(Icons.menu_book_outlined),
-            activeIcon: Icon(Icons.menu_book),
+            icon: Padding(
+              padding: EdgeInsets.only(top: 8.0),
+              child: Icon(Icons.menu_book_outlined),
+            ),
+            activeIcon: Padding(
+              padding: EdgeInsets.only(top: 8.0),
+              child: Icon(Icons.menu_book),
+            ),
             label: 'Przepisy',
           ),
         ],
