@@ -46,6 +46,12 @@ class FoodViewModel extends ChangeNotifier {
     notifyListeners();
   }
 
+  Future<void> addOrUpdateFood(FoodItem food) async {
+    await _db.insertFood(food);
+    _foods = await _db.retrieveFood();
+    notifyListeners();
+  }
+
   Future<void> _seedFoodIfNeeded() async {
     final existingFood = await _db.retrieveFood();
     final existingIds = existingFood.map((e) => e.id).toList();
@@ -80,7 +86,9 @@ class FoodViewModel extends ChangeNotifier {
     final missingFood = seedFood.where((e) => !existingIds.contains(e.id)).toList();
 
     if (missingFood.isNotEmpty) {
-      await _db.insertFood(missingFood);
+      for (final food in missingFood) {
+        await _db.insertFood(food);
+      }
     }
   }
 

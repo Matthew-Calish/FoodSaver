@@ -79,7 +79,7 @@ class FoodScreen extends StatelessWidget {
                 // Logika edycji
               },
               onDelete: () {
-                viewModel.deleteFood(foodItem.id);
+                viewModel.deleteFood(foodItem.id!);
               },
             ),
           );

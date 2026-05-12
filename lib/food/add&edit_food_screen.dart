@@ -6,6 +6,7 @@ import 'package:flutter_typeahead/flutter_typeahead.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:intl/intl.dart';
 import '../common/categories.dart';
+import '../database/food_item.dart';
 import 'food_screen_viewmodel.dart';
 import 'package:provider/provider.dart';
 import '../common/widgets.dart';
@@ -94,74 +95,11 @@ class _AddEditFoodScreen extends State<AddEditFoodScreen> {
 
                     const SizedBox(height: 24),
 
-                    // Sekcja Dat
-                    Row(
-                      children: [
-                        Expanded(
-                          child: _buildDateSelector(
-                            label: 'Data zakupu',
-                            date: _purchaseDate,
-                            icon: Icons.shopping_cart_outlined,
-                            onTap: () => {
-                              FocusManager.instance.primaryFocus?.unfocus(),
-                              _selectDate(context, false),
-                            },
-                          ),
-                        ),
-
-                        const SizedBox(width: 16),
-
-                        Expanded(
-                          child: _buildDateSelector(
-                            label: 'Termin ważności',
-                            date: _expirationDate,
-                            icon: Icons.event_busy_outlined,
-                            isError:
-                                _expirationDate == null &&
-                                !_expirationDateIsFirstTime,
-                            onTap: () => {
-                              FocusManager.instance.primaryFocus?.unfocus(),
-                              _selectDate(context, true),
-                            },
-                          ),
-                        ),
-                      ],
-                    ),
+                    _dateSelectorsRow(),
 
                     const SizedBox(height: 32),
 
-                    foodSaverGradientContainer(
-                      borderRadius: 12,
-                      child: FilledButton.icon(
-                        onPressed: () {
-                          if (_formKey.currentState!.validate() &&
-                              _expirationDate != null) {
-                            // viewModel.addFood(name, desc, category, date...);
-
-                            ScaffoldMessenger.of(context).showSnackBar(
-                              const SnackBar(content: Text('Dodano produkt!')),
-                            );
-                            Navigator.pop(context);
-                          } else if (_expirationDate == null) {
-                            setState(() {
-                              _expirationDateIsFirstTime = false;
-                            });
-                          }
-                        },
-                        icon: const Icon(Icons.save),
-                        label: const Text(
-                          'Zapisz',
-                          style: TextStyle(fontSize: 16),
-                        ),
-                        style: FilledButton.styleFrom(
-                          backgroundColor: Colors.transparent,
-                          padding: const EdgeInsets.symmetric(vertical: 16),
-                          shape: RoundedRectangleBorder(
-                            borderRadius: BorderRadius.circular(12),
-                          ),
-                        ),
-                      ),
-                    ),
+                    _saveButton(viewModel),
 
                     const SizedBox(height: 20),
                   ],
@@ -233,6 +171,41 @@ class _AddEditFoodScreen extends State<AddEditFoodScreen> {
         _categoryController.text = suggestion;
         FocusManager.instance.primaryFocus?.unfocus();
       },
+    );
+  }
+
+  Widget _dateSelectorsRow(){
+    return Row(
+      children: [
+        Expanded(
+          child: _buildDateSelector(
+            label: 'Data zakupu',
+            date: _purchaseDate,
+            icon: Icons.shopping_cart_outlined,
+            onTap: () => {
+              FocusManager.instance.primaryFocus?.unfocus(),
+              _selectDate(context, false),
+            },
+          ),
+        ),
+
+        const SizedBox(width: 16),
+
+        Expanded(
+          child: _buildDateSelector(
+            label: 'Termin ważności',
+            date: _expirationDate,
+            icon: Icons.event_busy_outlined,
+            isError:
+            _expirationDate == null &&
+                !_expirationDateIsFirstTime,
+            onTap: () => {
+              FocusManager.instance.primaryFocus?.unfocus(),
+              _selectDate(context, true),
+            },
+          ),
+        ),
+      ],
     );
   }
 
@@ -404,6 +377,52 @@ class _AddEditFoodScreen extends State<AddEditFoodScreen> {
         _imageFile = File(pickedFile.path);
       });
     }
+  }
+
+  Widget _saveButton(FoodViewModel viewModel){
+    return foodSaverGradientContainer(
+      borderRadius: 12,
+      child: FilledButton.icon(
+        onPressed: () {
+          if (_formKey.currentState!.validate() &&
+              _expirationDate != null) {
+
+            viewModel.addOrUpdateFood(
+              FoodItem(
+                name: _nameController.text,
+                description: _descriptionController.text,
+                imageUrl: '',
+                dateAdded: _purchaseDate,
+                expirationDate: _expirationDate!,
+              )
+            );
+
+            ScaffoldMessenger.of(context).showSnackBar(
+              const SnackBar(content: Text('Dodano produkt!')),
+            );
+
+            Navigator.pop(context);
+
+          } else if (_expirationDate == null) {
+            setState(() {
+              _expirationDateIsFirstTime = false;
+            });
+          }
+        },
+        icon: const Icon(Icons.save),
+        label: const Text(
+          'Zapisz',
+          style: TextStyle(fontSize: 16),
+        ),
+        style: FilledButton.styleFrom(
+          backgroundColor: Colors.transparent,
+          padding: const EdgeInsets.symmetric(vertical: 16),
+          shape: RoundedRectangleBorder(
+            borderRadius: BorderRadius.circular(12),
+          ),
+        ),
+      ),
+    );
   }
 
   PreferredSizeWidget? _buildAppBar() {

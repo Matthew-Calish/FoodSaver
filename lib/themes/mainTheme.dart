@@ -134,8 +134,9 @@ class AppTheme {
     return SnackBarThemeData(
       backgroundColor: colorScheme.primary,
       contentTextStyle: TextStyle(
+        fontFamily: 'Quicksand',
           fontSize: 18,
-          fontWeight: FontWeight(800),
+          fontWeight: FontWeight.w700,
           color: colorScheme.onPrimary
       ),
     );

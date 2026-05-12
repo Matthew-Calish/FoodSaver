@@ -6,7 +6,7 @@ import 'package:flutter/material.dart';
 import 'package:foodsaver/database/food_fields.dart';
 
 class FoodItem {
-  late final int id;
+  final int? id;
   final String imageUrl;
   final String name;
   final String? description;
@@ -14,7 +14,7 @@ class FoodItem {
   final DateTime expirationDate;
 
   FoodItem({
-    required this.id,
+    this.id,
     required this.imageUrl,
     required this.name,
     this.description,
@@ -63,15 +63,20 @@ class FoodItem {
         dateAdded = DateTime.parse(result[FoodFields.dateAdded] as String),
         expirationDate = DateTime.parse(result[FoodFields.dateExpiration] as String);
 
-  Map<String, Object> toMap() {
-    return {
-      FoodFields.id: id,
+  Map<String, dynamic> toMap() {
+    final map = <String, dynamic>{
       FoodFields.name: name,
-      FoodFields.description: ?description,
+      FoodFields.description: description,
       FoodFields.img: imageUrl,
       FoodFields.dateAdded: dateAdded.toIso8601String(),
       FoodFields.dateExpiration: expirationDate.toIso8601String()
     };
+
+    if (id != null) {
+      map[FoodFields.id] = id;
+    }
+
+    return map;
   }
 
 }

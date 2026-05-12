@@ -10,5 +10,6 @@ class FoodFields {
 
   static const String typeInt = 'INTEGER NOT NULL';
   static const String typeText = 'TEXT NOT NULL';
+  static const String typeTextNullable = 'TEXT';
   static const String typeId = 'INTEGER PRIMARY KEY AUTOINCREMENT';
 }

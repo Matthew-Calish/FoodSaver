@@ -41,7 +41,7 @@ class DataBase {
     CREATE TABLE ${FoodFields.tableName}(
     ${FoodFields.id} ${FoodFields.typeId},
     ${FoodFields.name} ${FoodFields.typeText},
-    ${FoodFields.description} ${FoodFields.typeText},
+    ${FoodFields.description} ${FoodFields.typeTextNullable},
     ${FoodFields.img} ${FoodFields.typeText},
     ${FoodFields.dateAdded} ${FoodFields.typeText},
     ${FoodFields.dateExpiration} ${FoodFields.typeText}
@@ -49,19 +49,19 @@ class DataBase {
     ''');
   }
 
-  Future<int> insertFood(List<FoodItem> food) async {
-    int result = 0;
+  Future<int> insertFood(FoodItem food) async {
     try {
       final Database db = await initializeDB();
-      for(var f in food) {
-        result = await db.insert(FoodFields.tableName, f.toMap(),
-        conflictAlgorithm: ConflictAlgorithm.replace);
-      }
+
+      return await db.insert(
+          FoodFields.tableName,
+          food.toMap(),
+          conflictAlgorithm: ConflictAlgorithm.replace
+      );
     } catch (e) {
-      // _logger.e('Error inserting students: $e');
-      print('Error inserting students: $e');
+      print('Error inserting food: $e');
+      return 0;
     }
-    return result;
   }
 
   Future<List<FoodItem>> retrieveFood() async {
