@@ -33,6 +33,27 @@ class _AddEditFoodScreen extends State<AddEditFoodScreen> {
   DateTime? _expirationDate;
   bool _expirationDateIsFirstTime = true;
 
+  int? _idHelper;
+  
+  @override
+  void initState() {
+
+    super.initState();
+    final viewModel = context.read<FoodViewModel>();
+
+    final currentFood = viewModel.currentFood;
+
+    if(currentFood != null){
+      _idHelper = currentFood.id;
+      _nameController.text = currentFood.name;
+      _descriptionController.text = currentFood.description ?? '';
+      _categoryController.text = currentFood.category[0].toUpperCase() + currentFood.category.substring(1);
+      _purchaseDate = currentFood.dateAdded;
+      _expirationDate = currentFood.expirationDate;
+
+    }
+
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -367,6 +388,7 @@ class _AddEditFoodScreen extends State<AddEditFoodScreen> {
         onPressed: () {
           if (_formKey.currentState!.validate() && _expirationDate != null) {
             viewModel.addOrUpdateFood(
+              id: _idHelper,
               name: _nameController.text,
               description: _descriptionController.text,
               category: _categoryController.text.toLowerCase(),
@@ -376,7 +398,7 @@ class _AddEditFoodScreen extends State<AddEditFoodScreen> {
 
             ScaffoldMessenger.of(
               context,
-            ).showSnackBar(const SnackBar(content: Text('Dodano produkt!')));
+            ).showSnackBar(const SnackBar(content: Text('Zapisano produkt!')));
 
             Navigator.pop(context);
           } else if (_expirationDate == null) {

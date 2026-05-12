@@ -75,8 +75,9 @@ class FoodScreen extends StatelessWidget {
             child: FoodItemCard(
               viewModel: viewModel,
               foodItem: foodItem,
-              onEdit: () async {
-                // Logika edycji
+              onEdit: () {
+                viewModel.currentFood = foodItem;
+                viewModel.goToAddEditFoodScreen(context);
               },
               onDelete: () {
                 viewModel.deleteFood(foodItem.id!);
@@ -164,43 +165,11 @@ class FoodScreen extends StatelessWidget {
 
   Widget _mainFloatingButton(BuildContext context, FoodViewModel viewModel){
     return FloatingActionButton(
-      onPressed: () {
-        Navigator.push(
-            context,
-            PageRouteBuilder(
-
-              pageBuilder: (context, animation, secondaryAnimation) {
-                return const AddEditFoodScreen();
-              },
-
-              transitionDuration: const Duration(milliseconds: 300),
-
-              transitionsBuilder: (context, animation, secondaryAnimation, child) {
-                const begin = Offset(1.0, 0.0);
-                const end = Offset.zero;
-
-                var curvedAnimation = CurvedAnimation(
-                  parent: animation,
-                  curve: Curves.easeOutCubic,
-                );
-
-                var slideTween = Tween(begin: begin, end: end);
-
-                return FadeTransition(
-                  opacity: curvedAnimation,
-                  child: SlideTransition(
-                    position: slideTween.animate(curvedAnimation),
-                    child: child,
-                  ),
-                );
-              },
-            )
-        ).then((_) {
-          viewModel.addEditScreenDispose();
-        });
-      },
+      onPressed: () => viewModel.goToAddEditFoodScreen(context),
       backgroundColor: Colors.green,
       child: const Icon(Icons.add, color: Colors.white),
     );
   }
+
+
 }

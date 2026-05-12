@@ -8,6 +8,8 @@ import 'package:foodsaver/common/categories.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:path_provider/path_provider.dart';
 
+import 'add&edit_food_screen.dart';
+
 class FoodViewModel extends ChangeNotifier {
   FoodViewModel() {
     _initAndLoadFoods();
@@ -24,12 +26,25 @@ class FoodViewModel extends ChangeNotifier {
   String? get errorMessage => _errorMessage;
 
   FoodItem? _currentFood;
+  FoodItem? get currentFood => _currentFood;
+  set currentFood(FoodItem item) {
+    _currentFood = item;
+    _currentImageFile = item.imagePath != null ? File(item.imagePath!) : null;
+
+    if(availableCategories.any((c) => c.name == item.category)){
+      _currentCategoryAssetPath = availableCategories.firstWhere((c) => c.name == item.category).assetPath;
+    }
+
+    notifyListeners();
+  }
+
   File? _currentImageFile;
   String? _currentCategoryAssetPath;
 
-  FoodItem? get currentFood => _currentFood;
+
   File? get currentImageFile => _currentImageFile;
   String? get currentCategoryAssetPath => _currentCategoryAssetPath;
+
 
 
   List<Category> get availableCategories => categories;
@@ -57,6 +72,7 @@ class FoodViewModel extends ChangeNotifier {
   }
 
   Future<void> addOrUpdateFood({
+    int? id,
     required String name,
     String? description,
     required String category,
@@ -70,8 +86,8 @@ class FoodViewModel extends ChangeNotifier {
       localImagePath = await saveImageLocally(_currentImageFile!);
     }
 
-
-    FoodItem food = FoodItem(
+    FoodItem newFood = FoodItem(
+      id: id,
       name: name,
       description: description,
       category: category,
@@ -80,7 +96,7 @@ class FoodViewModel extends ChangeNotifier {
       expirationDate: expirationDate,
     );
 
-    await _db.insertFood(food);
+    await _db.insertFood(newFood);
     _foods = await _db.retrieveFood();
 
     notifyListeners();
@@ -184,7 +200,43 @@ class FoodViewModel extends ChangeNotifier {
     }
   }
 
-  void addEditScreenDispose(){
+  void goToAddEditFoodScreen(BuildContext context){
+    Navigator.push(
+        context,
+        PageRouteBuilder(
+
+          pageBuilder: (context, animation, secondaryAnimation) {
+            return const AddEditFoodScreen();
+          },
+
+          transitionDuration: const Duration(milliseconds: 300),
+
+          transitionsBuilder: (context, animation, secondaryAnimation, child) {
+            const begin = Offset(1.0, 0.0);
+            const end = Offset.zero;
+
+            var curvedAnimation = CurvedAnimation(
+              parent: animation,
+              curve: Curves.easeOutCubic,
+            );
+
+            var slideTween = Tween(begin: begin, end: end);
+
+            return FadeTransition(
+              opacity: curvedAnimation,
+              child: SlideTransition(
+                position: slideTween.animate(curvedAnimation),
+                child: child,
+              ),
+            );
+          },
+        )
+    ).then((_) {
+      _addEditScreenDispose();
+    });
+  }
+
+  void _addEditScreenDispose(){
     _currentFood = null;
     _currentImageFile = null;
     _currentCategoryAssetPath = null;
