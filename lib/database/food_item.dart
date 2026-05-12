@@ -3,16 +3,20 @@ import 'dart:ui';
 
 import 'package:flutter/material.dart';
 
+import 'package:foodsaver/database/food_fields.dart';
+
 class FoodItem {
+  late final int id;
   final String imageUrl;
-  final String title;
+  final String name;
   final String? description;
   final DateTime dateAdded;
   final DateTime expirationDate;
 
   FoodItem({
+    required this.id,
     required this.imageUrl,
-    required this.title,
+    required this.name,
     this.description,
     required this.dateAdded,
     required this.expirationDate,
@@ -48,6 +52,26 @@ class FoodItem {
 
     double percentage = daysLeft / totalDays;
     return percentage.clamp(0.0, 1.0);
+  }
+
+
+  FoodItem.fromMap(Map<String, dynamic> result)
+      : id = result[FoodFields.id],
+        name = result[FoodFields.name],
+        description = result[FoodFields.description],
+        imageUrl = result[FoodFields.img],
+        dateAdded = DateTime.parse(result[FoodFields.dateAdded] as String),
+        expirationDate = DateTime.parse(result[FoodFields.dateExpiration] as String);
+
+  Map<String, Object> toMap() {
+    return {
+      FoodFields.id: id,
+      FoodFields.name: name,
+      FoodFields.description: ?description,
+      FoodFields.img: imageUrl,
+      FoodFields.dateAdded: dateAdded.toIso8601String(),
+      FoodFields.dateExpiration: expirationDate.toIso8601String()
+    };
   }
 
 }

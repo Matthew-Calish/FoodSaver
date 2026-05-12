@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/material.dart';
 import 'package:foodsaver/database/database.dart';
-import 'package:foodsaver/database/model_food.dart';
+import 'package:foodsaver/database/food_item.dart';
 import 'package:foodsaver/common/categories.dart';
 
 class FoodViewModel extends ChangeNotifier {
@@ -12,13 +12,16 @@ class FoodViewModel extends ChangeNotifier {
 
   final DataBase _db = DataBase();
 
-  List<Food> _foods = [];
+  List<FoodItem> _foods = [];
   bool _isLoading = true;
   String? _errorMessage;
 
-  List<Food> get foods => _foods;
+  List<FoodItem> get foods => _foods;
   bool get isLoading => _isLoading;
   String? get errorMessage => _errorMessage;
+
+
+  List<Category> get availableCategories => categories;
 
 
   Future<void> _initAndLoadFoods() async {
@@ -47,30 +50,30 @@ class FoodViewModel extends ChangeNotifier {
     final existingFood = await _db.retrieveFood();
     final existingIds = existingFood.map((e) => e.id).toList();
 
-    final seedFood = <Food>[
-      Food(
+    final seedFood = <FoodItem>[
+      FoodItem(
         id: 0,
         name: "Pomidor",
         description: "Malinowy",
-        img: 'https://cebule-kwiatowe.pl/files/fotom-5981/pomidor-malinowy-ber-1.jpg?ts=1674833046',
+        imageUrl: 'https://cebule-kwiatowe.pl/files/fotom-5981/pomidor-malinowy-ber-1.jpg?ts=1674833046',
         dateAdded: DateTime.now().subtract(const Duration(days: 1)),
-        dateExpiration: DateTime.now().add(const Duration(days: 10)),
+        expirationDate: DateTime.now().add(const Duration(days: 10)),
       ),
-      Food(
+      FoodItem(
         id: 1,
         name: "Kiełki słonecznika jajajajajajajjajaaj",
         description: "Trzeba zjesc co sie bedzie marnowac",
-        img: 'https://wegepedia.pl/wp-content/uploads/2025/03/kielki-slonecznika-jak-hodowac-uprawiac.jpg',
+        imageUrl: 'https://wegepedia.pl/wp-content/uploads/2025/03/kielki-slonecznika-jak-hodowac-uprawiac.jpg',
         dateAdded: DateTime.now().subtract(const Duration(days: 10)),
-        dateExpiration: DateTime.now().add(const Duration(days: 2)),
+        expirationDate: DateTime.now().add(const Duration(days: 2)),
       ),
-      Food(
+      FoodItem(
         id: 2,
         name: "Marchew",
         description: "Dobra na oczy",
-        img: 'https://az.przepisy.pl/www-przepisy-pl/www.przepisy.pl/przepisy3ii/img/variants/1280x0/marchewka253216.jpg',
+        imageUrl: 'https://az.przepisy.pl/www-przepisy-pl/www.przepisy.pl/przepisy3ii/img/variants/1280x0/marchewka253216.jpg',
         dateAdded: DateTime.now().subtract(const Duration(days: 10)),
-        dateExpiration: DateTime.now().subtract(const Duration(days: 2)),
+        expirationDate: DateTime.now().subtract(const Duration(days: 2)),
       )
     ];
 
@@ -80,6 +83,16 @@ class FoodViewModel extends ChangeNotifier {
       await _db.insertFood(missingFood);
     }
   }
+
+
+
+
+
+
+
+
+
+
 
   Color getProgressColor(int daysLeft) {
     if (daysLeft >= 5) {
@@ -99,12 +112,7 @@ class FoodViewModel extends ChangeNotifier {
     }
   }
 
-  String getCategoryImage(String category) {
-    final foodName = category.toLowerCase().replaceAll(' ', '_');
-    return "sa";
-  }
 
-  List<Category> get availableCategories => categories;
 
   @override
   void dispose() {

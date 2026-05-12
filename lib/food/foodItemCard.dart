@@ -1,7 +1,7 @@
 import 'dart:ui';
 
 import 'package:flutter/material.dart';
-import 'package:foodsaver/food_db/FoodItem.dart';
+import 'package:foodsaver/database/food_item.dart';
 import 'dart:math' as math;
 
 import 'food_screen_viewmodel.dart';
@@ -41,7 +41,7 @@ class FoodItemCard extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
-                  item.title,
+                  item.name,
                   style: const TextStyle(
                     fontSize: 25,
                     height: 1.2,

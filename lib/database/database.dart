@@ -1,5 +1,5 @@
-import 'model_food.dart';
-import 'model_food_fields.dart';
+import 'food_item.dart';
+import 'food_fields.dart';
 import 'package:sqflite/sqflite.dart';
 
 class DataBase {
@@ -49,7 +49,7 @@ class DataBase {
     ''');
   }
 
-  Future<int> insertFood(List<Food> food) async {
+  Future<int> insertFood(List<FoodItem> food) async {
     int result = 0;
     try {
       final Database db = await initializeDB();
@@ -64,11 +64,11 @@ class DataBase {
     return result;
   }
 
-  Future<List<Food>> retrieveFood() async {
+  Future<List<FoodItem>> retrieveFood() async {
     try {
       final Database db = await initializeDB();
       final List<Map<String, Object?>> queryResult = await db.query(FoodFields.tableName);
-      return queryResult.map((e) => Food.fromMap(e)).toList();
+      return queryResult.map((e) => FoodItem.fromMap(e)).toList();
     } catch (e) {
       // _logger.e('Error retrieving students: $e');
       print('Error retrieving students: $e');
@@ -91,7 +91,7 @@ class DataBase {
     }
   }
 
-  Future<int> updateFood(Food f) async {
+  Future<int> updateFood(FoodItem f) async {
     try {
       final db = await initializeDB();
       return await db.update(
