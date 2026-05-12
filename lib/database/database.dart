@@ -1,5 +1,5 @@
-import 'model_food.dart';
-import 'model_food_fields.dart';
+import 'food_item.dart';
+import 'food_fields.dart';
 import 'package:sqflite/sqflite.dart';
 
 class DataBase {
@@ -41,34 +41,35 @@ class DataBase {
     CREATE TABLE ${FoodFields.tableName}(
     ${FoodFields.id} ${FoodFields.typeId},
     ${FoodFields.name} ${FoodFields.typeText},
-    ${FoodFields.description} ${FoodFields.typeText},
-    ${FoodFields.img} ${FoodFields.typeText},
+    ${FoodFields.description} ${FoodFields.typeTextNullable},
+    ${FoodFields.category} ${FoodFields.typeText},
+    ${FoodFields.imagePath} ${FoodFields.typeTextNullable},
     ${FoodFields.dateAdded} ${FoodFields.typeText},
     ${FoodFields.dateExpiration} ${FoodFields.typeText}
     )
     ''');
   }
 
-  Future<int> insertFood(List<Food> food) async {
-    int result = 0;
+  Future<int> insertFood(FoodItem food) async {
     try {
       final Database db = await initializeDB();
-      for(var f in food) {
-        result = await db.insert(FoodFields.tableName, f.toMap(),
-        conflictAlgorithm: ConflictAlgorithm.replace);
-      }
+
+      return await db.insert(
+          FoodFields.tableName,
+          food.toMap(),
+          conflictAlgorithm: ConflictAlgorithm.replace
+      );
     } catch (e) {
-      // _logger.e('Error inserting students: $e');
-      print('Error inserting students: $e');
+      print('Error inserting food: $e');
+      return 0;
     }
-    return result;
   }
 
-  Future<List<Food>> retrieveFood() async {
+  Future<List<FoodItem>> retrieveFood() async {
     try {
       final Database db = await initializeDB();
       final List<Map<String, Object?>> queryResult = await db.query(FoodFields.tableName);
-      return queryResult.map((e) => Food.fromMap(e)).toList();
+      return queryResult.map((e) => FoodItem.fromMap(e)).toList();
     } catch (e) {
       // _logger.e('Error retrieving students: $e');
       print('Error retrieving students: $e');
@@ -91,7 +92,7 @@ class DataBase {
     }
   }
 
-  Future<int> updateFood(Food f) async {
+  Future<int> updateFood(FoodItem f) async {
     try {
       final db = await initializeDB();
       return await db.update(

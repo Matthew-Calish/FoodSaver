@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:provider/provider.dart';
-import 'food/food_screen_viewmodel.dart';
+import 'food/food_viewmodel.dart';
 import 'recipes/recipes_viewmodel.dart';
 import 'themes/mainTheme.dart';
 
@@ -31,6 +32,16 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       title: 'FoodSaver',
       theme: AppTheme.mainTheme,
+      localizationsDelegates: const [
+        GlobalMaterialLocalizations.delegate,
+        GlobalWidgetsLocalizations.delegate,
+        GlobalCupertinoLocalizations.delegate,
+      ],
+      supportedLocales: const [
+        Locale('pl', 'PL'),
+        Locale('en', 'US'),
+      ],
+      locale: const Locale('pl', 'PL'),
       home: const RootScreen(),
     );
   }
