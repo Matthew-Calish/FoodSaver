@@ -7,7 +7,7 @@ import 'package:image_picker/image_picker.dart';
 import 'package:intl/intl.dart';
 import '../common/categories.dart';
 import '../database/food_item.dart';
-import 'food_screen_viewmodel.dart';
+import 'food_viewmodel.dart';
 import 'package:provider/provider.dart';
 import '../common/widgets.dart';
 
@@ -29,18 +29,13 @@ class _AddEditFoodScreen extends State<AddEditFoodScreen> {
   final _descriptionController = TextEditingController();
   final _categoryController = TextEditingController();
 
-  Category? _selectedCategory;
-
   DateTime _purchaseDate = DateTime.now();
   DateTime? _expirationDate;
   bool _expirationDateIsFirstTime = true;
 
-  File? _imageFile;
-  String? _imageAsset;
 
   @override
   Widget build(BuildContext context) {
-
     final viewModel = context.watch<FoodViewModel>();
 
     return Scaffold(
@@ -63,7 +58,7 @@ class _AddEditFoodScreen extends State<AddEditFoodScreen> {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
-                    _buildImagePicker(),
+                    _imagePicker(viewModel),
 
                     const SizedBox(height: 24),
 
@@ -112,10 +107,11 @@ class _AddEditFoodScreen extends State<AddEditFoodScreen> {
     );
   }
 
+
+
   Widget _categorySelector(FoodViewModel viewModel) {
     return TypeAheadField<String>(
       direction: VerticalDirection.up,
-      // autoFlipDirection: true,
       constraints: const BoxConstraints(maxHeight: 240),
       controller: _categoryController,
       offset: Offset(0, 10),
@@ -129,13 +125,22 @@ class _AddEditFoodScreen extends State<AddEditFoodScreen> {
             labelText: 'Kategoria',
             prefixIcon: const Icon(Icons.category_outlined),
           ),
+          onChanged: (value) {
+            viewModel.checkAndSetCategory(value);
+          },
+          onEditingComplete: () {
+            FocusManager.instance.primaryFocus?.unfocus();
+          },
         );
       },
 
       itemBuilder: (context, suggestion) {
         return ListTile(
           dense: true,
-          title: Text(suggestion, style: const TextStyle(fontSize: 16)),
+          title: Text(
+              suggestion.replaceFirst(suggestion[0], suggestion[0].toUpperCase()),
+              style: const TextStyle(fontSize: 16)
+          ),
         );
       },
 
@@ -155,26 +160,24 @@ class _AddEditFoodScreen extends State<AddEditFoodScreen> {
       },
 
       suggestionsCallback: (pattern) {
-        return viewModel.availableCategories.map((e) => e.name)
+        return viewModel.availableCategories
+            .map((e) => e.name)
             .where((c) => c.toLowerCase().contains(pattern.toLowerCase()))
             .take(10)
             .toList();
       },
 
       onSelected: (String suggestion) {
-        setState(() {
-          _selectedCategory = viewModel.availableCategories.firstWhere((s) => s.name == suggestion);
-          _imageAsset = _selectedCategory?.assetPath;
-        });
 
-
-        _categoryController.text = suggestion;
+        viewModel.checkAndSetCategory(suggestion);
+        _categoryController.text = suggestion.replaceFirst(suggestion[0], suggestion[0].toUpperCase());
         FocusManager.instance.primaryFocus?.unfocus();
       },
+
     );
   }
 
-  Widget _dateSelectorsRow(){
+  Widget _dateSelectorsRow() {
     return Row(
       children: [
         Expanded(
@@ -196,9 +199,7 @@ class _AddEditFoodScreen extends State<AddEditFoodScreen> {
             label: 'Termin ważności',
             date: _expirationDate,
             icon: Icons.event_busy_outlined,
-            isError:
-            _expirationDate == null &&
-                !_expirationDateIsFirstTime,
+            isError: _expirationDate == null && !_expirationDateIsFirstTime,
             onTap: () => {
               FocusManager.instance.primaryFocus?.unfocus(),
               _selectDate(context, true),
@@ -289,14 +290,14 @@ class _AddEditFoodScreen extends State<AddEditFoodScreen> {
     }
   }
 
-  Widget _buildImagePicker() {
+  Widget _imagePicker(FoodViewModel viewModel) {
     final state = (
-      hasImage: _imageFile != null,
-      hasCategory: _selectedCategory != null && _imageAsset != null && _imageAsset!.isNotEmpty,
+      hasImage: viewModel.currentImageFile != null,
+      hasCategory: viewModel.currentCategoryAssetPath != null
     );
 
     return GestureDetector(
-      onTap: _takePicture,
+      onTap: viewModel.takePicture,
       child: Container(
         height: 180,
         // width: double.infinity,
@@ -314,17 +315,12 @@ class _AddEditFoodScreen extends State<AddEditFoodScreen> {
             (hasImage: true, hasCategory: _) => Stack(
               fit: StackFit.expand,
               children: [
-
-                Image.file(_imageFile!, fit: BoxFit.cover),
+                Image.file(viewModel.currentImageFile!, fit: BoxFit.cover),
 
                 Container(
                   color: Colors.black.withOpacity(0.2),
                   child: const Center(
-                    child: Icon(
-                      Icons.edit,
-                      color: Colors.white70,
-                      size: 40,
-                    ),
+                    child: Icon(Icons.edit, color: Colors.white70, size: 40),
                   ),
                 ),
               ],
@@ -333,17 +329,12 @@ class _AddEditFoodScreen extends State<AddEditFoodScreen> {
             (hasImage: false, hasCategory: true) => Stack(
               fit: StackFit.expand,
               children: [
-
-                Image.asset(_imageAsset!, fit: BoxFit.cover),
+                Image.asset(viewModel.currentCategoryAssetPath!, fit: BoxFit.cover),
 
                 Container(
                   color: Colors.black.withOpacity(0.2),
                   child: const Center(
-                    child: Icon(
-                      Icons.edit,
-                      color: Colors.white70,
-                      size: 40,
-                    ),
+                    child: Icon(Icons.edit, color: Colors.white70, size: 40),
                   ),
                 ),
               ],
@@ -361,48 +352,33 @@ class _AddEditFoodScreen extends State<AddEditFoodScreen> {
                     fontWeight: FontWeight.w700,
                   ),
                 ),
-              ]
-            )
+              ],
+            ),
           },
         ),
       ),
     );
   }
 
-  Future<void> _takePicture() async {
-    final picker = ImagePicker();
-    final pickedFile = await picker.pickImage(source: ImageSource.camera);
-    if (pickedFile != null) {
-      setState(() {
-        _imageFile = File(pickedFile.path);
-      });
-    }
-  }
-
-  Widget _saveButton(FoodViewModel viewModel){
+  Widget _saveButton(FoodViewModel viewModel) {
     return foodSaverGradientContainer(
       borderRadius: 12,
       child: FilledButton.icon(
         onPressed: () {
-          if (_formKey.currentState!.validate() &&
-              _expirationDate != null) {
-
+          if (_formKey.currentState!.validate() && _expirationDate != null) {
             viewModel.addOrUpdateFood(
-              FoodItem(
-                name: _nameController.text,
-                description: _descriptionController.text,
-                imageUrl: '',
-                dateAdded: _purchaseDate,
-                expirationDate: _expirationDate!,
-              )
+              name: _nameController.text,
+              description: _descriptionController.text,
+              category: _categoryController.text.toLowerCase(),
+              dateAdded: _purchaseDate,
+              expirationDate: _expirationDate!,
             );
 
-            ScaffoldMessenger.of(context).showSnackBar(
-              const SnackBar(content: Text('Dodano produkt!')),
-            );
+            ScaffoldMessenger.of(
+              context,
+            ).showSnackBar(const SnackBar(content: Text('Dodano produkt!')));
 
             Navigator.pop(context);
-
           } else if (_expirationDate == null) {
             setState(() {
               _expirationDateIsFirstTime = false;
@@ -410,10 +386,7 @@ class _AddEditFoodScreen extends State<AddEditFoodScreen> {
           }
         },
         icon: const Icon(Icons.save),
-        label: const Text(
-          'Zapisz',
-          style: TextStyle(fontSize: 16),
-        ),
+        label: const Text('Zapisz', style: TextStyle(fontSize: 16)),
         style: FilledButton.styleFrom(
           backgroundColor: Colors.transparent,
           padding: const EdgeInsets.symmetric(vertical: 16),
@@ -455,6 +428,7 @@ class _AddEditFoodScreen extends State<AddEditFoodScreen> {
     _descriptionController.dispose();
     _categoryController.dispose();
     _categoryFocusNode.dispose();
+
     super.dispose();
   }
 }

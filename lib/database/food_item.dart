@@ -7,17 +7,19 @@ import 'package:foodsaver/database/food_fields.dart';
 
 class FoodItem {
   final int? id;
-  final String imageUrl;
   final String name;
   final String? description;
+  final String category;
+  final String? imagePath;
   final DateTime dateAdded;
   final DateTime expirationDate;
 
   FoodItem({
     this.id,
-    required this.imageUrl,
     required this.name,
     this.description,
+    required this.category,
+    this.imagePath,
     required this.dateAdded,
     required this.expirationDate,
   });
@@ -59,7 +61,8 @@ class FoodItem {
       : id = result[FoodFields.id],
         name = result[FoodFields.name],
         description = result[FoodFields.description],
-        imageUrl = result[FoodFields.img],
+        category = result[FoodFields.category],
+        imagePath = result[FoodFields.imagePath],
         dateAdded = DateTime.parse(result[FoodFields.dateAdded] as String),
         expirationDate = DateTime.parse(result[FoodFields.dateExpiration] as String);
 
@@ -67,7 +70,8 @@ class FoodItem {
     final map = <String, dynamic>{
       FoodFields.name: name,
       FoodFields.description: description,
-      FoodFields.img: imageUrl,
+      FoodFields.category: category,
+      FoodFields.imagePath: imagePath,
       FoodFields.dateAdded: dateAdded.toIso8601String(),
       FoodFields.dateExpiration: expirationDate.toIso8601String()
     };

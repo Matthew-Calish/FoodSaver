@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import 'food_screen_viewmodel.dart';
+import 'food_viewmodel.dart';
 import 'foodItemCard.dart';
 import 'package:foodsaver/database/food_item.dart';
 import 'add&edit_food_screen.dart';
@@ -15,7 +15,7 @@ class FoodScreen extends StatelessWidget {
 
     return Scaffold(
         body: _buildBody(viewModel),
-        floatingActionButton: _mainFloatingButton(context)
+        floatingActionButton: _mainFloatingButton(context, viewModel)
     );
   }
 
@@ -68,13 +68,13 @@ class FoodScreen extends StatelessWidget {
         itemCount: viewModel.foods.length,
         itemBuilder: (BuildContext context, int index) {
 
-          final foodItem = viewModel.foods[index];
+          final foodItem = viewModel.foods.reversed.toList()[index];
 
           return Padding(
             padding: const EdgeInsets.only(bottom: 10),
             child: FoodItemCard(
               viewModel: viewModel,
-              item: foodItem,
+              foodItem: foodItem,
               onEdit: () async {
                 // Logika edycji
               },
@@ -162,7 +162,7 @@ class FoodScreen extends StatelessWidget {
     );
   }
 
-  Widget _mainFloatingButton(BuildContext context){
+  Widget _mainFloatingButton(BuildContext context, FoodViewModel viewModel){
     return FloatingActionButton(
       onPressed: () {
         Navigator.push(
@@ -195,7 +195,9 @@ class FoodScreen extends StatelessWidget {
                 );
               },
             )
-        );
+        ).then((_) {
+          viewModel.addEditScreenDispose();
+        });
       },
       backgroundColor: Colors.green,
       child: const Icon(Icons.add, color: Colors.white),

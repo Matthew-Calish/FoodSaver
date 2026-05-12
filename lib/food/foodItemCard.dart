@@ -1,15 +1,16 @@
+import 'dart:io';
 import 'dart:ui';
 
 import 'package:flutter/material.dart';
 import 'package:foodsaver/database/food_item.dart';
 import 'dart:math' as math;
 
-import 'food_screen_viewmodel.dart';
+import 'food_viewmodel.dart';
 
 class FoodItemCard extends StatelessWidget {
   final FoodViewModel viewModel;
 
-  final FoodItem item;
+  final FoodItem foodItem;
 
   final VoidCallback onEdit;
   final VoidCallback onDelete;
@@ -17,7 +18,7 @@ class FoodItemCard extends StatelessWidget {
   const FoodItemCard({
     super.key,
     required this.viewModel,
-    required this.item,
+    required this.foodItem,
     required this.onEdit,
     required this.onDelete,
   });
@@ -41,7 +42,7 @@ class FoodItemCard extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
-                  item.name,
+                  foodItem.name,
                   style: const TextStyle(
                     fontSize: 25,
                     height: 1.2,
@@ -51,14 +52,15 @@ class FoodItemCard extends StatelessWidget {
 
                 const SizedBox(height: 6),
 
-                if (item.description != null &&
-                    item.description!.isNotEmpty) ...[
+                if (foodItem.description != null &&
+                    foodItem.description!.isNotEmpty) ...[
                   Text(
-                    item.description!,
+                    foodItem.description!,
                     style: TextStyle(
-                        fontWeight: FontWeight.w600,
-                        fontSize: 14,
-                        color: Colors.grey[600]),
+                      fontWeight: FontWeight.w600,
+                      fontSize: 14,
+                      color: Colors.grey[600],
+                    ),
                   ),
                 ],
 
@@ -79,7 +81,7 @@ class FoodItemCard extends StatelessWidget {
                           ),
                         ),
                         Text(
-                          item.isExpired ? 'PO TERMINIE' : 'POZOSTAŁO',
+                          foodItem.isExpired ? 'PO TERMINIE' : 'POZOSTAŁO',
                           style: TextStyle(
                             fontSize: 13,
                             fontWeight: FontWeight.w700,
@@ -96,7 +98,7 @@ class FoodItemCard extends StatelessWidget {
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
                         Text(
-                          item.formattedExpirationDate,
+                          foodItem.formattedExpirationDate,
                           style: TextStyle(
                             fontSize: 14,
                             fontWeight: FontWeight.w600,
@@ -105,12 +107,14 @@ class FoodItemCard extends StatelessWidget {
                           ),
                         ),
                         Text(
-                          '${item.daysLeft.abs()} dni',
+                          '${foodItem.daysLeft.abs()} dni',
                           style: TextStyle(
                             fontSize: 22,
                             fontWeight: FontWeight.bold,
                             height: 1.0,
-                            color: viewModel.getProgressColor(item.daysLeft),
+                            color: viewModel.getProgressColor(
+                              foodItem.daysLeft,
+                            ),
                           ),
                         ),
                       ],
@@ -122,9 +126,9 @@ class FoodItemCard extends StatelessWidget {
           ),
 
           LinearProgressIndicator(
-            value: item.remainingLifePercentage,
+            value: foodItem.remainingLifePercentage,
             backgroundColor: Colors.grey[300],
-            color: viewModel.getProgressColor(item.daysLeft),
+            color: viewModel.getProgressColor(foodItem.daysLeft),
             minHeight: 10,
           ),
         ],
@@ -133,25 +137,37 @@ class FoodItemCard extends StatelessWidget {
   }
 
   Widget _imageAndActionButtons() {
+    final state = (
+      hasImage: foodItem.imagePath != null,
+      hasKnownCategory: viewModel.availableCategories.any(
+        (c) => c.name == foodItem.category,
+      ),
+    );
+
     return Stack(
       fit: StackFit.passthrough,
       children: [
-        Image.network(
-          item.imageUrl,
-          height: 130,
-          color: item.isExpired ? Colors.black : null,
-          colorBlendMode: item.isExpired
-              ? BlendMode.saturation
-              : BlendMode.color,
-          fit: BoxFit.cover,
-          errorBuilder: (context, error, stackTrace) => Container(
+        switch (state) {
+          (hasImage: true, hasKnownCategory: _) => Image.file(
+            File(foodItem.imagePath!),
+            height: 130,
+            fit: BoxFit.cover,
+          ),
+          (hasImage: false, hasKnownCategory: true) => Image.asset(
+            viewModel.availableCategories
+                .firstWhere((c) => c.name == foodItem.category)
+                .assetPath,
+            height: 130,
+            fit: BoxFit.cover,
+          ),
+          _ => Container(
             height: 130,
             color: Colors.grey[200],
             child: const Icon(Icons.fastfood, size: 50, color: Colors.grey),
           ),
-        ),
+        },
 
-        if (item.isExpired) _expirationStamp(),
+        if (foodItem.isExpired) _expirationStamp(),
 
         _actionButtons(),
       ],
@@ -217,16 +233,10 @@ class FoodItemCard extends StatelessWidget {
                   bottom: -2,
                   right: -2,
                   child: ImageFiltered(
-                    imageFilter: ImageFilter.blur(
-                      sigmaX: 1.0,
-                      sigmaY: 1.0,
-                    ),
+                    imageFilter: ImageFilter.blur(sigmaX: 1.0, sigmaY: 1.0),
                     child: Container(
                       decoration: BoxDecoration(
-                        border: Border.all(
-                          color: Colors.black87,
-                          width: 3,
-                        ),
+                        border: Border.all(color: Colors.black87, width: 3),
                         borderRadius: BorderRadius.circular(8),
                       ),
                     ),
