@@ -4,3 +4,5 @@ text_norm.py
 text_norm2.py
 html_recipes/
 *.html
+norm_tester.py
+testing.py
