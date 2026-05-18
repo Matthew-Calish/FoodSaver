@@ -21,6 +21,9 @@ Foodsaver to nowoczesna aplikacja mobilna stworzona w duchu idei Zero Waste. Pom
 # Diagram przypadków użycia
 [Diagram](https://drive.google.com/file/d/1JdHCj8W3XwfKXEae4G97gfSRQZvGuAv9/view?usp=drive_link)
 
+# Koncepcja wizualna aplikacji
+[Figma](https://www.figma.com/design/jXnzTljSGhO3NrrnNabjv5/FoodSaver?node-id=0-1&t=vtYVs7qHf3augcY6-1)
+
 # Wymagania funkcjonalne i niefunkcjonalne
 ### Wymagania funkcjonalne
 1. Ręczne dodawanie produktu
