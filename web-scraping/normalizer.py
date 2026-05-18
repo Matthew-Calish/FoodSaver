@@ -3,10 +3,11 @@ import spacy
 from pathlib import Path
 
 try:
-    nlp = spacy.load("pl_core_news_sm")
+    model = "pl_core_news_sm"
+    nlp = spacy.load(model)
 except OSError:
     print("[!] SpaCy model missing. Download it using the terminal command:")
-    print("    python -m spacy download pl_core_news_lg")
+    print(f"    python -m spacy download {model}")
     exit()
 
 class IngredientNormalizer:
