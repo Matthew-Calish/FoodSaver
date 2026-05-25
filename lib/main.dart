@@ -14,9 +14,13 @@ void main() {
         ChangeNotifierProvider(
           create: (context) => FoodViewModel(),
         ),
-        ChangeNotifierProvider(
-          create: (context) => RecipesViewModel(),
-        ),
+        ChangeNotifierProxyProvider<FoodViewModel, RecipesViewModel>(
+          create: (_) => RecipesViewModel(),
+          update: (_, foodVm, recipiesVm) {
+            recipiesVm!.updateFoodViewModel(foodVm);
+            return recipiesVm;
+          }
+        )
       ],
       child: const MyApp(),
     ),

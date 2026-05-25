@@ -11,11 +11,11 @@ class RecipeCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
 
-    final totalIngredients = recipe.ingredients.length;
-    final matchedIngredients = 2;
+    final totalIngredients = recipe.totalCount;
+    final matchedIngredients = recipe.matchedCount;
 
 
-    final bool hasAllIngredients = matchedIngredients == totalIngredients;
+    final bool hasAllIngredients = matchedIngredients == totalIngredients && totalIngredients > 0;
     final Color ingredientsColor = hasAllIngredients
         ? Colors.lightGreen
         : Colors.orange;
@@ -29,7 +29,7 @@ class RecipeCard extends StatelessWidget {
           Stack(
             children: [
               Image.network(
-                recipe.imagePath ?? '',
+                recipe.imageUrl,
                 height: 150.0,
                 width: double.infinity,
                 fit: BoxFit.cover,
@@ -53,7 +53,7 @@ class RecipeCard extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
-                  recipe.name,
+                  recipe.title,
                   style: const TextStyle(
                     fontSize: 23.0,
                     fontWeight: FontWeight.bold,
@@ -63,7 +63,7 @@ class RecipeCard extends StatelessWidget {
                 const SizedBox(height: 6),
 
                 Text(
-                  recipe.shortDesc,
+                  recipe.description,
                   style: TextStyle(
                     fontWeight: FontWeight.w600,
                     fontSize: 14,
