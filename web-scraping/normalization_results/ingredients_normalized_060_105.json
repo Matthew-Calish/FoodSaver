@@ -1,0 +1,559 @@
+[
+    {
+        "recipe_id": 340,
+        "original_text": "garść świeżych liści bazylii - można pominąć",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "bazylia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 340,
+        "original_text": "2 łyżki soku z cytryny lub z limonki - można pominąć",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sok z cytryny"
+            ],
+            [
+                "sok z limonki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 340,
+        "original_text": "do podania na talerzu: grzanki, ser kozi lub feta, listki bazylii",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "grzanka"
+            ],
+            [
+                "ser kozi"
+            ],
+            [
+                "feta"
+            ],
+            [
+                "bazylia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 340,
+        "original_text": "ewentualne dodatki do zupy: ziemniaki, cukinia, szpinak",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ziemniak"
+            ],
+            [
+                "cukinia"
+            ],
+            [
+                "szpinak"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 341,
+        "original_text": "średniej wielkości jajka ugotowane na twardo",
+        "quantity": "5 sztuk",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 341,
+        "original_text": "biała kiełbasa parzona",
+        "quantity": "250 g",
+        "normalized_text": [
+            [
+                "kiełbasa biała parzona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 341,
+        "original_text": "sałata rzymska",
+        "quantity": "1 mała",
+        "normalized_text": [
+            [
+                "sałata rzymska"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 341,
+        "original_text": "ogórki konserwowe",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "ogórek konserwowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 341,
+        "original_text": "rzodkiewki",
+        "quantity": "4 sztuki - około 65 g",
+        "normalized_text": [
+            [
+                "rzodkiewka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 341,
+        "original_text": "marynowana cebulka",
+        "quantity": "60 g",
+        "normalized_text": [
+            [
+                "cebulka marynowana"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 341,
+        "original_text": "biały pieprz",
+        "quantity": "1/4 płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "pieprz biały"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 341,
+        "original_text": "majonez",
+        "quantity": "60 g",
+        "normalized_text": [
+            [
+                "majonez"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 341,
+        "original_text": "jogurt naturalny lub skyr",
+        "quantity": "60 g",
+        "normalized_text": [
+            [
+                "jogurt naturalny"
+            ],
+            [
+                "skyr"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 341,
+        "original_text": "chrzan tarty ze słoika",
+        "quantity": "20 g",
+        "normalized_text": [
+            [
+                "chrzan tarty w słoiku"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 341,
+        "original_text": "koperek siekany",
+        "quantity": "1 łyżka",
+        "normalized_text": [
+            [
+                "koperek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 342,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "360 g - 2 i 1/4 szklanki",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 342,
+        "original_text": "margaryna roślinna w kostce",
+        "quantity": "250 g - 1 kostka",
+        "normalized_text": [
+            [
+                "margaryna roślinna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 342,
+        "original_text": "cukier puder",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 342,
+        "original_text": "zimna woda",
+        "quantity": "3 łyżki",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 342,
+        "original_text": "proszek do pieczenia",
+        "quantity": "1 płaska łyżeczka",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 342,
+        "original_text": "kwaśne, twarde jabłka",
+        "quantity": "1,5 kg",
+        "normalized_text": [
+            [
+                "jabłko kwaśne"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 342,
+        "original_text": "cukier trzcinowy",
+        "quantity": "4 łyżki",
+        "normalized_text": [
+            [
+                "cukier trzcinowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 342,
+        "original_text": "cynamon",
+        "quantity": "1 płaska łyżeczka",
+        "normalized_text": [
+            [
+                "cynamon"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 342,
+        "original_text": "kardamon",
+        "quantity": "1/4 płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "kardamon"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 342,
+        "original_text": "kasza manna - do posypania spodu",
+        "quantity": "3 płaskie łyżki",
+        "normalized_text": [
+            [
+                "kasza manna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 342,
+        "original_text": "płatki migdałów - można pominąć",
+        "quantity": "75 g",
+        "normalized_text": [
+            [
+                "płatki migdałów"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 343,
+        "original_text": "około 800 g schabu - środkowy lub od karku",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "schab"
+            ],
+            [
+                "schab środkowy"
+            ],
+            [
+                "karkówka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 343,
+        "original_text": "1 szklanka mleka - 250 ml",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mleko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 343,
+        "original_text": "1 cebula - około 170 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cebula"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 343,
+        "original_text": "do 80 g bułki tartej",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "bułka tarta"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 343,
+        "original_text": "do 40 g mąki pszennej",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 343,
+        "original_text": "2 duże jajka - około 125 g po rozbiciu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 343,
+        "original_text": "przyprawy: płaska łyżeczka soli, pół płaskiej łyżeczki pieprzu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 343,
+        "original_text": "olej lub smalec do smażenia - około 50 ml",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "olej"
+            ],
+            [
+                "smalec"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 344,
+        "original_text": "1,5 szklanki mąki pszennej tortowej - 240 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 344,
+        "original_text": "120 g cukru trzcinowego lub zwykłego - około 6 czubatych łyżek",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier trzcinowy"
+            ],
+            [
+                "cukier zwykły"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 344,
+        "original_text": "3 średniej wielkości jajka - około 170 g po rozbiciu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 344,
+        "original_text": "100 ml oleju roślinnego do smażenia",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 344,
+        "original_text": "120 ml mleka - niecałe pół szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mleko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 344,
+        "original_text": "1 łyżeczka cynamonu - do 5 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cynamon"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 344,
+        "original_text": "po łyżeczce sody oczyszczonej i proszku do pieczenia",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "soda oczyszczona"
+            ],
+            [
+                "proszek do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 344,
+        "original_text": "około 500 g jabłek - waga przed obraniem",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jabłko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 344,
+        "original_text": "130 g serka kremowego typu philadelphia",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "serek kremowy typu philadelphia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 344,
+        "original_text": "20 g cukru pudru - około 2 łyżki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 344,
+        "original_text": "50-80 g mieszanki prażonych orzechów (włoskie, płatki migdałów, nerkowce)",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "orzech włoski"
+            ],
+            [
+                "płatki migdałów"
+            ],
+            [
+                "nerkowiec"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 345,
+        "original_text": "200 g ciasteczek typu digestive (owsiane, pełnoziarniste)",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ciasteczko digestive"
+            ],
+            [
+                "ciasteczko owsiane"
+            ],
+            [
+                "ciasteczko pełnoziarniste"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 345,
+        "original_text": "50 g masła - 1/4 kostki o wadze 200 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 345,
+        "original_text": "1 kg półtłustego lub tłustego twarogu lub wysokiej jakości sera twarogowego mielonego",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "twaróg półtłusty"
+            ],
+            [
+                "twaróg tłusty"
+            ],
+            [
+                "twaróg mielony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 345,
+        "original_text": "6 dużych lub 7 średnich jajek - około 395 g po rozbiciu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 345,
+        "original_text": "100 g prawdziwego masła - pół klasycznej kostki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    }
+]

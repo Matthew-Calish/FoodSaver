@@ -1,0 +1,600 @@
+[
+    {
+        "recipe_id": 92,
+        "original_text": "natka pietruszki",
+        "quantity": "garść",
+        "normalized_text": [
+            [
+                "natka pietruszki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 92,
+        "original_text": "oliwa extra vergine",
+        "quantity": "3 łyżki",
+        "normalized_text": [
+            [
+                "oliwa extra vergine"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 92,
+        "original_text": "świeżo wyciśnięty sok z cytryny",
+        "quantity": "2 łyżki",
+        "normalized_text": [
+            [
+                "sok z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 92,
+        "original_text": "płynny miód lub syrop klonowy",
+        "quantity": "1 łyżka",
+        "normalized_text": [
+            [
+                "miód",
+                "syrop klonowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 92,
+        "original_text": "sól i pieprz",
+        "quantity": "po 1/3 płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 92,
+        "original_text": "sałata rukola",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "sałata rukola"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 92,
+        "original_text": "orzechy włoskie",
+        "quantity": "80 g",
+        "normalized_text": [
+            [
+                "orzech włoski"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 92,
+        "original_text": "burrata, ricotta lub mozzarella z zalewy",
+        "quantity": "250 g",
+        "normalized_text": [
+            [
+                "burrata"
+            ],
+            [
+                "ricotta"
+            ],
+            [
+                "mozzarella w zalewie"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 92,
+        "original_text": "śliwki, mango, gruszka, winogrona lub pestki granatu",
+        "quantity": "80 g",
+        "normalized_text": [
+            [
+                "śliwka"
+            ],
+            [
+                "mango"
+            ],
+            [
+                "gruszka"
+            ],
+            [
+                "winogrona"
+            ],
+            [
+                "pestka granatu"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 93,
+        "original_text": "1 szklanka mąki pszennej np. tortowej - 160 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna",
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 93,
+        "original_text": "niecała szklanka jogurtu naturalnego lub kefiru - 240 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jogurt naturalny"
+            ],
+            [
+                "kefir"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 93,
+        "original_text": "300 g małych śliwek - około 16 sztuk lub więcej",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "śliwka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 93,
+        "original_text": "2 średnie jajka - do 115 g po rozbiciu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 93,
+        "original_text": "3 łyżki cukru - około 30 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 93,
+        "original_text": "1 płaska łyżeczka proszku do pieczenia",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 93,
+        "original_text": "pół płaskiej łyżeczki sody oczyszczonej",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "soda oczyszczona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 93,
+        "original_text": "olej roślinny do smażenia lub masło klarowane - około 4 łyżek",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ],
+            [
+                "masło klarowane"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 94,
+        "original_text": "płatki owsiane np. zwykłe lub pełnoziarniste",
+        "quantity": "do 70 g",
+        "normalized_text": [
+            [
+                "płatki owsiane",
+                "płatki owsiane zwykłe",
+                "płatki owsiane pełnoziarniste"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 94,
+        "original_text": "mleko lub napój roślinny bez cukru",
+        "quantity": "250 ml - 1 szklanka",
+        "normalized_text": [
+            [
+                "mleko"
+            ],
+            [
+                "napój roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 94,
+        "original_text": "krem pistacjowy słodki",
+        "quantity": "40 g",
+        "normalized_text": [
+            [
+                "krem pistacjowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 94,
+        "original_text": "świeże maliny",
+        "quantity": "40 g",
+        "normalized_text": [
+            [
+                "malina"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 94,
+        "original_text": "pistacje prażone solone",
+        "quantity": "10 g",
+        "normalized_text": [
+            [
+                "pistacje prażone solone"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 95,
+        "original_text": "250 g makaronu suchego cannelloni - 1 opakowanie = 24 sztuki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "makaron cannelloni"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 95,
+        "original_text": "750 g mielonej wołowiny - np. łopatka wołowa",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "wołowina mielona",
+                "łopatka wołowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 95,
+        "original_text": "400 g liście szpinaku np. baby - 2 opakowania po 200 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "szpinak",
+                "szpinak baby"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 95,
+        "original_text": "2 puszki pomidorów krojonych - 2 x 400 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pomidor krojony w puszce"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 95,
+        "original_text": "80 g tartego sera - cheddar lub parmezan",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ser tarty",
+                "cheddar",
+                "parmezan"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 95,
+        "original_text": "300 g tartego sera mozzarella",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ser mozzarella tarty"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 95,
+        "original_text": "1 duża cebula - około 250 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cebula"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 95,
+        "original_text": "4 ząbki czosnku - około 20 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 95,
+        "original_text": "3 łyżki oleju do smażenia lub oliwy",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "olej"
+            ],
+            [
+                "oliwa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 95,
+        "original_text": "przyprawy i zioła: 1 płaska łyżeczka soli; 1 płaska łyżka ziół włoskich; 1/3 łyżeczki pieprzu; spora szczypta chili",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "zioła włoskie"
+            ],
+            [
+                "pieprz"
+            ],
+            [
+                "chili"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 96,
+        "original_text": "1 kg udek bez kości i bez skóry - mięso z nogi kurczaka",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "udko kurczaka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 96,
+        "original_text": "3 łyżki oleju roślinnego do smażenia",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 96,
+        "original_text": "przyprawy: po 2 łyżeczki czosnku i słodkiej papryki; po pół łyżeczki soli, kolendry i kuminu; 1/3 płaskiej łyżeczki pieprzu; szczypta chili",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "czosnek"
+            ],
+            [
+                "papryka słodka"
+            ],
+            [
+                "sól"
+            ],
+            [
+                "kolendra"
+            ],
+            [
+                "kumin"
+            ],
+            [
+                "pieprz"
+            ],
+            [
+                "chili"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 96,
+        "original_text": "1 bardzo duża cebula + 3 patyczki do szaszłyków",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cebula"
+            ],
+            [
+                "patyczek do szaszłyków"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 96,
+        "original_text": "pomidory, cebula, świeże ogórki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pomidor"
+            ],
+            [
+                "cebula"
+            ],
+            [
+                "ogórek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 96,
+        "original_text": "sos czosnkowy, jogurtowy lub ketchup",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sos czosnkowy"
+            ],
+            [
+                "sos jogurtowy"
+            ],
+            [
+                "ketchup"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 96,
+        "original_text": "pita lub placki tortilli",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pita"
+            ],
+            [
+                "placek tortilli"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 96,
+        "original_text": "kapusta do kebabu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "kapusta"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 96,
+        "original_text": "frytki domowe lub ryż",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "frytki"
+            ],
+            [
+                "ryż"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 97,
+        "original_text": "duża pierś z kurczaka",
+        "quantity": "około 650 g",
+        "normalized_text": [
+            [
+                "pierś z kurczaka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 97,
+        "original_text": "cukier, miód lub syrop klonowy",
+        "quantity": "2 łyżki",
+        "normalized_text": [
+            [
+                "cukier"
+            ],
+            [
+                "miód"
+            ],
+            [
+                "syrop klonowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 97,
+        "original_text": "sos sojowy",
+        "quantity": "4 łyżki",
+        "normalized_text": [
+            [
+                "sos sojowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 97,
+        "original_text": "ocet ryżowy",
+        "quantity": "50 ml",
+        "normalized_text": [
+            [
+                "ocet ryżowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 97,
+        "original_text": "woda",
+        "quantity": "100 ml",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 97,
+        "original_text": "ketchup",
+        "quantity": "4 łyżki",
+        "normalized_text": [
+            [
+                "ketchup"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 97,
+        "original_text": "skrobia ziemniaczana",
+        "quantity": "1 płaska łyżka",
+        "normalized_text": [
+            [
+                "skrobia ziemniaczana"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 97,
+        "original_text": "oliwa lub inny olej do smażenia",
+        "quantity": "2 łyżki",
+        "normalized_text": [
+            [
+                "oliwa"
+            ],
+            [
+                "olej"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 97,
+        "original_text": "czerwona papryka",
+        "quantity": "1 sztuka - 230 g",
+        "normalized_text": [
+            [
+                "papryka czerwona"
+            ]
+        ]
+    }
+]

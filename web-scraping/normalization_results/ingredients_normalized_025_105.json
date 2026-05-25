@@ -1,0 +1,518 @@
+[
+    {
+        "recipe_id": 135,
+        "original_text": "300-400 g dowolnego cukru",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 135,
+        "original_text": "sok z jednej cytryny",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sok z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 135,
+        "original_text": "2 saszetki żelfixu/konfiturexu 3:1 - (każda na 1 kg owoców)",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "żelfix 3:1",
+                "konfiturex 3:1"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 136,
+        "original_text": "grzyby leśne np. podgrzybki",
+        "quantity": "600 g",
+        "normalized_text": [
+            [
+                "grzyb leśny",
+                "podgrzybek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 136,
+        "original_text": "spora cebula np. cukrowa",
+        "quantity": "około 200 g",
+        "normalized_text": [
+            [
+                "cebula",
+                "cebula cukrowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 136,
+        "original_text": "masło klarowane",
+        "quantity": "około 30 g",
+        "normalized_text": [
+            [
+                "masło klarowane"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 136,
+        "original_text": "śmietanka kremówka 30 %",
+        "quantity": "200 ml lub więcej",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 30%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 136,
+        "original_text": "świeży koperek i natka pietruszki",
+        "quantity": "po garści",
+        "normalized_text": [
+            [
+                "koperek"
+            ],
+            [
+                "natka pietruszki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 136,
+        "original_text": "sól",
+        "quantity": "pół łyżeczki",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 136,
+        "original_text": "pieprz",
+        "quantity": "1/3 płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 137,
+        "original_text": "mąka pszenna uniwersalna",
+        "quantity": "160 g - 1 szklanka",
+        "normalized_text": [
+            [
+                "mąka pszenna uniwersalna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 137,
+        "original_text": "masło",
+        "quantity": "80 g",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 137,
+        "original_text": "cukier puder",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 137,
+        "original_text": "żółtko jajka",
+        "quantity": "1 sztuka",
+        "normalized_text": [
+            [
+                "żółtko jajka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 137,
+        "original_text": "śmietana kwaśna 18 %",
+        "quantity": "10 g",
+        "normalized_text": [
+            [
+                "śmietana kwaśna 18%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 137,
+        "original_text": "proszek do pieczenia - można pominąć",
+        "quantity": "pół łyżeczki",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 137,
+        "original_text": "świeżo wyciśnięty sok z cytryn",
+        "quantity": "140 ml - z 3 cytryn",
+        "normalized_text": [
+            [
+                "sok z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 137,
+        "original_text": "duże jajka",
+        "quantity": "2 sztuki",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 137,
+        "original_text": "masło",
+        "quantity": "80 g",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 137,
+        "original_text": "skórka z cytryny - można pominąć",
+        "quantity": "z jednej sztuki",
+        "normalized_text": [
+            [
+                "skórka z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 137,
+        "original_text": "cukier drobny",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 138,
+        "original_text": "same ciasteczka oreo - bez kremu",
+        "quantity": "32 sztuki - około 260 g",
+        "normalized_text": [
+            [
+                "ciasteczka oreo"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 138,
+        "original_text": "masło",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 138,
+        "original_text": "mascarpone",
+        "quantity": "500 g",
+        "normalized_text": [
+            [
+                "mascarpone"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 138,
+        "original_text": "śmietanka kremówka 36 %",
+        "quantity": "500 ml",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 36%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 138,
+        "original_text": "cukier puder",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 138,
+        "original_text": "pasta waniliowa - można pominąć",
+        "quantity": "1 łyżeczka",
+        "normalized_text": [
+            [
+                "pasta waniliowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 138,
+        "original_text": "krem z ciasteczek oreo",
+        "quantity": "około 90 g - wyjęty z 32 sztuk",
+        "normalized_text": [
+            [
+                "krem z ciasteczek oreo"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 138,
+        "original_text": "ciasteczka oreo",
+        "quantity": "około 26 sztuk",
+        "normalized_text": [
+            [
+                "ciasteczka oreo"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 139,
+        "original_text": "mąka pszenna np. tortowa",
+        "quantity": "120 g",
+        "normalized_text": [
+            [
+                "mąka pszenna",
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 139,
+        "original_text": "skyr pitny np. waniliowy (78 kcal w 100 g)",
+        "quantity": "350 g - mała butelka",
+        "normalized_text": [
+            [
+                "skyr pitny",
+                "skyr pitny waniliowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 139,
+        "original_text": "duże jajka",
+        "quantity": "2 sztuki - 120 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 139,
+        "original_text": "woda",
+        "quantity": "100 ml",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 139,
+        "original_text": "masło klarowane - do smażenia",
+        "quantity": "do 15 g łącznie",
+        "normalized_text": [
+            [
+                "masło klarowane"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 141,
+        "original_text": "ulubiony makaron np. rurki, czy świderki",
+        "quantity": "300 g - waga przed ugotowaniem",
+        "normalized_text": [
+            [
+                "makaron",
+                "makaron rurki",
+                "makaron świderki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 141,
+        "original_text": "bób świeży",
+        "quantity": "500 g",
+        "normalized_text": [
+            [
+                "bób"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 141,
+        "original_text": "boczek surowy wędzony",
+        "quantity": "250 g",
+        "normalized_text": [
+            [
+                "boczek surowy wędzony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 141,
+        "original_text": "śmietanka kremówka 30 %",
+        "quantity": "150 ml",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 30%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 141,
+        "original_text": "koperek siekany",
+        "quantity": "garść",
+        "normalized_text": [
+            [
+                "koperek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 141,
+        "original_text": "sok z cytryny lub limonki",
+        "quantity": "2 łyżki",
+        "normalized_text": [
+            [
+                "sok z cytryny",
+                "sok z limonki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 141,
+        "original_text": "pieprz",
+        "quantity": "pół płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 141,
+        "original_text": "sól",
+        "quantity": "1/3 płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 141,
+        "original_text": "parmezan i bazylia - ewentualne dodatki do podania",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "parmezan"
+            ],
+            [
+                "bazylia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 142,
+        "original_text": "świeże figi",
+        "quantity": "3 sztuki - około 210 g",
+        "normalized_text": [
+            [
+                "figa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 142,
+        "original_text": "ser gorgonzola",
+        "quantity": "15 g",
+        "normalized_text": [
+            [
+                "ser gorgonzola"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 142,
+        "original_text": "orzechy włoskie lub pekan",
+        "quantity": "10 g",
+        "normalized_text": [
+            [
+                "orzech włoski",
+                "orzech pekan"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 142,
+        "original_text": "miód płynny",
+        "quantity": "5 g",
+        "normalized_text": [
+            [
+                "miód płynny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 143,
+        "original_text": "500 g mąki pszennej uniwersalnej - nieco ponad 3 szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna uniwersalna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 143,
+        "original_text": "1 szklanka lekko ciepłego mleka - 250 ml",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mleko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 143,
+        "original_text": "25 gramów świeżych drożdży lub 7 g drożdży instant",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "drożdże świeże",
+                "drożdże instant"
+            ]
+        ]
+    }
+]

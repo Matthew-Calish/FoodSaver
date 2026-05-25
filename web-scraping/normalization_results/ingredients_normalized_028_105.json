@@ -1,0 +1,544 @@
+[
+    {
+        "recipe_id": 153,
+        "original_text": "150 g ananasa z puszki - około 3-4 krążki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ananas w puszce"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 153,
+        "original_text": "1 małe mango - około 200 g miąższu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mango"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 153,
+        "original_text": "garść świeżej kolendry",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "kolendra"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 153,
+        "original_text": "2 cebulki szalotki - około 40 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "szalotka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 153,
+        "original_text": "3 łyżki oleju lub ulubionej oliwy",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "olej",
+                "oliwa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 153,
+        "original_text": "2 łyżki świeżo wyciśniętego soku z limonki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sok z limonki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 153,
+        "original_text": "1/3 łyżeczki ziaren kolendry - można dać ziele angielskie",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "kolendra ziarno",
+                "ziele angielskie"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 153,
+        "original_text": "spora szczypta płatków chili - może być suszone jalapeno",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "płatki chili",
+                "jalapeno suszone"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 154,
+        "original_text": "1 bardzo duża pierś z kurczaka - do 800 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pierś z kurczaka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 154,
+        "original_text": "170 g kremowego jogurtu naturalnego - pół szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jogurt naturalny kremowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 154,
+        "original_text": "2 ząbki czosnku - około 10 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 154,
+        "original_text": "około 2 cm korzenia imbiru lub 1 łyżeczka suszonego w proszku",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "imbir korzeń",
+                "imbir suszony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 154,
+        "original_text": "2 łyżki oliwy lub innego oleju do smażenia - około 20 ml",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "oliwa",
+                "olej"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 154,
+        "original_text": "przyprawy: 1 płaska łyżka garam masala; po 1/4 łyżeczki kuminu i soli; po sporej szczypcie chili i kurkumy",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "garam masala"
+            ],
+            [
+                "kumin"
+            ],
+            [
+                "sól"
+            ],
+            [
+                "chili"
+            ],
+            [
+                "kurkuma"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 154,
+        "original_text": "1 duża cebula - do 250 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cebula"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 154,
+        "original_text": "250 g pomidorów krojonych bez skórki - mogą być z puszki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pomidor krojony",
+                "pomidor w puszce"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 154,
+        "original_text": "150 ml śmietanki kremówki 30 % - około 3/5 szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 30%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 154,
+        "original_text": "5 ząbków czosnku - około 25 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 154,
+        "original_text": "2 łyżki masła klarowanego - do 40 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło klarowane"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 154,
+        "original_text": "przyprawy: 1 płaska łyżka garam masala; po płaskiej łyżeczce imbiru, soli, cukru, kuminu; po pół płaskiej łyżeczki chili i mielonej kolendry",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "garam masala"
+            ],
+            [
+                "imbir"
+            ],
+            [
+                "sól"
+            ],
+            [
+                "cukier"
+            ],
+            [
+                "kumin"
+            ],
+            [
+                "chili"
+            ],
+            [
+                "kolendra mielona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 155,
+        "original_text": "obrana dynia np. piżmowa",
+        "quantity": "500 g",
+        "normalized_text": [
+            [
+                "dynia",
+                "dynia piżmowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 155,
+        "original_text": "mleko",
+        "quantity": "375 ml - 1,5 szklanki",
+        "normalized_text": [
+            [
+                "mleko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 155,
+        "original_text": "woda",
+        "quantity": "250 ml - 1 szklanka",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 155,
+        "original_text": "miód lub cukier",
+        "quantity": "2 łyżki",
+        "normalized_text": [
+            [
+                "miód",
+                "cukier"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 155,
+        "original_text": "średnie jajka",
+        "quantity": "2 sztuki",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 155,
+        "original_text": "mąka pszenna",
+        "quantity": "30 g",
+        "normalized_text": [
+            [
+                "mąka pszenna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 155,
+        "original_text": "cynamon - można pominąć",
+        "quantity": "2 laski",
+        "normalized_text": [
+            [
+                "cynamon"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 156,
+        "original_text": "dynia pieczona - pulpa np. hokkaido",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "dynia pieczona",
+                "dynia hokkaido"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 156,
+        "original_text": "płatki owsiane pełnoziarniste",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "płatki owsiane pełnoziarniste"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 156,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "80 g - pół szklanki",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 156,
+        "original_text": "masło",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 156,
+        "original_text": "cukier trzcinowy",
+        "quantity": "130 g",
+        "normalized_text": [
+            [
+                "cukier trzcinowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 156,
+        "original_text": "orzechy pekan lub włoskie",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "orzech pekan",
+                "orzech włoski"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 156,
+        "original_text": "żurawina suszona lub rodzynki",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "żurawina suszona",
+                "rodzynki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 156,
+        "original_text": "cynamon",
+        "quantity": "1 płaska łyżeczka",
+        "normalized_text": [
+            [
+                "cynamon"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 156,
+        "original_text": "sól",
+        "quantity": "spora szczypta",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 157,
+        "original_text": "300 g małych ogórków gruntowych",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ogórek gruntowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 157,
+        "original_text": "250 g dojrzałych pomidorów - dowolne",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pomidor"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 157,
+        "original_text": "40 g cebuli cukrowej lub czerwonej - mały kawałek",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cebula cukrowa",
+                "cebula czerwona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 157,
+        "original_text": "50 g orzechów włoskich - spora garść",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "orzech włoski"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 157,
+        "original_text": "25 g świeżo siekanej kolendry - spora garść",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "kolendra"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 157,
+        "original_text": "25 g świeżo siekanych listków mięty - spora garść",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mięta"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 157,
+        "original_text": "2 łyżki ulubionej oliwy",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "oliwa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 157,
+        "original_text": "spora szczypta świeżo mielonego pieprzu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 157,
+        "original_text": "30 g orzechów włoskich - mała garść",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "orzech włoski"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 157,
+        "original_text": "3 łyżki dowolnego octu winnego",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ocet winny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 157,
+        "original_text": "2 ząbki czosnku - około 10 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 157,
+        "original_text": "4 łyżki wody",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 157,
+        "original_text": "1 łyżka oliwy",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "oliwa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 157,
+        "original_text": "pół płaskiej łyżeczki soli",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    }
+]

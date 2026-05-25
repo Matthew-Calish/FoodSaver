@@ -1,0 +1,543 @@
+[
+    {
+        "recipe_id": 185,
+        "original_text": "masło",
+        "quantity": "200 g - 1 kostka",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 185,
+        "original_text": "cukier",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "cukier"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 185,
+        "original_text": "kwaśny dżem - np. z czarnej porzeczki (132 kcal w 100 gramach)",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "dżem kwaśny",
+                "dżem z czarnej porzeczki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 185,
+        "original_text": "czekolada gorzka np. 64 %",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "czekolada gorzka 64%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 185,
+        "original_text": "masło",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 186,
+        "original_text": "625 ml maślanki mrągowskiej naturalnej",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "maślanka mrągowska naturalna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 186,
+        "original_text": "200 g ogórków gruntowych - około 4 sztuki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ogórek gruntowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 186,
+        "original_text": "50 g rzodkiewki - około 3 sztuki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "rzodkiewka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 186,
+        "original_text": "po garści szczypiorku i koperku",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "szczypiorek"
+            ],
+            [
+                "koperek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 186,
+        "original_text": "przyprawy: 1/3 płaskiej łyżeczki soli; 1/4 płaskiej łyżeczki pieprzu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 186,
+        "original_text": "do podania: jajko na twardo i pieczywo",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jajko na twardo"
+            ],
+            [
+                "pieczywo"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 187,
+        "original_text": "120 ml jasnego sosu sojowego np. tamari - niecałe pół szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sos sojowy jasny",
+                "sos sojowy tamari"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 187,
+        "original_text": "100 g cukru brązowego lub trzcinowego - około 1/4 szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier brązowy",
+                "cukier trzcinowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 187,
+        "original_text": "80 ml zwykłej wody - niecała 1/3 szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "woda zwykła"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 187,
+        "original_text": "3 łyżeczki skrobi kukurydzianej lub ziemniaczanej - 15 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "skrobia kukurydziana",
+                "skrobia ziemniaczana"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 187,
+        "original_text": "3 łyżki mirinu lub 2 łyżki octu ryżowego lub z białego wina",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mirin"
+            ],
+            [
+                "ocet ryżowy"
+            ],
+            [
+                "ocet z białego wina"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 187,
+        "original_text": "1 łyżka startego korzenia imbiru - około 10-15 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "imbir korzeń"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 187,
+        "original_text": "1 spory ząbek czosnku - siekany lub przez praskę",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "czosnek ząbek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 187,
+        "original_text": "1 łyżka miodu lub syropu np. z agawy - można pominąć",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "miód"
+            ],
+            [
+                "syrop z agawy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 187,
+        "original_text": "1 łyżeczka oleju sezamowego - można pominąć",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "olej sezamowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 188,
+        "original_text": "36 krakersów klasycznych - na 3 warstwy po 12 sztuk",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "krakers klasyczny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 188,
+        "original_text": "2 małe puszki tuńczyka w kawałkach (można też dać makrelę lub szprotki)",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "tuńczyk w puszce w kawałkach"
+            ],
+            [
+                "makrela"
+            ],
+            [
+                "szprotki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 188,
+        "original_text": "160 g wysokiej jakości majonezu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "majonez"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 188,
+        "original_text": "150 g ulubionego sera żółtego w kawałku - do starcia",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ser żółty"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 188,
+        "original_text": "4 bardzo duże jajka lub 5 średnich",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 188,
+        "original_text": "4 łyżki świeżo siekanego szczypiorku",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "szczypiorek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 188,
+        "original_text": "2-3 szczypty świeżo mielonego pieprzu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 188,
+        "original_text": "ewentualne dodatki: cebula, ogórki konserwowe, kukurydza konserwowa, pieczarki marynowane, szynka",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cebula"
+            ],
+            [
+                "ogórek konserwowy"
+            ],
+            [
+                "kukurydza konserwowa"
+            ],
+            [
+                "pieczarka marynowana"
+            ],
+            [
+                "szynka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 189,
+        "original_text": "4 galaretki o różnych smakach - do pokrojenia",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "galaretka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 189,
+        "original_text": "2 galaretki cytrynowe - do masy serowej",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "galaretka cytrynowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 189,
+        "original_text": "1650 ml wrzątku - łącznie",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "wrzątek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 189,
+        "original_text": "1 kg serków waniliowych homogenizowanych",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "serek waniliowy homogenizowany"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 189,
+        "original_text": "60 g okrągłych biszkoptów",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "biszkopt okrągły"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 190,
+        "original_text": "mąka pszenna np. typ 550",
+        "quantity": "500 g",
+        "normalized_text": [
+            [
+                "mąka pszenna typ 550"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 190,
+        "original_text": "mleko",
+        "quantity": "250 ml - 1 szklanka",
+        "normalized_text": [
+            [
+                "mleko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 190,
+        "original_text": "drożdże świeże",
+        "quantity": "35 g",
+        "normalized_text": [
+            [
+                "drożdże świeże"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 190,
+        "original_text": "żółtka dużych jajek",
+        "quantity": "4 sztuki - 80 g",
+        "normalized_text": [
+            [
+                "żółtko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 190,
+        "original_text": "miękkie masło",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 190,
+        "original_text": "cukier",
+        "quantity": "50 g - lub więcej",
+        "normalized_text": [
+            [
+                "cukier"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 190,
+        "original_text": "cukier drobny",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 190,
+        "original_text": "masło",
+        "quantity": "25 g",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 190,
+        "original_text": "cynamon",
+        "quantity": "8 g",
+        "normalized_text": [
+            [
+                "cynamon"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 190,
+        "original_text": "serek mascarpone",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "serek mascarpone"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 190,
+        "original_text": "cukier puder",
+        "quantity": "40 g",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 190,
+        "original_text": "sok z cytryny",
+        "quantity": "2 łyżki",
+        "normalized_text": [
+            [
+                "sok z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 191,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "220 g",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 191,
+        "original_text": "dojrzałe banany",
+        "quantity": "2-3 sztuki - 250 g po obraniu",
+        "normalized_text": [
+            [
+                "banan"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 191,
+        "original_text": "duże jajka - wyjęte wcześniej z lodówki",
+        "quantity": "3 sztuki - 185 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 191,
+        "original_text": "cukier drobny lub zwykły",
+        "quantity": "130 g",
+        "normalized_text": [
+            [
+                "cukier drobny",
+                "cukier zwykły"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 191,
+        "original_text": "masło orzechowe - bez ddoatków",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "masło orzechowe"
+            ]
+        ]
+    }
+]

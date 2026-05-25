@@ -1,0 +1,547 @@
+[
+    {
+        "recipe_id": 122,
+        "original_text": "1 saszetka cukru wanilinowego - 16 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier wanilinowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 122,
+        "original_text": "pół łyżeczki proszku do pieczenia",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 122,
+        "original_text": "odrobina oleju do smażenia",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "olej"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 122,
+        "original_text": "1 serek waniliowy - 200 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "serek waniliowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 122,
+        "original_text": "150 g serka naturalnego puszystego",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "serek puszysty naturalny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 122,
+        "original_text": "świeże owoce: maliny, borówki, banany, czy truskawki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "owoc"
+            ],
+            [
+                "malina"
+            ],
+            [
+                "borówka"
+            ],
+            [
+                "banan"
+            ],
+            [
+                "truskawka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 123,
+        "original_text": "grubsze kromki ulubionego pieczywa",
+        "quantity": "2 sztuki - 130 g",
+        "normalized_text": [
+            [
+                "pieczywo"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 123,
+        "original_text": "oliwa do grzanek",
+        "quantity": "3 łyżeczki",
+        "normalized_text": [
+            [
+                "oliwa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 123,
+        "original_text": "serek puszysty typu amlette",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "serek puszysty amlette"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 123,
+        "original_text": "łosoś wędzony w plastrach",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "łosoś wędzony w plastrach"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 123,
+        "original_text": "awokado",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "awokado"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 123,
+        "original_text": "prażony sezam",
+        "quantity": "szczypta do dekoracji",
+        "normalized_text": [
+            [
+                "sezam prażony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 123,
+        "original_text": "młode listki np. rukoli",
+        "quantity": "odrobina do dekoracji",
+        "normalized_text": [
+            [
+                "listki",
+                "rukola"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 124,
+        "original_text": "500 g kopytek lub gnocchi",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "kopytka",
+                "gnocchi"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 124,
+        "original_text": "500 g zielonych szparagów - 1 pęczek",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "szparag zielony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 124,
+        "original_text": "120 g cebuli - 1 mniejsza sztuka",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cebula"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 124,
+        "original_text": "3 ząbki czosnku - około 15 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 124,
+        "original_text": "10-20 g parmezanu lub sera cheddar",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "parmezan",
+                "ser cheddar"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 124,
+        "original_text": "3 połówki pomidorów suszonych z oleju - 45 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pomidor suszony w oleju"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 124,
+        "original_text": "3 łyżki oleju ze słoika z suszonymi pomidorami",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "olej z suszonych pomidorów"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 124,
+        "original_text": "2 łyżki masła klarowanego - do 30 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło klarowane"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 124,
+        "original_text": "zioła i przyprawy: po sporek szczypcie soli i pieprzu; świeże listki bazylii",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "zioła"
+            ],
+            [
+                "przyprawa"
+            ],
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ],
+            [
+                "bazylia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 125,
+        "original_text": "pulpa z dyni gotowanej muscat de provence",
+        "quantity": "300 g",
+        "normalized_text": [
+            [
+                "pulpa z dyni muscat de provence"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 125,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "160 g - 1 szklanka",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 125,
+        "original_text": "małe jajka",
+        "quantity": "3 sztuki - 150 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 125,
+        "original_text": "mleko",
+        "quantity": "250 ml - 1 szklanka",
+        "normalized_text": [
+            [
+                "mleko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 125,
+        "original_text": "cukier wanilinowy",
+        "quantity": "43 g - saszetka XXL",
+        "normalized_text": [
+            [
+                "cukier wanilinowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 125,
+        "original_text": "roztopione masło lub olej",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "masło",
+                "olej"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 125,
+        "original_text": "proszek do pieczenia - można pominąć",
+        "quantity": "pół łyżeczki",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 126,
+        "original_text": "1 kg białej kapusty - młoda lub stara",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "kapusta biała",
+                "kapusta biała młoda",
+                "kapusta biała stara"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 126,
+        "original_text": "2 łyżki octu spirytusowego 10 % lub 3 łyżki octu z białego wina",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ocet spirytusowy 10%"
+            ],
+            [
+                "ocet z białego wina"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 126,
+        "original_text": "3 łyżki oleju roślinnego - około 30-35 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 126,
+        "original_text": "1 płaska łyżka cukru - około 12 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 126,
+        "original_text": "1 płaska łyżeczka soli",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 126,
+        "original_text": "1/3 płaskiej łyżeczki pieprzu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 127,
+        "original_text": "schab środkowy lub od karczku",
+        "quantity": "około 1200-1400 g",
+        "normalized_text": [
+            [
+                "schab środkowy"
+            ],
+            [
+                "karczek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 127,
+        "original_text": "boczek parzony wędzony w plastrach",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "boczek parzony wędzony w plastrach"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 127,
+        "original_text": "boczek surowy wędzony w plastrach",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "boczek surowy wędzony w plastrach"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 127,
+        "original_text": "czosnek",
+        "quantity": "6 ząbków",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 127,
+        "original_text": "musztarda delikatesowa",
+        "quantity": "1 łyżka",
+        "normalized_text": [
+            [
+                "musztarda delikatesowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 127,
+        "original_text": "majeranek",
+        "quantity": "2 łyżki",
+        "normalized_text": [
+            [
+                "majeranek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 127,
+        "original_text": "sól i pieprz",
+        "quantity": "po pół płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 128,
+        "original_text": "okrągłe suchary jęczmienne tzw. \"paximadia\" lub zwykłe grzanki",
+        "quantity": "30 g lub więcej",
+        "normalized_text": [
+            [
+                "suchary jęczmienne paximadia"
+            ],
+            [
+                "grzanka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 128,
+        "original_text": "sera mizithra lub dobrej jakości sera feta",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "ser mizithra"
+            ],
+            [
+                "ser feta"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 128,
+        "original_text": "duży pomidor",
+        "quantity": "250 g",
+        "normalized_text": [
+            [
+                "pomidor"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 128,
+        "original_text": "oliwki kalamata",
+        "quantity": "20 g",
+        "normalized_text": [
+            [
+                "oliwka kalamata"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 128,
+        "original_text": "małe kapary - można pominąć",
+        "quantity": "10 g",
+        "normalized_text": [
+            [
+                "kapar"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 128,
+        "original_text": "oliwa z oliwek extra virgin",
+        "quantity": "10 ml",
+        "normalized_text": [
+            [
+                "oliwa z oliwek extra virgin"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 128,
+        "original_text": "oregano suszone",
+        "quantity": "spora szczypta",
+        "normalized_text": [
+            [
+                "oregano suszone"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 128,
+        "original_text": "pieprz świeżo mielony",
+        "quantity": "spora szczypta",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    }
+]

@@ -1,0 +1,534 @@
+[
+    {
+        "recipe_id": 263,
+        "original_text": "1 saszetka cukru wanilinowego - 16 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier wanilinowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 263,
+        "original_text": "1 saszetka kisielu pomarańczowego - z cukrem lub bez",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "kisiel pomarańczowy",
+                "kisiel pomarańczowy z cukrem",
+                "kisiel pomarańczowy bez cukru"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 263,
+        "original_text": "rozdrobione ciasteczka oreo lub neo",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ciasteczko oreo",
+                "ciasteczko neo"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 263,
+        "original_text": "kolorowa posypka i cukrowe dekoracje",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "posypka kolorowa"
+            ],
+            [
+                "dekoracja cukrowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 263,
+        "original_text": "tematyczne topery",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "toper tematyczny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 264,
+        "original_text": "płatki owsiane - dowolne",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "płatki owsiane"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 264,
+        "original_text": "woda",
+        "quantity": "150 ml",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 264,
+        "original_text": "mleczko kokosowe - z puszki lub z kartonu",
+        "quantity": "100 ml",
+        "normalized_text": [
+            [
+                "mleczko kokosowe w puszce",
+                "mleczko kokosowe z kartonu"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 264,
+        "original_text": "wiórki kokosowe",
+        "quantity": "1 łyżka",
+        "normalized_text": [
+            [
+                "wiórki kokosowe"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 264,
+        "original_text": "cukier wanilinowy",
+        "quantity": "1 saszetka - 16 g",
+        "normalized_text": [
+            [
+                "cukier wanilinowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 264,
+        "original_text": "mango, maliny lub ananas",
+        "quantity": "dowolna ilość",
+        "normalized_text": [
+            [
+                "mango",
+                "malina",
+                "ananas"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 265,
+        "original_text": "200 g makaronu np. kolanka - waga przed ugotowaniem",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "makaron",
+                "makaron kolanka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 265,
+        "original_text": "300 g ananasa z puszki w krążkach - około 8-10 sztuk - lub więcej",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ananas w krążkach w puszce"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 265,
+        "original_text": "pół puszki kukurydzy konserwowej - 150 g po odsączeniu - lub więcej",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "kukurydza konserwowa w puszce"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 265,
+        "original_text": "cały słoik selera konserwowego - około 340 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "seler konserwowy w słoiku"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 265,
+        "original_text": "200 g szynki konserwowej - w bloku lub w plasterkach",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "szynka konserwowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 265,
+        "original_text": "100 g żółtego sera startego na dużych oczkach",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ser żółty"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 265,
+        "original_text": "pół czerwonej papryki - około 100 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "papryka czerwona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 265,
+        "original_text": "3 pełne łyżki ulubionego majonezu - około 80 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "majonez"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 265,
+        "original_text": "3 łyżki świeżo siekanego koperku lub natki pietruszki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "koperek",
+                "natka pietruszki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 265,
+        "original_text": "przyprawy: po pół płaskiej łyżeczki soli i pieprzu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 266,
+        "original_text": "500 g mąki pszennej tortowej - trochę ponad 3 szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 266,
+        "original_text": "230 ml mleka - niecała szklanka",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mleko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 266,
+        "original_text": "50 g masła - 1/4 klasycznej kostki o wadze 200 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 266,
+        "original_text": "50 g cukru drobnego - około 3 łyżki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 266,
+        "original_text": "30 g świeżych drożdży",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "drożdże"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 266,
+        "original_text": "3 żółtka średnich jajek - około 45 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "żółtko jaja"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 266,
+        "original_text": "szczypta soli",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 266,
+        "original_text": "minimum 500 ml oleju roślinnego do smażenia",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 266,
+        "original_text": "cukier drobny + cynamon do oprószenia pączków",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ],
+            [
+                "cynamon"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 267,
+        "original_text": "130 g kaszy jaglanej (waga przed ugotowaniem) - około pół szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "kasza jaglana"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 267,
+        "original_text": "400 ml mleka lub napoju roślinnego - ponad 1,5 szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mleko",
+                "napój roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 267,
+        "original_text": "2 łyżki miodu, syropu lub cukru - 20 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "miód",
+                "syrop",
+                "cukier"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 267,
+        "original_text": "do podania: świeże owoce, mus z owoców",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "owoc"
+            ],
+            [
+                "mus owocowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 268,
+        "original_text": "1750 ml bulionu drobiowego lub wody z łyżką masła klarowanego",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "bulion drobiowy",
+                "woda",
+                "masło klarowane"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 268,
+        "original_text": "650 g dużych krewetek mrożonych lub świeżych",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "krewetka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 268,
+        "original_text": "1 puszka mleczka koksowego - 400 ml",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mleczko kokosowe w puszce"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 268,
+        "original_text": "3 pełne łyżki gotowej pasty tom yum - około 60 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pasta tom yum"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 268,
+        "original_text": "3 łyżki siekanej trawy cytrynowej lub gotowej pasty - do 50 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "trawa cytrynowa",
+                "pasta z trawy cytrynowej"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 268,
+        "original_text": "4-5 listków tajskiej limoni (kafir) - suszone, mrożone lub świeże",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "liść limonki tajskiej"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 268,
+        "original_text": "4 łyżki świeżo wyciśniętego soku z limonki - daję więcej",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sok z limonki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 268,
+        "original_text": "3 łyżki sosu rybnego - nie mylić z ostrygowym",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sos rybny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 268,
+        "original_text": "mały pęczek kolendry lub natki pietruszki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "kolendra",
+                "natka pietruszki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 268,
+        "original_text": "2 ząbki czosnku - siekane lub w plasterkach",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 268,
+        "original_text": "3 plasterki świeżego imbiru lub galangalu - można pominąć",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "imbir",
+                "galangal"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 268,
+        "original_text": "2 x 200 g suchego makaronu ryżowego np. wstążki 5 mm",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "makaron ryżowy",
+                "makaron ryżowy wstążki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 268,
+        "original_text": "40 g świeżych pomidorów lub puszka pomidorów siekanych",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pomidor świeży",
+                "pomidor siekany w puszce"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 268,
+        "original_text": "świeża kolendra lub natka pietruszki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "kolendra",
+                "natka pietruszki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 270,
+        "original_text": "małe jajka ugotowane na twardo",
+        "quantity": "8 sztuk",
+        "normalized_text": [
+            [
+                "jajko ugotowane na twardo"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 270,
+        "original_text": "domowy bulion drobiowy lub warzywny",
+        "quantity": "500 ml",
+        "normalized_text": [
+            [
+                "bulion drobiowy",
+                "bulion warzywny"
+            ]
+        ]
+    }
+]

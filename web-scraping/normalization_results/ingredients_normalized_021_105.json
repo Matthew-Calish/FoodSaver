@@ -1,0 +1,525 @@
+[
+    {
+        "recipe_id": 110,
+        "original_text": "20 g tartego parmezanu - lub więcej",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "parmezan"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 110,
+        "original_text": "po sporej szczypcie soli i pieprzu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 111,
+        "original_text": "2 kg ogórków gruntowych małych lub średnich",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ogórek gruntowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 111,
+        "original_text": "około 500 g czerwonej papryki - 2 średnie sztuki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "papryka czerwona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 111,
+        "original_text": "około 500 g cebuli - 4 małe lub 3 większe",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cebula"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 111,
+        "original_text": "około 300 g marchewki - 3 średnie sztuki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "marchewka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 111,
+        "original_text": "3 łyżki soli - do pokrojonych warzyw",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 111,
+        "original_text": "4 szklanki wody - 1 litr",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 111,
+        "original_text": "1 szklanka octu spirytusowego 10 % - 250 ml",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ocet spirytusowy 10%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 111,
+        "original_text": "około 1/3 szklanki cukru - 80 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 111,
+        "original_text": "zioła i przyprawy: 2 listki laurowe; po pół łyżeczki ziaren czarnego pieprzu, gorczycy i kolendry",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "liść laurowy"
+            ],
+            [
+                "pieprz czarny ziarnisty"
+            ],
+            [
+                "gorczyca"
+            ],
+            [
+                "kolendra"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 113,
+        "original_text": "300 g czekolady gorzkiej 60-70 %",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "czekolada gorzka 60-70%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 113,
+        "original_text": "150 g masła - 3/4 klasycznej kostki o wadze 200 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 113,
+        "original_text": "6 dużych jajek - temperatura pomieszczenia",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 113,
+        "original_text": "180 g cukru drobnego lub cukru pudru",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier drobny",
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 113,
+        "original_text": "skórka otarta z cytryny lub połowy pomarańczy",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "skórka z cytryny",
+                "skórka z pomarańczy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 113,
+        "original_text": "300 ml śmietanki kremówki 30 % - mocno schłodzona",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 30%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 113,
+        "original_text": "250 g serka mascarpone - mocno schłodzony",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "serek mascarpone"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 113,
+        "original_text": "3 łyżki cukru pudru - około 30 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 113,
+        "original_text": "do 250 g świeżych truskawek",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "truskawka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 113,
+        "original_text": "listki mięty lub melisy",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mięta",
+                "melisa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 114,
+        "original_text": "2 szklanki mąki pszennej tortowej - 320 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 114,
+        "original_text": "kostka prawdziwego masła - 200 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 114,
+        "original_text": "5 średnich jajek",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 114,
+        "original_text": "około 3/4 szklanki cukru - 170 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 114,
+        "original_text": "2 łyżeczki proszku do pieczenia",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 114,
+        "original_text": "800 g truskawek",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "truskawka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 115,
+        "original_text": "300 g mąki pszennej uniwersalnej - niecałe 2 szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna uniwersalna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 115,
+        "original_text": "180 g mąki pszennej krupczatki - około 1 szklanka",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna krupczatka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 115,
+        "original_text": "250 g masła lub ewentualnie kostki roślinnej do pieczenia",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło",
+                "kostka roślinna do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 115,
+        "original_text": "90 g cukru pudru - około pół szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 115,
+        "original_text": "5 żółtek mniejszych jajek - około 90 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "żółtko jajka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 115,
+        "original_text": "1 płaska łyżeczka proszku do pieczenia",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 115,
+        "original_text": "5 białej z mniejszych jajek - około 170 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "białko jajka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 115,
+        "original_text": "180 g drobnego cukru - około 3/4 szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 115,
+        "original_text": "1 płaska łyżka skrobi ziemniaczanej lub proszku budyniowego",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "skrobia ziemniaczana",
+                "proszek budyniowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 115,
+        "original_text": "szczypta soli",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 115,
+        "original_text": "500 g jędrnych i nie za mokrych/soczystych śliwek",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "śliwka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 115,
+        "original_text": "2 płaskie łyżki bułki tartej - do posypania podpieczonego spodu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "bułka tarta"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 116,
+        "original_text": "1 szklanka mąki pszennej np. tortowej - 160 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna",
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 116,
+        "original_text": "200 g masła - 1 klasyczna kostka",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 116,
+        "original_text": "150 g cukru drobnego - około pół szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 116,
+        "original_text": "4 duże jajka lub 5 małych - do 250 g po rozbiciu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 116,
+        "original_text": "120 g maku suchego - około 11 czubatych łyżek",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mak suchy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 116,
+        "original_text": "1 budyń waniliowy lub kisiel cytrynowy bez cukru",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "budyń waniliowy",
+                "kisiel cytrynowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 116,
+        "original_text": "2 płaskie łyżeczki proszku do pieczenia",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 116,
+        "original_text": "skórka otarta z dużej cytryny",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "skórka z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 117,
+        "original_text": "mąka pszenna (tortowa + krupczatka)",
+        "quantity": "300 g tortowej + 100 g krupczatki",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ],
+            [
+                "mąka pszenna krupczatka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 117,
+        "original_text": "masło lub kostka roślinna do pieczenia",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "masło",
+                "kostka roślinna do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 117,
+        "original_text": "żółtka jajek",
+        "quantity": "3 żółtka",
+        "normalized_text": [
+            [
+                "żółtko jajka"
+            ]
+        ]
+    }
+]

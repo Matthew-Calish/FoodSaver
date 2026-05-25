@@ -1,0 +1,546 @@
+[
+    {
+        "recipe_id": 436,
+        "original_text": "kumin, oregano, pieprz i płatki chili",
+        "quantity": "po sporej szczypcie",
+        "normalized_text": [
+            [
+                "kumin"
+            ],
+            [
+                "oregano"
+            ],
+            [
+                "pieprz"
+            ],
+            [
+                "płatki chili"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 437,
+        "original_text": "500 g fasoli suchej \"piękny jaś\"",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "fasola sucha piękny jaś"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 437,
+        "original_text": "woda do moczenia suchej fasoli + litr wody do gotowania fasoli",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 437,
+        "original_text": "300 g boczku surowego wędzonego - bez skóry",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "boczek surowy wędzony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 437,
+        "original_text": "400 g ulubionej kiełbasy - może być lekko podsuszana",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "kiełbasa",
+                "kiełbasa podsuszana"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 437,
+        "original_text": "1 duża cebula - około 160 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cebula"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 437,
+        "original_text": "5 ząbków czosnku - około 25 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 437,
+        "original_text": "1500 g pomidorów świeżych (mogą być z puszki)",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pomidor świeży",
+                "pomidor w puszce"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 437,
+        "original_text": "30-40 g koncentratu pomidorowego",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "koncentrat pomidorowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 437,
+        "original_text": "przyprawy: 3 ziarna ziela angielskiego, 2-3 liście laurowe, łyżka majeranku, 2 płaskie łyżeczki soli, po płaskiej łyżeczce pieprzu i słodkiej papryki wędzonej",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ziele angielskie"
+            ],
+            [
+                "liść laurowy"
+            ],
+            [
+                "majeranek"
+            ],
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ],
+            [
+                "papryka słodka wędzona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 438,
+        "original_text": "szpinak mrożony w liściach",
+        "quantity": "500 g",
+        "normalized_text": [
+            [
+                "szpinak mrożony w liściach"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 438,
+        "original_text": "masło klarowane",
+        "quantity": "25 g",
+        "normalized_text": [
+            [
+                "masło klarowane"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 438,
+        "original_text": "świeży czosnek",
+        "quantity": "4 ząbki",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 438,
+        "original_text": "ser feta",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "ser feta"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 438,
+        "original_text": "świeżo mielony pieprz",
+        "quantity": "pół płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 438,
+        "original_text": "mąka pszenna np. uniwersalna",
+        "quantity": "30 g - 2 łyżki (nie czubate)",
+        "normalized_text": [
+            [
+                "mąka pszenna",
+                "mąka uniwersalna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 438,
+        "original_text": "mleko",
+        "quantity": "300 ml",
+        "normalized_text": [
+            [
+                "mleko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 438,
+        "original_text": "masło",
+        "quantity": "40 g",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 438,
+        "original_text": "gałka muszkatołowa",
+        "quantity": "szczypta",
+        "normalized_text": [
+            [
+                "gałka muszkatołowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 438,
+        "original_text": "sól",
+        "quantity": "1/4 płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 438,
+        "original_text": "płaty makaronu lasagne",
+        "quantity": "9 sztuk - około 160 g (waga suchego)",
+        "normalized_text": [
+            [
+                "makaron lasagne"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 438,
+        "original_text": "ser mozzarella w kostce - starty",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "ser mozzarella w kostce"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 439,
+        "original_text": "ryż biały ugotowany - nawet dwudniowy",
+        "quantity": "400 g",
+        "normalized_text": [
+            [
+                "ryż biały"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 439,
+        "original_text": "oliwa z oliwek",
+        "quantity": "2 łyżki",
+        "normalized_text": [
+            [
+                "oliwa z oliwek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 439,
+        "original_text": "przyprawa curry i słodka papryka",
+        "quantity": "po 2 łyżeczki",
+        "normalized_text": [
+            [
+                "przyprawa curry"
+            ],
+            [
+                "papryka słodka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 439,
+        "original_text": "płatki chili",
+        "quantity": "pół łyżeczki",
+        "normalized_text": [
+            [
+                "płatki chili"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 439,
+        "original_text": "sok z limonki - świeżo wyciśnięty",
+        "quantity": "2 łyżki",
+        "normalized_text": [
+            [
+                "sok z limonki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 439,
+        "original_text": "sos sojowy",
+        "quantity": "2 łyżki",
+        "normalized_text": [
+            [
+                "sos sojowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 439,
+        "original_text": "oliwa z oliwek",
+        "quantity": "1 łyżka",
+        "normalized_text": [
+            [
+                "oliwa z oliwek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 439,
+        "original_text": "ocet jabłkowy lub ryżowy",
+        "quantity": "1 łyżka",
+        "normalized_text": [
+            [
+                "ocet jabłkowy",
+                "ocet ryżowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 439,
+        "original_text": "syrop np. klonowy",
+        "quantity": "1 łyżka",
+        "normalized_text": [
+            [
+                "syrop",
+                "syrop klonowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 439,
+        "original_text": "ogórek świeży długi",
+        "quantity": "1 sztuka - około 250 g",
+        "normalized_text": [
+            [
+                "ogórek świeży"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 439,
+        "original_text": "dojrzałe, duże awokado",
+        "quantity": "1 sztuka",
+        "normalized_text": [
+            [
+                "awokado"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 439,
+        "original_text": "czerwona cebula",
+        "quantity": "1 średnia - około 120 g",
+        "normalized_text": [
+            [
+                "cebula czerwona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 439,
+        "original_text": "świeża mięta i kolendra - siekane",
+        "quantity": "po małej garści",
+        "normalized_text": [
+            [
+                "mięta"
+            ],
+            [
+                "kolendra"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 439,
+        "original_text": "orzechy włoskie, pekan lub nerkowce",
+        "quantity": "70 g",
+        "normalized_text": [
+            [
+                "orzech włoski",
+                "orzech pekan",
+                "nerkowiec"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 440,
+        "original_text": "młode, duże ziemniaki",
+        "quantity": "1,5 kg",
+        "normalized_text": [
+            [
+                "ziemniak"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 440,
+        "original_text": "śmietanka kremówka 30 %",
+        "quantity": "400 ml",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 30%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 440,
+        "original_text": "ser cheddar tarty",
+        "quantity": "20 g",
+        "normalized_text": [
+            [
+                "ser cheddar"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 440,
+        "original_text": "tymianek - najlepiej świeży",
+        "quantity": "około 1 łyżeczka",
+        "normalized_text": [
+            [
+                "tymianek",
+                "tymianek świeży"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 440,
+        "original_text": "masło",
+        "quantity": "10 g",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 440,
+        "original_text": "sól",
+        "quantity": "około pół łyżeczki",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 440,
+        "original_text": "pieprz",
+        "quantity": "około 1/4 łyżeczki",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 441,
+        "original_text": "400 g czerwonej kapusty - pół mniejszej główki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "kapusta czerwona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 441,
+        "original_text": "2 łyżki ulubionej oliwy lub innego oleju roślinnego",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "oliwa",
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 441,
+        "original_text": "2 łyżki octu spirytusowego 10 % lub delikatniejszego octu winnego",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ocet spirytusowy 10%",
+                "ocet winny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 441,
+        "original_text": "1 płaska łyżeczka cukru",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 441,
+        "original_text": "po sporej szczypcie soli i świeżo mielonego pieprzu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 441,
+        "original_text": "1 duża pierś z kurczaka - około 600 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pierś z kurczaka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 441,
+        "original_text": "2 łyżki ulubionej oliwy lub innego oleju roślinnego",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "oliwa",
+                "olej roślinny"
+            ]
+        ]
+    }
+]

@@ -1,0 +1,523 @@
+[
+    {
+        "recipe_id": 300,
+        "original_text": "2 szczypty płatków chili (u mnie gochugaru) lub przyprawa togarashi - siedem 7 smaków",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "płatki chili",
+                "gochugaru",
+                "przyprawa togarashi"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 300,
+        "original_text": "4 krople oleju sezamowego - można pominąć",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "olej sezamowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 301,
+        "original_text": "filet z piersi kurczaka",
+        "quantity": "1 cała pierś - 700 g",
+        "normalized_text": [
+            [
+                "filet z piersi kurczaka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 301,
+        "original_text": "słodka papryka",
+        "quantity": "2 łyżeczki",
+        "normalized_text": [
+            [
+                "papryka słodka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 301,
+        "original_text": "oregano",
+        "quantity": "1 łyżeczka",
+        "normalized_text": [
+            [
+                "oregano"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 301,
+        "original_text": "sól i pieprz",
+        "quantity": "po pół łyżeczki",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 301,
+        "original_text": "chili np. w płatkach",
+        "quantity": "1/3 łyżeczki",
+        "normalized_text": [
+            [
+                "chili",
+                "chili w płatkach"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 301,
+        "original_text": "pomidory np. malinowe lub śliwkowe",
+        "quantity": "350 g - 2-3 sztuki",
+        "normalized_text": [
+            [
+                "pomidor",
+                "pomidor malinowy",
+                "pomidor śliwkowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 301,
+        "original_text": "papryka czerwona",
+        "quantity": "250 g - 1 sztuka",
+        "normalized_text": [
+            [
+                "papryka czerwona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 301,
+        "original_text": "papryka żółta lub zielona",
+        "quantity": "250 g - 1 sztuka",
+        "normalized_text": [
+            [
+                "papryka żółta",
+                "papryka zielona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 301,
+        "original_text": "cebula",
+        "quantity": "200 g -1 średnia",
+        "normalized_text": [
+            [
+                "cebula"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 301,
+        "original_text": "marchew",
+        "quantity": "110 g - 1 średnia",
+        "normalized_text": [
+            [
+                "marchew"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 301,
+        "original_text": "czosnek",
+        "quantity": "3 ząbki",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 301,
+        "original_text": "olej do smażenia",
+        "quantity": "2 łyżki",
+        "normalized_text": [
+            [
+                "olej do smażenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 301,
+        "original_text": "mąka pszenna i skrobia ziemniaczana",
+        "quantity": "po pół łyżeczki",
+        "normalized_text": [
+            [
+                "mąka pszenna"
+            ],
+            [
+                "skrobia ziemniaczana"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 302,
+        "original_text": "filety śledziowe a'la matjas ze słonej zalewy",
+        "quantity": "500 g",
+        "normalized_text": [
+            [
+                "filet śledziowy a'la matjas w zalewie"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 302,
+        "original_text": "olej rzepakowy lub lniany",
+        "quantity": "100 ml",
+        "normalized_text": [
+            [
+                "olej rzepakowy",
+                "olej lniany"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 302,
+        "original_text": "świeże cebulki szalotki",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "szalotka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 302,
+        "original_text": "miód płynny",
+        "quantity": "1 płaska łyżeczka",
+        "normalized_text": [
+            [
+                "miód płynny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 302,
+        "original_text": "musztarda francuska",
+        "quantity": "20 g",
+        "normalized_text": [
+            [
+                "musztarda francuska"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 302,
+        "original_text": "ziele angielskie",
+        "quantity": "2 kulki",
+        "normalized_text": [
+            [
+                "ziele angielskie"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 302,
+        "original_text": "listek laurowy",
+        "quantity": "2 listki",
+        "normalized_text": [
+            [
+                "liść laurowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 302,
+        "original_text": "pieprz np. kolorowy w ziarnach",
+        "quantity": "1 płaska łyżeczka",
+        "normalized_text": [
+            [
+                "pieprz",
+                "pieprz kolorowy w ziarnach"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 302,
+        "original_text": "cynamon mielony",
+        "quantity": "1 łyżeczka",
+        "normalized_text": [
+            [
+                "cynamon mielony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 302,
+        "original_text": "goździki",
+        "quantity": "6 sztuk",
+        "normalized_text": [
+            [
+                "goździk"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 302,
+        "original_text": "anyżek",
+        "quantity": "1 \"gwiazdka\"",
+        "normalized_text": [
+            [
+                "anyż"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 302,
+        "original_text": "kardamon",
+        "quantity": "4 sztuki",
+        "normalized_text": [
+            [
+                "kardamon"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 303,
+        "original_text": "2 szklanki mąki pszennej tortowej - 320 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 303,
+        "original_text": "200 g masła - 1 klasyczna kostka",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 303,
+        "original_text": "1 małe jajko - około 50 g po rozbiciu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 303,
+        "original_text": "100 g cukru pudru - około pół szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 303,
+        "original_text": "1 płaska łyżeczka proszku do pieczenia",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 303,
+        "original_text": "1 płaska łyżka cynamonu - na spód",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cynamon"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 303,
+        "original_text": "2 kg kwaśnych jabłek - najlepiej antonówka lub szara reneta",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jabłko kwaśne",
+                "jabłko antonówka",
+                "jabłko szara reneta"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 303,
+        "original_text": "1 saszetka budyniu waniliowego bez cukru - około 40 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "budyń waniliowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 303,
+        "original_text": "kilka gałek ulubionych lodów śmietankowych",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "lody śmietankowe"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 303,
+        "original_text": "bita śmietana - można pominąć",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "bita śmietana"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 304,
+        "original_text": "mąka pszenna uniwersalna typ. 480-500",
+        "quantity": "640 g - 4 szklanki",
+        "normalized_text": [
+            [
+                "mąka pszenna uniwersalna typ 480-500"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 304,
+        "original_text": "mleko klasyczne lub roślinne",
+        "quantity": "250 ml - 1 szklanka",
+        "normalized_text": [
+            [
+                "mleko klasyczne",
+                "mleko roślinne"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 304,
+        "original_text": "drożdże świeże",
+        "quantity": "35 g",
+        "normalized_text": [
+            [
+                "drożdże świeże"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 304,
+        "original_text": "cukier drobny",
+        "quantity": "60 g",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 304,
+        "original_text": "żółtka sporych jajek",
+        "quantity": "6 sztuk - łącznie ok. 120 g",
+        "normalized_text": [
+            [
+                "żółtko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 304,
+        "original_text": "miękkie lub roztopione masło",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 304,
+        "original_text": "sól",
+        "quantity": "spora szczypta",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 304,
+        "original_text": "olej rafinowany lub smalec",
+        "quantity": "500 ml",
+        "normalized_text": [
+            [
+                "olej rafinowany",
+                "smalec"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 304,
+        "original_text": "sok z cytryny lub woda",
+        "quantity": "3 łyżki",
+        "normalized_text": [
+            [
+                "sok z cytryny",
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 304,
+        "original_text": "cukier puder",
+        "quantity": "120 g",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 305,
+        "original_text": "brzoskwinie lub morele",
+        "quantity": "500 g",
+        "normalized_text": [
+            [
+                "brzoskwinia",
+                "morela"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 305,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "240 g - 1,5 szklanki",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 305,
+        "original_text": "masło lub kostka roślinna do pieczenia",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "masło",
+                "kostka roślinna do pieczenia"
+            ]
+        ]
+    }
+]

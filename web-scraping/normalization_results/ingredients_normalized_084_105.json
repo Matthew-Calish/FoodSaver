@@ -1,0 +1,522 @@
+[
+    {
+        "recipe_id": 469,
+        "original_text": "1 łyżka oleju roślinnego - 10 ml",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 469,
+        "original_text": "750 g serków waniliowych typu danio - wyjęte wcześniej z lodówki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "serek waniliowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 469,
+        "original_text": "500 ml schłodzonej śmietanki kremówki 30 % - cały kartonik",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 30%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 469,
+        "original_text": "50 g cukru pudru - około 3 łyżki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 469,
+        "original_text": "15 g klasycznej żelatyny - 3 łyżeczki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "żelatyna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 469,
+        "original_text": "70 ml wrzątku - dopiero co przegotowana woda",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "wrzątek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 469,
+        "original_text": "1 puszka kajmaku (masa korówkowa) - 460-500 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "kajmak w puszce"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 469,
+        "original_text": "280 herbatników typu petit beurre - około 54 sztuki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "herbatnik petit beurre"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 469,
+        "original_text": "3 galaretki o smaku malinowym - 3 saszetki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "galaretka malinowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 469,
+        "original_text": "1100 ml wrzątku - dopiero co przegotowana woda",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "wrzątek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 469,
+        "original_text": "500 g malin - mrożone lub świeże",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "malina",
+                "malina mrożona",
+                "malina świeża"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 470,
+        "original_text": "wydrążona dynia hokkaido ze skórką",
+        "quantity": "pół małej - 550 g",
+        "normalized_text": [
+            [
+                "dynia hokkaido"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 470,
+        "original_text": "młody batat",
+        "quantity": "1 sztuka - 340 g po obraniu",
+        "normalized_text": [
+            [
+                "batat"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 470,
+        "original_text": "domowy bulion warzywny lub drobiowy",
+        "quantity": "800 ml",
+        "normalized_text": [
+            [
+                "bulion warzywny",
+                "bulion drobiowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 470,
+        "original_text": "masło klarowane",
+        "quantity": "30 g",
+        "normalized_text": [
+            [
+                "masło klarowane"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 470,
+        "original_text": "cebula",
+        "quantity": "1 średnia - 170 g",
+        "normalized_text": [
+            [
+                "cebula"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 470,
+        "original_text": "czosnek",
+        "quantity": "3 ząbki",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 470,
+        "original_text": "masło orzechowe - arachidowe bez dodatków",
+        "quantity": "70 g",
+        "normalized_text": [
+            [
+                "masło orzechowe"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 470,
+        "original_text": "sól",
+        "quantity": "1/2 płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 470,
+        "original_text": "pieprz",
+        "quantity": "1/3 płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 470,
+        "original_text": "ostra papryka",
+        "quantity": "1/4 płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "papryka ostra"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 470,
+        "original_text": "domowe grzanki",
+        "quantity": "dowolna ilość",
+        "normalized_text": [
+            [
+                "grzanka domowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 470,
+        "original_text": "prażone orzeszki ziemne",
+        "quantity": "dowolna ilość",
+        "normalized_text": [
+            [
+                "orzeszek ziemny prażony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 470,
+        "original_text": "oliwa z chili",
+        "quantity": "do polania porcji",
+        "normalized_text": [
+            [
+                "oliwa chili"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 470,
+        "original_text": "kwaśna śmietana",
+        "quantity": "dowolna ilość",
+        "normalized_text": [
+            [
+                "śmietana kwaśna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 470,
+        "original_text": "natka pietruszki",
+        "quantity": "do dekoracji",
+        "normalized_text": [
+            [
+                "natka pietruszki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 472,
+        "original_text": "800 g cebuli - około 5 średnich sztuk",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cebula"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 472,
+        "original_text": "750 ml wody lub lekkiego bulionu - 3 szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "woda",
+                "bulion lekki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 472,
+        "original_text": "30 g masła klarowanego lub delikatnej oliwy",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło klarowane",
+                "oliwa delikatna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 472,
+        "original_text": "400 g ziemniaków - około 3 średnie sztuki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ziemniak"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 472,
+        "original_text": "100 ml śmietanki kremówki 30 % - temp. pomieszczenia",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 30%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 472,
+        "original_text": "20 g drobno startego sera cheddar lub parmezanu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ser cheddar",
+                "parmezan"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 472,
+        "original_text": "3 ząbki czosnku - około 15 g - można pominąć",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 472,
+        "original_text": "50 ml soku jabłkowego z dodatkiem łyżki soku z cytryny",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sok jabłkowy",
+                "sok z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 472,
+        "original_text": "przyprawy: 1,5 płaskiej łyżeczki soli; po pół płaskiej łyżeczki pieprzu i słodkiej papryki; szczypta gałki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ],
+            [
+                "papryka słodka"
+            ],
+            [
+                "gałka muszkatołowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 472,
+        "original_text": "propozycja podania: prażona cebulka i natka pietruszki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cebulka prażona",
+                "natka pietruszki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 473,
+        "original_text": "mąka pszenna uniwersalna",
+        "quantity": "650 g - 4 niepełne szklanki",
+        "normalized_text": [
+            [
+                "mąka pszenna uniwersalna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 473,
+        "original_text": "masło lub kostka roślinna do pieczenia",
+        "quantity": "100 g - pół klasycznej kostki",
+        "normalized_text": [
+            [
+                "masło",
+                "kostka roślinna do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 473,
+        "original_text": "cukier drobny",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 473,
+        "original_text": "żółtka średnich lub dużych jajek",
+        "quantity": "4 sztuki - około 70-90 g",
+        "normalized_text": [
+            [
+                "żółtko jaja"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 473,
+        "original_text": "mleko, najlepiej tłuste",
+        "quantity": "250 ml - 1 szklanka",
+        "normalized_text": [
+            [
+                "mleko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 473,
+        "original_text": "świeże drożdże",
+        "quantity": "40 g",
+        "normalized_text": [
+            [
+                "drożdże"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 473,
+        "original_text": "twaróg śmietankowy",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "twaróg śmietankowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 473,
+        "original_text": "żółtka średnich lub dużych jajek",
+        "quantity": "2 sztuki",
+        "normalized_text": [
+            [
+                "żółtko jaja"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 473,
+        "original_text": "cukier wanilinowy",
+        "quantity": "30 g - 1 duża saszetka",
+        "normalized_text": [
+            [
+                "cukier wanilinowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 473,
+        "original_text": "jagody leśne lub borówki",
+        "quantity": "400 g",
+        "normalized_text": [
+            [
+                "jagoda leśna",
+                "borówka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 473,
+        "original_text": "kisiel \"słodka chwila\" np. smak cytryna",
+        "quantity": "30 g - 1 saszetka",
+        "normalized_text": [
+            [
+                "kisiel cytrynowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 473,
+        "original_text": "mąka pszenna uniwersalna",
+        "quantity": "80 g - pół szklanki",
+        "normalized_text": [
+            [
+                "mąka pszenna uniwersalna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 473,
+        "original_text": "masło lub kostka roślinna do pieczenia",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "masło",
+                "kostka roślinna do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 473,
+        "original_text": "cukier puder",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    }
+]

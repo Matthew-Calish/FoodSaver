@@ -1,0 +1,523 @@
+[
+    {
+        "recipe_id": 519,
+        "original_text": "50 g suszonej żurawiny - jedna garść (można pominąć)",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "żurawina suszona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 519,
+        "original_text": "2 łyżki oleju roślinnego - około 20 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 519,
+        "original_text": "1 łyżeczka cukru lub miodu - około 5 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier",
+                "miód"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 519,
+        "original_text": "1 łyżeczka soli - około 5 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 520,
+        "original_text": "1 i 2/3 szklanki mąki pszennej tortowej - 270 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 520,
+        "original_text": "2 duże lub 3 małe jajka - około 135 g po rozbiciu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 520,
+        "original_text": "100 ml oleju roślinnego - niecałe pół szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 520,
+        "original_text": "140 g cukru drobnego - około pół szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 520,
+        "original_text": "125 ml lekko ciepłego mleka - pół szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mleko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 520,
+        "original_text": "300 g świeżych borówek amerykańskich",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "borówka amerykańska"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 520,
+        "original_text": "2 płaskie łyżeczki proszku do pieczenia",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 521,
+        "original_text": "250 g mąki pszennej tortowej - nieco ponad 1,5 szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 521,
+        "original_text": "150 g cukru drobnego - około pół szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 521,
+        "original_text": "5 średniej wielkości jajek - około 280 g po rozbiciu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 521,
+        "original_text": "30 g kakao - 6 całkiem płaskich łyżek",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "kakao"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 521,
+        "original_text": "pół szklanki mleka - około 125 ml",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mleko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 521,
+        "original_text": "pół szklanki oleju roślinnego - około 125 ml",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 521,
+        "original_text": "500 g świeżych wiśni - waga przed wydrylowaniem",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "wiśnia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 521,
+        "original_text": "po płaskiej łyżeczce sody oczyszczonej i proszku do pieczenia",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "soda oczyszczona"
+            ],
+            [
+                "proszek do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 521,
+        "original_text": "1/3 płaskiej łyżeczki soli",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 521,
+        "original_text": "60 g czekolady gorzkiej lub deserowej - u mnie 70 %",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "czekolada gorzka 70%",
+                "czekolada deserowa 70%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 521,
+        "original_text": "80 ml mleka - około 1/3 szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mleko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 522,
+        "original_text": "2 łyżki musztardy sarepskiej lub dijon - do 40 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "musztarda sarepska",
+                "musztarda dijon"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 522,
+        "original_text": "2 łyżki masła - około 40 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 522,
+        "original_text": "1 łyżka mąki pszennej - około 15 g lub więcej",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 522,
+        "original_text": "1 szklanka bulionu warzywnego - 250 ml",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "bulion warzywny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 522,
+        "original_text": "szczypta świeżo mielonego pieprzu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 523,
+        "original_text": "śmietanka kremówka 36% - dobrze schłodzona",
+        "quantity": "500 ml",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 36%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 523,
+        "original_text": "mleko skondensowane słodzone",
+        "quantity": "400 g",
+        "normalized_text": [
+            [
+                "mleko skondensowane słodzone"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 523,
+        "original_text": "ser gorgonzola - pikantnego lub dolce",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "ser gorgonzola pikantny",
+                "ser gorgonzola dolce"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 524,
+        "original_text": "tortellini świeże lub mrożone np. ze szpinakiem",
+        "quantity": "300 g",
+        "normalized_text": [
+            [
+                "tortellini świeże",
+                "tortellini mrożone",
+                "tortellini ze szpinakiem"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 524,
+        "original_text": "cebula szalotka lub zwykła",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "cebula szalotka",
+                "cebula zwykła"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 524,
+        "original_text": "marchew",
+        "quantity": "150 g - 1 duża",
+        "normalized_text": [
+            [
+                "marchew"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 524,
+        "original_text": "korzeń pietruszki",
+        "quantity": "100 g - 1 mniejszy",
+        "normalized_text": [
+            [
+                "korzeń pietruszki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 524,
+        "original_text": "bulion warzywny lub woda",
+        "quantity": "700 ml",
+        "normalized_text": [
+            [
+                "bulion warzywny",
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 524,
+        "original_text": "serek mascarpone",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "serek mascarpone"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 524,
+        "original_text": "szpinak baby świeży",
+        "quantity": "70 g",
+        "normalized_text": [
+            [
+                "szpinak baby"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 524,
+        "original_text": "masło klarowane",
+        "quantity": "30 g",
+        "normalized_text": [
+            [
+                "masło klarowane"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 524,
+        "original_text": "czosnek",
+        "quantity": "3 ząbki",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 524,
+        "original_text": "czerwona pasta curry - można pominąć",
+        "quantity": "1 łyżeczka",
+        "normalized_text": [
+            [
+                "pasta curry czerwona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 524,
+        "original_text": "koncentrat pomidorowy",
+        "quantity": "30 g",
+        "normalized_text": [
+            [
+                "koncentrat pomidorowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 524,
+        "original_text": "sól i oregano",
+        "quantity": "po pół płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "oregano"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 524,
+        "original_text": "świeżo mielony pieprz",
+        "quantity": "1/4 łyżeczki",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 526,
+        "original_text": "szynka wieprzowa - np. kulka",
+        "quantity": "1500 g",
+        "normalized_text": [
+            [
+                "szynka wieprzowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 526,
+        "original_text": "ząbki czosnku",
+        "quantity": "4 duże",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 526,
+        "original_text": "olej roślinny np. rzepakowy",
+        "quantity": "1 łyżka",
+        "normalized_text": [
+            [
+                "olej roślinny",
+                "olej rzepakowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 526,
+        "original_text": "listki laurowe",
+        "quantity": "3 sztuki",
+        "normalized_text": [
+            [
+                "liść laurowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 526,
+        "original_text": "sól",
+        "quantity": "1 płaska łyżka",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 526,
+        "original_text": "chili",
+        "quantity": "1 płaska łyżeczka",
+        "normalized_text": [
+            [
+                "chili"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 526,
+        "original_text": "tymianek, estragon i pieprz",
+        "quantity": "po pół łyżeczki",
+        "normalized_text": [
+            [
+                "tymianek"
+            ],
+            [
+                "estragon"
+            ],
+            [
+                "pieprz"
+            ]
+        ]
+    }
+]

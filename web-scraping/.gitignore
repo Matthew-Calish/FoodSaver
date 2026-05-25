@@ -1,0 +1,14 @@
+*.json
+text_norm.py
+text_norm2.py
+html_recipes/
+*.html
+norm_tester.py
+testing.py
+recipe_matching.py
+
+!recipes.json
+!ingredient_recipeID_qty.json
+!normalization_results/*
+
+.env

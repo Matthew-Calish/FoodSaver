@@ -1,0 +1,516 @@
+[
+    {
+        "recipe_id": 446,
+        "original_text": "świeżo mielony pieprz",
+        "quantity": "1/4 płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 446,
+        "original_text": "natka pietruszki",
+        "quantity": "do podania",
+        "normalized_text": [
+            [
+                "natka pietruszki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 447,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "220 g",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 447,
+        "original_text": "jogurt naturalny",
+        "quantity": "300 g",
+        "normalized_text": [
+            [
+                "jogurt naturalny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 447,
+        "original_text": "duże jajka",
+        "quantity": "3 sztuki - 180 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 447,
+        "original_text": "cukier wanilinowy",
+        "quantity": "1 saszetka XXL - 43 g",
+        "normalized_text": [
+            [
+                "cukier wanilinowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 447,
+        "original_text": "soda oczyszczona",
+        "quantity": "pół łyżeczki",
+        "normalized_text": [
+            [
+                "soda oczyszczona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 447,
+        "original_text": "masło klarowane - do smażenia",
+        "quantity": "do 20 g",
+        "normalized_text": [
+            [
+                "masło klarowane"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 448,
+        "original_text": "1 duża, młoda cukinia - około 450 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukinia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 448,
+        "original_text": "2 większe jajka - do 120 g po rozbiciu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 448,
+        "original_text": "20 g mąki pszennej orkiszowej - 2 płaskie łyżki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna orkiszowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 448,
+        "original_text": "1 łyżka cienko siekanego szczypiorku",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "szczypiorek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 448,
+        "original_text": "przyprawy: 1 płaska łyżeczka soli; 1/4 płaskiej łyżeczki pieprzu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 448,
+        "original_text": "1 łyżka oliwy lub oleju do smażenia",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "oliwa",
+                "olej"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 449,
+        "original_text": "jajka ugotowane na twardo",
+        "quantity": "5 sztuk",
+        "normalized_text": [
+            [
+                "jajko ugotowane na twardo"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 449,
+        "original_text": "fasola czerwona z puszki",
+        "quantity": "200 g - niecała puszka",
+        "normalized_text": [
+            [
+                "fasola czerwona w puszce"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 449,
+        "original_text": "kukurydza z puszki - konserwowa",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "kukurydza w puszce konserwowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 449,
+        "original_text": "ogórki kiszone",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "ogórek kiszony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 449,
+        "original_text": "jasna część pora",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "por"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 449,
+        "original_text": "śmietana 12% lub jogurt naturalny",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "śmietana 12%",
+                "jogurt naturalny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 449,
+        "original_text": "majonez",
+        "quantity": "80 g",
+        "normalized_text": [
+            [
+                "majonez"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 449,
+        "original_text": "musztarda - nie za ostra",
+        "quantity": "40 g lub mniej",
+        "normalized_text": [
+            [
+                "musztarda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 449,
+        "original_text": "sól i pieprz",
+        "quantity": "po 1/4 łyżeczki",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 449,
+        "original_text": "szczypiorek lub natka pietruszki - do dekoracji",
+        "quantity": "dowolna ilość",
+        "normalized_text": [
+            [
+                "szczypiorek",
+                "natka pietruszki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 450,
+        "original_text": "serek wiejski np. wysokobiałkowy",
+        "quantity": "1 opakowanie - 200 g",
+        "normalized_text": [
+            [
+                "serek wiejski",
+                "serek wiejski wysokobiałkowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 450,
+        "original_text": "średniej wielkości jajka",
+        "quantity": "2 sztuki - 110 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 450,
+        "original_text": "mąka pszenna uniwersalna lub orkiszowa jasna",
+        "quantity": "120 g",
+        "normalized_text": [
+            [
+                "mąka pszenna uniwersalna",
+                "mąka orkiszowa jasna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 450,
+        "original_text": "mleko zwykłe roślinne",
+        "quantity": "40 ml",
+        "normalized_text": [
+            [
+                "mleko roślinne"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 450,
+        "original_text": "erytrol lub cukier",
+        "quantity": "30 g",
+        "normalized_text": [
+            [
+                "erytrol",
+                "cukier"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 450,
+        "original_text": "proszek do pieczenia - można pominąć",
+        "quantity": "1/3 łyżeczki",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 450,
+        "original_text": "olej roślinny - do posmarowania gofrownica",
+        "quantity": "do 10 ml",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 451,
+        "original_text": "woda",
+        "quantity": "500 ml",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 451,
+        "original_text": "pasta miso - dowolna",
+        "quantity": "2 łyżki - 40 g",
+        "normalized_text": [
+            [
+                "pasta miso"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 451,
+        "original_text": "tufu miękkie - aksamitne",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "tofu miękkie aksamitne"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 451,
+        "original_text": "łosoś surowy bez skóry",
+        "quantity": "250 g",
+        "normalized_text": [
+            [
+                "łosoś surowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 451,
+        "original_text": "suszone wodorosty wakame",
+        "quantity": "pół małej garści",
+        "normalized_text": [
+            [
+                "wodorosty wakame suszone"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 451,
+        "original_text": "makaron świeży udon lub ramen",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "makaron udon",
+                "makaron ramen"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 451,
+        "original_text": "siekany szczypiorek",
+        "quantity": "mała garść",
+        "normalized_text": [
+            [
+                "szczypiorek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 452,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "320 g - 2 szklanki",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 452,
+        "original_text": "pieczona dynia - pulpa",
+        "quantity": "280 g - 1 szklanka",
+        "normalized_text": [
+            [
+                "dynia pieczona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 452,
+        "original_text": "olej rzepakowy",
+        "quantity": "80 ml - około 1/3 szklanki",
+        "normalized_text": [
+            [
+                "olej rzepakowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 452,
+        "original_text": "mleko",
+        "quantity": "125 ml - pół szklanki",
+        "normalized_text": [
+            [
+                "mleko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 452,
+        "original_text": "duże jajka",
+        "quantity": "2 + 1 białko",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 452,
+        "original_text": "cukier trzcinowy lub zwykły",
+        "quantity": "130 g",
+        "normalized_text": [
+            [
+                "cukier trzcinowy",
+                "cukier"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 452,
+        "original_text": "przyprawa do piernika",
+        "quantity": "2 łyżeczki",
+        "normalized_text": [
+            [
+                "przyprawa do piernika"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 452,
+        "original_text": "cynamon",
+        "quantity": "1 łyżeczka",
+        "normalized_text": [
+            [
+                "cynamon"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 452,
+        "original_text": "soda oczyszczona",
+        "quantity": "1 łyżeczka",
+        "normalized_text": [
+            [
+                "soda oczyszczona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 452,
+        "original_text": "proszek do pieczenia",
+        "quantity": "pół łyżeczki",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 452,
+        "original_text": "sól",
+        "quantity": "spora szczypta",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 452,
+        "original_text": "puszysty serek typu almette",
+        "quantity": "250 g",
+        "normalized_text": [
+            [
+                "serek puszysty"
+            ]
+        ]
+    }
+]

@@ -1,0 +1,519 @@
+[
+    {
+        "recipe_id": 305,
+        "original_text": "kakao",
+        "quantity": "50 g - 5 łyżek",
+        "normalized_text": [
+            [
+                "kakao"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 305,
+        "original_text": "mleko zwykłe lub roślinne",
+        "quantity": "50 ml",
+        "normalized_text": [
+            [
+                "mleko zwykłe",
+                "mleko roślinne"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 305,
+        "original_text": "średniej wielkości jajka",
+        "quantity": "4 sztuki - 225 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 305,
+        "original_text": "cukier drobny",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 305,
+        "original_text": "cukier wanilinowy",
+        "quantity": "40 g - duża saszetka",
+        "normalized_text": [
+            [
+                "cukier wanilinowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 305,
+        "original_text": "proszek do pieczenia i soda",
+        "quantity": "po 1 płaskiej łyżeczce",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ],
+            [
+                "soda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 305,
+        "original_text": "czekolada mleczna",
+        "quantity": "80 g",
+        "normalized_text": [
+            [
+                "czekolada mleczna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 305,
+        "original_text": "czekolada gorzka 64%",
+        "quantity": "80 g",
+        "normalized_text": [
+            [
+                "czekolada gorzka 64%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 305,
+        "original_text": "śmietanka kremówka 30 %",
+        "quantity": "100 ml",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 30%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 305,
+        "original_text": "wiórki kokosowe",
+        "quantity": "15 g",
+        "normalized_text": [
+            [
+                "wiórki kokosowe"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 306,
+        "original_text": "500 ml śmietanki kremówki 30-36 % - schłodzona",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 30-36%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 306,
+        "original_text": "500 g truskawek lub malin albo jagód",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "truskawka",
+                "malina",
+                "jagoda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 306,
+        "original_text": "60 g mini bez - około 8 większych sztuk",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "beza mini"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 306,
+        "original_text": "30 g cukru pudru - około 2 nie płaskie łyżki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 306,
+        "original_text": "ewentualne dodatki: listki mięty, pasta waniliowa",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mięta listki"
+            ],
+            [
+                "pasta waniliowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 307,
+        "original_text": "młoda cukinia",
+        "quantity": "2 kg - około 6 sztuk",
+        "normalized_text": [
+            [
+                "cukinia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 307,
+        "original_text": "duże jajka",
+        "quantity": "5 sztuk - łącznie 320 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 307,
+        "original_text": "ser cheddar lub parmezan",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "ser cheddar",
+                "parmezan"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 307,
+        "original_text": "szczypiorek oraz natka pietruszka",
+        "quantity": "po 1 garści",
+        "normalized_text": [
+            [
+                "szczypiorek"
+            ],
+            [
+                "natka pietruszki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 307,
+        "original_text": "sól",
+        "quantity": "1 płaska łyżeczka",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 307,
+        "original_text": "pieprz",
+        "quantity": "pół płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 307,
+        "original_text": "masło - do wysmarowania formy",
+        "quantity": "1 łyżeczka",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 308,
+        "original_text": "mąka pszenna luksusowa typ 550",
+        "quantity": "500 g",
+        "normalized_text": [
+            [
+                "mąka pszenna luksusowa typ 550"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 308,
+        "original_text": "lekko ciepła woda",
+        "quantity": "300 ml",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 308,
+        "original_text": "oliwa",
+        "quantity": "2 łyżki",
+        "normalized_text": [
+            [
+                "oliwa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 308,
+        "original_text": "drożdże suszone",
+        "quantity": "1 saszetka - 7 g",
+        "normalized_text": [
+            [
+                "drożdże suszone"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 308,
+        "original_text": "sól",
+        "quantity": "1 płaska łyżeczka",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 308,
+        "original_text": "oliwa - do posmarowania blaszki",
+        "quantity": "1 łyżka",
+        "normalized_text": [
+            [
+                "oliwa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 308,
+        "original_text": "pulpa z pomidorów z puszki",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "pulpa z pomidorów w puszce"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 308,
+        "original_text": "koncentrat pomidorowy",
+        "quantity": "70 g",
+        "normalized_text": [
+            [
+                "koncentrat pomidorowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 308,
+        "original_text": "oregano",
+        "quantity": "1 łyżeczka",
+        "normalized_text": [
+            [
+                "oregano"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 308,
+        "original_text": "mozzarella z kostki - starta na grubych oczkach",
+        "quantity": "300 g",
+        "normalized_text": [
+            [
+                "mozzarella z kostki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 308,
+        "original_text": "salami np. pepperoni",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "salami",
+                "pepperoni"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 309,
+        "original_text": "gotowa masa makowa z puszki",
+        "quantity": "850 g",
+        "normalized_text": [
+            [
+                "masa makowa w puszce"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 309,
+        "original_text": "średnie jajka",
+        "quantity": "5 sztuk - 280 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 309,
+        "original_text": "orzechy włoskie",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "orzech włoski"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 309,
+        "original_text": "rodzynki",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "rodzynki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 309,
+        "original_text": "kandyzowane owoce np. skórka pomarańczowa",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "owoc kandyzowany",
+                "skórka pomarańczowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 309,
+        "original_text": "czekolada gorzka lub deserowa",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "czekolada gorzka",
+                "czekolada deserowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 309,
+        "original_text": "okrągłe biszkopty",
+        "quantity": "80 g",
+        "normalized_text": [
+            [
+                "biszkopt okrągły"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 309,
+        "original_text": "masło",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 309,
+        "original_text": "czekolada deserowa",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "czekolada deserowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 309,
+        "original_text": "masło",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 310,
+        "original_text": "mąka pszenna uniwersalna",
+        "quantity": "500 g",
+        "normalized_text": [
+            [
+                "mąka pszenna uniwersalna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 310,
+        "original_text": "cukier zwykły lub drobny",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "cukier zwykły",
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 310,
+        "original_text": "żółtka jajek",
+        "quantity": "6 sztuk - 120 g",
+        "normalized_text": [
+            [
+                "żółtko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 310,
+        "original_text": "masło",
+        "quantity": "120 g",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 310,
+        "original_text": "miód - najlepiej płynny",
+        "quantity": "120 g",
+        "normalized_text": [
+            [
+                "miód"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 310,
+        "original_text": "soda oczyszczona",
+        "quantity": "1 płaska łyżeczka",
+        "normalized_text": [
+            [
+                "soda oczyszczona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 310,
+        "original_text": "serek mascarpone",
+        "quantity": "250 g",
+        "normalized_text": [
+            [
+                "serek mascarpone"
+            ]
+        ]
+    }
+]

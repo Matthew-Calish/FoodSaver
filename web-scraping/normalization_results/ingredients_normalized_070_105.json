@@ -1,0 +1,522 @@
+[
+    {
+        "recipe_id": 397,
+        "original_text": "sok z limonki - świeżo wyciśnięty",
+        "quantity": "2 łyżki lub więcej",
+        "normalized_text": [
+            [
+                "sok z limonki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 398,
+        "original_text": "mielona łopatka wieprzowa",
+        "quantity": "300 g",
+        "normalized_text": [
+            [
+                "łopatka wieprzowa mielona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 398,
+        "original_text": "przyprawa do kuchni meksykańskiej",
+        "quantity": "15 g",
+        "normalized_text": [
+            [
+                "przyprawa do kuchni meksykańskiej"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 398,
+        "original_text": "mąka pszenna",
+        "quantity": "15 g",
+        "normalized_text": [
+            [
+                "mąka pszenna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 398,
+        "original_text": "batat",
+        "quantity": "1 spory - 440 g",
+        "normalized_text": [
+            [
+                "batat"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 398,
+        "original_text": "cebula",
+        "quantity": "1 spora - 180 g",
+        "normalized_text": [
+            [
+                "cebula"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 398,
+        "original_text": "papryka czerwona",
+        "quantity": "1 mała - 100 g",
+        "normalized_text": [
+            [
+                "papryka czerwona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 398,
+        "original_text": "czosnek",
+        "quantity": "4 ząbki",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 398,
+        "original_text": "fasola czerwona lub czarna z puszki",
+        "quantity": "220 g - waga po odsączeniu",
+        "normalized_text": [
+            [
+                "fasola czerwona w puszce",
+                "fasola czarna w puszce"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 398,
+        "original_text": "kukurydza konserwowa",
+        "quantity": "150 g - waga po odsączeniu",
+        "normalized_text": [
+            [
+                "kukurydza konserwowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 398,
+        "original_text": "pulpa pomidorowa np. z puszki",
+        "quantity": "400 g",
+        "normalized_text": [
+            [
+                "pulpa pomidorowa",
+                "pulpa pomidorowa w puszce"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 398,
+        "original_text": "woda lub lekki bulion",
+        "quantity": "1 litr",
+        "normalized_text": [
+            [
+                "woda",
+                "bulion lekki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 398,
+        "original_text": "olej roślinny do smażenia",
+        "quantity": "2 łyżki",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 398,
+        "original_text": "kumin - kmin rzymski oraz chili",
+        "quantity": "po 1/3 łyżeczki",
+        "normalized_text": [
+            [
+                "kumin",
+                "kmin rzymski"
+            ],
+            [
+                "chili"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 398,
+        "original_text": "sól",
+        "quantity": "pół łyżeczki",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 398,
+        "original_text": "pieczywo, grzanki lub nachos",
+        "quantity": "dowolna ilość",
+        "normalized_text": [
+            [
+                "pieczywo",
+                "grzanki",
+                "nachos"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 398,
+        "original_text": "limonka lub cytryna",
+        "quantity": "dowolna ilość",
+        "normalized_text": [
+            [
+                "limonka",
+                "cytryna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 398,
+        "original_text": "awokado lub mozzarella",
+        "quantity": "dowolna ilość",
+        "normalized_text": [
+            [
+                "awokado",
+                "mozzarella"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 398,
+        "original_text": "szczypiorek, natka pietruszki lub kolendra",
+        "quantity": "dowolna ilość",
+        "normalized_text": [
+            [
+                "szczypiorek",
+                "natka pietruszki",
+                "kolendra"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 398,
+        "original_text": "śmietana kwaśna, mleczko kokosowe lub mascarpone",
+        "quantity": "dowolna ilość",
+        "normalized_text": [
+            [
+                "śmietana kwaśna",
+                "mleczko kokosowe",
+                "mascarpone"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 399,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "100 g - trochę ponad pół szklanki",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 399,
+        "original_text": "mleko",
+        "quantity": "250 ml mleka - 1 szklanka",
+        "normalized_text": [
+            [
+                "mleko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 399,
+        "original_text": "małe jajka",
+        "quantity": "4 sztuki - 200 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 399,
+        "original_text": "cukier drobny",
+        "quantity": "100 g - około 5 czubatych łyżek",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 399,
+        "original_text": "pasta lub esencja waniliowa",
+        "quantity": "około pół łyżeczki",
+        "normalized_text": [
+            [
+                "pasta waniliowa",
+                "esencja waniliowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 399,
+        "original_text": "masło - do posmarowania formy",
+        "quantity": "do 10 g",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 399,
+        "original_text": "świeże, najlepiej małe truskawki",
+        "quantity": "400 g",
+        "normalized_text": [
+            [
+                "truskawka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 400,
+        "original_text": "mąka pszenna uniwersalna szymanowska",
+        "quantity": "320 g - 2 szklanki",
+        "normalized_text": [
+            [
+                "mąka pszenna uniwersalna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 400,
+        "original_text": "cukier drobny",
+        "quantity": "120 g",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 400,
+        "original_text": "dowolny miód płynny",
+        "quantity": "60 g",
+        "normalized_text": [
+            [
+                "miód płynny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 400,
+        "original_text": "duże jajka",
+        "quantity": "2 sztuki - 120 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 400,
+        "original_text": "masło",
+        "quantity": "110 g",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 400,
+        "original_text": "mleko zwykłe lub roślinne",
+        "quantity": "250 ml - 1 szklanka",
+        "normalized_text": [
+            [
+                "mleko zwykłe",
+                "mleko roślinne"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 400,
+        "original_text": "dżem z czarnej porzeczki lub powidła",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "dżem z czarnej porzeczki",
+                "powidła"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 400,
+        "original_text": "przyprawa do piernika",
+        "quantity": "25 g",
+        "normalized_text": [
+            [
+                "przyprawa do piernika"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 400,
+        "original_text": "kakao",
+        "quantity": "40 g",
+        "normalized_text": [
+            [
+                "kakao"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 400,
+        "original_text": "czekolada gorzka posiekana",
+        "quantity": "80 g",
+        "normalized_text": [
+            [
+                "czekolada gorzka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 400,
+        "original_text": "soda oczyszczona",
+        "quantity": "2 łyżeczki",
+        "normalized_text": [
+            [
+                "soda oczyszczona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 400,
+        "original_text": "czekolada gorzka np. 64%",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "czekolada gorzka 64%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 400,
+        "original_text": "masło",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 401,
+        "original_text": "whisky, np. bourbon",
+        "quantity": "50 ml",
+        "normalized_text": [
+            [
+                "whisky",
+                "bourbon"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 401,
+        "original_text": "świeżo wyciśnięty sok z limonki/cytryny",
+        "quantity": "25 ml",
+        "normalized_text": [
+            [
+                "sok z limonki",
+                "sok z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 401,
+        "original_text": "syrop cukrowy",
+        "quantity": "15 ml",
+        "normalized_text": [
+            [
+                "syrop cukrowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 401,
+        "original_text": "kostki lodu",
+        "quantity": "2-4 sztuki",
+        "normalized_text": [
+            [
+                "lód"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 401,
+        "original_text": "angostura bitter",
+        "quantity": "1-2 dozowania",
+        "normalized_text": [
+            [
+                "angostura bitter"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 401,
+        "original_text": "białko małego jajka kurzego",
+        "quantity": "około 20 g",
+        "normalized_text": [
+            [
+                "białko jajka kurzego"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 402,
+        "original_text": "spory kalafior",
+        "quantity": "około 800 g",
+        "normalized_text": [
+            [
+                "kalafior"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 402,
+        "original_text": "olej roślinny do smażenia",
+        "quantity": "3 łyżki",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 402,
+        "original_text": "cebula",
+        "quantity": "250 g",
+        "normalized_text": [
+            [
+                "cebula"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 402,
+        "original_text": "czosnek",
+        "quantity": "4 ząbki",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    }
+]

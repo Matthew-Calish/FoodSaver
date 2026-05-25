@@ -1,0 +1,528 @@
+[
+    {
+        "recipe_id": 376,
+        "original_text": "odrobina świeżego koperku i pieprzu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "koper"
+            ],
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 376,
+        "original_text": "80 g bułki z ziarnami - krojona na 8 kromek",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "bułka z ziarnami"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 376,
+        "original_text": "40 g plasterków szynki parmeńskiej",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "szynka parmeńska"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 376,
+        "original_text": "80 g ulubionego sera pleśniowego",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ser pleśniowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 376,
+        "original_text": "4 winogrona - około 15 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "winogrono"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 376,
+        "original_text": "do 40 g orzechów włoskich - 8 połówek",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "orzech włoski"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 376,
+        "original_text": "80 g bagietki - krojona na 8 kromek",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "bagietka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 376,
+        "original_text": "pół awokado + łyżeczka soku z cytryny i oliwy + pieprz",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "awokado"
+            ],
+            [
+                "sok z cytryny"
+            ],
+            [
+                "oliwa"
+            ],
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 376,
+        "original_text": "120 g mozzarelli z zalewy - najlepiej mini kulki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mozzarella w zalewie",
+                "mozzarella mini kulka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 376,
+        "original_text": "40 g mini pomidorków - do 8 sztuk",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pomidor mini"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 376,
+        "original_text": "listki bazylii i suszone oregano",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "bazylia listki"
+            ],
+            [
+                "oregano suszone"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 376,
+        "original_text": "80 g bułki grahamki - krojona na 8 kromek",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "bułka grahamka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 376,
+        "original_text": "40 g cienkich kabanosów",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "kabanos"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 376,
+        "original_text": "80 g ulubionej pasty - np. domowy ajvar",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pasta",
+                "ajvar"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 376,
+        "original_text": "80 g plasterków żółtego sera",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ser żółty"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 376,
+        "original_text": "25 ulubionych oliwek - u mnie kalamata",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "oliwka",
+                "oliwka kalamata"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 376,
+        "original_text": "odrobiona szczypiorku",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "szczypiorek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 376,
+        "original_text": "80 g bułki grahamki - krojona na 8 kromek",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "bułka grahamka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 376,
+        "original_text": "40 g plasterków ulubionego salami",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "salami"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 376,
+        "original_text": "40 g sera camembert np. z pieprzem",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ser camembert",
+                "ser camembert z pieprzem"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 376,
+        "original_text": "25 g mini ogórków konserwowych",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ogórek konserwowy mini"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 376,
+        "original_text": "kilka listków sałaty karbowanej",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sałata karbowana"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 376,
+        "original_text": "odrobina natki pietruszki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "natka pietruszki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 377,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "120 g",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 377,
+        "original_text": "budyń śmietankowy lub waniliowy bez cukru",
+        "quantity": "1 saszetka - 40 g",
+        "normalized_text": [
+            [
+                "budyń śmietankowy",
+                "budyń waniliowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 377,
+        "original_text": "dużej jajka",
+        "quantity": "6 sztuk - 330 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 377,
+        "original_text": "cukier drobny",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 377,
+        "original_text": "kakao",
+        "quantity": "25 g - 3 lekko czubate łyżki",
+        "normalized_text": [
+            [
+                "kakao"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 377,
+        "original_text": "proszek do pieczenia - można pominąć",
+        "quantity": "1 płaska łyżeczka",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 377,
+        "original_text": "słonecznik łuskany",
+        "quantity": "350 g",
+        "normalized_text": [
+            [
+                "słonecznik łuskany"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 377,
+        "original_text": "masło",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 377,
+        "original_text": "cukier",
+        "quantity": "70 g",
+        "normalized_text": [
+            [
+                "cukier"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 377,
+        "original_text": "chrupiący słonecznik (większość do kremu, reszta do dekoracji)",
+        "quantity": "z punku wyżej",
+        "normalized_text": [
+            [
+                "słonecznik"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 377,
+        "original_text": "kajmak z puszki - masa krówkowa",
+        "quantity": "1 puszka - 460 g",
+        "normalized_text": [
+            [
+                "kajmak w puszce",
+                "masa krówkowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 377,
+        "original_text": "masło - wcześniej wyjęte z lodówki",
+        "quantity": "250 g",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 377,
+        "original_text": "lekka kawa zbożowa z odrobiną ulubionego likieru",
+        "quantity": "120 ml",
+        "normalized_text": [
+            [
+                "kawa zbożowa",
+                "likier"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 378,
+        "original_text": "mąka pszenna uniwersalna",
+        "quantity": "650 g - 4 niepełne szklanki",
+        "normalized_text": [
+            [
+                "mąka pszenna uniwersalna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 378,
+        "original_text": "masło lub kostka roślinna do pieczenia",
+        "quantity": "100 g - pół klasycznej kostki",
+        "normalized_text": [
+            [
+                "masło",
+                "kostka roślinna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 378,
+        "original_text": "cukier drobny",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 378,
+        "original_text": "żółtka średnich lub dużych jajek",
+        "quantity": "4 sztuki - około 70 g",
+        "normalized_text": [
+            [
+                "żółtko jajka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 378,
+        "original_text": "mleko, najlepiej tłuste",
+        "quantity": "250 ml - 1 szklanka",
+        "normalized_text": [
+            [
+                "mleko",
+                "mleko tłuste"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 378,
+        "original_text": "świeże drożdże",
+        "quantity": "40 g",
+        "normalized_text": [
+            [
+                "drożdże"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 378,
+        "original_text": "borówki amerykańskie lub jagody",
+        "quantity": "400 g",
+        "normalized_text": [
+            [
+                "borówka amerykańska",
+                "jagoda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 378,
+        "original_text": "kisiel \"słodka chwila\" np. smak wiśnia",
+        "quantity": "30 g - 1 saszetka",
+        "normalized_text": [
+            [
+                "kisiel",
+                "kisiel wiśniowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 378,
+        "original_text": "biała czekolada",
+        "quantity": "60 g",
+        "normalized_text": [
+            [
+                "czekolada biała"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 378,
+        "original_text": "śmietanka kremówka 30 %",
+        "quantity": "30 g",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 30%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 379,
+        "original_text": "serek wiejski wysokobiałkowy",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "serek wiejski"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 379,
+        "original_text": "średniej wielkości dojrzały banan",
+        "quantity": "1 sztuka - 125 g po obraniu",
+        "normalized_text": [
+            [
+                "banan"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 379,
+        "original_text": "maliny",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "malina"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 379,
+        "original_text": "woda",
+        "quantity": "100 ml lub więcej",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    }
+]

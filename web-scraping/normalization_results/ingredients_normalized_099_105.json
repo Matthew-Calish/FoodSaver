@@ -1,0 +1,527 @@
+[
+    {
+        "recipe_id": 560,
+        "original_text": "cukier wanilinowy",
+        "quantity": "1 saszetka - 16 g",
+        "normalized_text": [
+            [
+                "cukier wanilinowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 560,
+        "original_text": "proszek do pieczenia",
+        "quantity": "1 płaska łyżeczka",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 560,
+        "original_text": "masło klarowane - do smażenia",
+        "quantity": "20 g",
+        "normalized_text": [
+            [
+                "masło klarowane"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 561,
+        "original_text": "słodka chałka",
+        "quantity": "pół 1 sztuki - około 250 g",
+        "normalized_text": [
+            [
+                "chałka słodka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 561,
+        "original_text": "średniej wielkości jajka",
+        "quantity": "2 sztuki",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 561,
+        "original_text": "mleko",
+        "quantity": "100 ml",
+        "normalized_text": [
+            [
+                "mleko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 561,
+        "original_text": "masło klarowane",
+        "quantity": "40 g",
+        "normalized_text": [
+            [
+                "masło klarowane"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 561,
+        "original_text": "cukier trzcinowy lub zwykły",
+        "quantity": "30 g",
+        "normalized_text": [
+            [
+                "cukier trzcinowy",
+                "cukier zwykły"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 561,
+        "original_text": "świeże lub mrożone truskawki",
+        "quantity": "700 g",
+        "normalized_text": [
+            [
+                "truskawka",
+                "truskawka mrożona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 561,
+        "original_text": "cukier trzcinowy lub zwykły",
+        "quantity": "20 g",
+        "normalized_text": [
+            [
+                "cukier trzcinowy",
+                "cukier zwykły"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 561,
+        "original_text": "skrobia ziemniaczana",
+        "quantity": "15 g",
+        "normalized_text": [
+            [
+                "skrobia ziemniaczana"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 561,
+        "original_text": "świeżo wyciśnięty sok z cytryny",
+        "quantity": "2 łyżki",
+        "normalized_text": [
+            [
+                "sok z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 561,
+        "original_text": "serek waniliowy, jogurt lub lody waniliowe",
+        "quantity": "dowolna ilość",
+        "normalized_text": [
+            [
+                "serek waniliowy",
+                "jogurt",
+                "lody waniliowe"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 561,
+        "original_text": "świeża mięta lub melisa",
+        "quantity": "kilka listków",
+        "normalized_text": [
+            [
+                "mięta",
+                "melisa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 562,
+        "original_text": "skyr naturalny - nie pitny",
+        "quantity": "800 g",
+        "normalized_text": [
+            [
+                "skyr naturalny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 562,
+        "original_text": "maliny świeże",
+        "quantity": "250 g",
+        "normalized_text": [
+            [
+                "malina"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 562,
+        "original_text": "maliny liofilizowane - można pominąć",
+        "quantity": "10-20 g",
+        "normalized_text": [
+            [
+                "malina liofilizowana"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 562,
+        "original_text": "średniej wielkości jajka",
+        "quantity": "4 sztuki - łącznie 220 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 562,
+        "original_text": "erytrol lub zwykły cukier",
+        "quantity": "140 g",
+        "normalized_text": [
+            [
+                "erytrol",
+                "cukier zwykły"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 562,
+        "original_text": "budyń bez cukru np. waniliowy",
+        "quantity": "1 saszetka - 40 g",
+        "normalized_text": [
+            [
+                "budyń",
+                "budyń waniliowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 562,
+        "original_text": "skórka otarta z cytryny - można pominąć",
+        "quantity": "z 1 dużej sztuki",
+        "normalized_text": [
+            [
+                "skórka z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 563,
+        "original_text": "makaron suchy np. świderki",
+        "quantity": "300 g",
+        "normalized_text": [
+            [
+                "makaron",
+                "makaron świderki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 563,
+        "original_text": "twaróg np. chudy",
+        "quantity": "250 g",
+        "normalized_text": [
+            [
+                "twaróg",
+                "twaróg chudy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 563,
+        "original_text": "cebula np. cukrowa",
+        "quantity": "300 g - 3 małe sztuki",
+        "normalized_text": [
+            [
+                "cebula",
+                "cebula cukrowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 563,
+        "original_text": "szczypiorek - można pominąć",
+        "quantity": "garść",
+        "normalized_text": [
+            [
+                "szczypiorek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 563,
+        "original_text": "olej roślinny do smażenia",
+        "quantity": "70 ml",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 563,
+        "original_text": "sól",
+        "quantity": "pół łyżeczki",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 563,
+        "original_text": "pieprz",
+        "quantity": "1/4 płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 564,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "160 g - 1 szklanka",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 564,
+        "original_text": "większe kwaśne jabłko np. szara reneta",
+        "quantity": "1 sztuka - 250 g",
+        "normalized_text": [
+            [
+                "jabłko kwaśne",
+                "jabłko szara reneta"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 564,
+        "original_text": "skyr naturalny w kubełku lub jogurt grecki",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "skyr naturalny",
+                "jogurt grecki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 564,
+        "original_text": "bardzo duże jajka",
+        "quantity": "2 sztuki - 125 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 564,
+        "original_text": "cukier wanilinowy",
+        "quantity": "opakowanie XXL - 43 g",
+        "normalized_text": [
+            [
+                "cukier wanilinowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 564,
+        "original_text": "cynamon, proszek do pieczenia i soda oczyszczona",
+        "quantity": "po pół płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "cynamon"
+            ],
+            [
+                "proszek do pieczenia"
+            ],
+            [
+                "soda oczyszczona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 564,
+        "original_text": "masło klarowane do smażenia",
+        "quantity": "30 g",
+        "normalized_text": [
+            [
+                "masło klarowane"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 565,
+        "original_text": "grubsze kromki ulubionego pieczywa",
+        "quantity": "2 sztuki - 110 g",
+        "normalized_text": [
+            [
+                "pieczywo"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 565,
+        "original_text": "oliwa do grzanek",
+        "quantity": "1 łyżka",
+        "normalized_text": [
+            [
+                "oliwa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 565,
+        "original_text": "burrata lub mozzarella di bufala",
+        "quantity": "1 sztuka - 120 g",
+        "normalized_text": [
+            [
+                "burrata",
+                "mozzarella di bufala"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 565,
+        "original_text": "szynka parmeńska",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "szynka parmeńska"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 565,
+        "original_text": "pistacje prażone",
+        "quantity": "10 g",
+        "normalized_text": [
+            [
+                "pistacje"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 565,
+        "original_text": "płynny miód",
+        "quantity": "3 g",
+        "normalized_text": [
+            [
+                "miód"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 565,
+        "original_text": "listki bazylii",
+        "quantity": "kilka do dekoracji",
+        "normalized_text": [
+            [
+                "bazylia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 565,
+        "original_text": "świeżo mielony pieprz",
+        "quantity": "odrobina do oprószenia grzanek",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 565,
+        "original_text": "świeże maliny - można pominąć",
+        "quantity": "do dekoracji",
+        "normalized_text": [
+            [
+                "malina"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 566,
+        "original_text": "czerwone wino wytrawne hiszpańskie, np. garnacha, merlot..",
+        "quantity": "1 butelka - 750 ml",
+        "normalized_text": [
+            [
+                "wino czerwone wytrawne",
+                "wino garnacha",
+                "wino merlot"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 566,
+        "original_text": "pomarańcza",
+        "quantity": "1 sztuka",
+        "normalized_text": [
+            [
+                "pomarańcza"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 566,
+        "original_text": "cytryna",
+        "quantity": "1 sztuka",
+        "normalized_text": [
+            [
+                "cytryna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 566,
+        "original_text": "małe jabłko",
+        "quantity": "1 sztuka",
+        "normalized_text": [
+            [
+                "jabłko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 566,
+        "original_text": "brzoskwinia lub granat - można pominąć",
+        "quantity": "1 sztuka",
+        "normalized_text": [
+            [
+                "brzoskwinia",
+                "granat"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 566,
+        "original_text": "cukier, miód lub syrop cukrowy",
+        "quantity": "2 łyżki",
+        "normalized_text": [
+            [
+                "cukier",
+                "miód",
+                "syrop cukrowy"
+            ]
+        ]
+    }
+]

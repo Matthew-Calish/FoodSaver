@@ -1,0 +1,529 @@
+[
+    {
+        "recipe_id": 411,
+        "original_text": "świeży szczypiorek",
+        "quantity": "2 łyżki",
+        "normalized_text": [
+            [
+                "szczypiorek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 411,
+        "original_text": "świeży koperek",
+        "quantity": "garść siekanego",
+        "normalized_text": [
+            [
+                "koperek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 411,
+        "original_text": "ser feta",
+        "quantity": "dowolna ilość",
+        "normalized_text": [
+            [
+                "ser feta"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 411,
+        "original_text": "cienko krojona rzodkiewka",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "rzodkiewka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 411,
+        "original_text": "cieniutkie plasterki ząbków czosnku",
+        "quantity": "2 sztuki",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 412,
+        "original_text": "280 g maki pszennej uniwersalnej - około 1 i 3/4 szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna uniwersalna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 412,
+        "original_text": "150 g masła - 3/4 klasycznej kostki o wadze 200 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 412,
+        "original_text": "80 g cukru pudru - 4 czubate łyżki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 412,
+        "original_text": "1 małe jajko - około 50 g po rozbiciu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 412,
+        "original_text": "niewielka szczypta soli",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 412,
+        "original_text": "1 saszetka budyniu waniliowego bez cukru - około 40 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "budyń waniliowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 412,
+        "original_text": "380 ml mleka - nieco ponad 1,5 szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mleko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 412,
+        "original_text": "50 g masła - 1/4 klasycznej kostki o wadze 200 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 412,
+        "original_text": "30 g cukru drobnego - około 3 łyżki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 412,
+        "original_text": "owoce: 100 g borówek; 50 g malin; 50 g truskawek oraz listki mięty",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "borówka"
+            ],
+            [
+                "malina"
+            ],
+            [
+                "truskawka"
+            ],
+            [
+                "mięta"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 413,
+        "original_text": "1 spora, podwójna pierś z kurczaka - około 700 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pierś z kurczaka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 413,
+        "original_text": "460 g cebuli cukrowej - około 3 średnie sztuki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cebula cukrowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 413,
+        "original_text": "440 g cukinii - jedna większa sztuka, cukinia zielona",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukinia zielona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 413,
+        "original_text": "800 g papryki - około 4 sztuki (mogą być różne kolory)",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "papryka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 413,
+        "original_text": "800 g dojrzałych pomidorów - około 3 spore sztuki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pomidor"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 413,
+        "original_text": "4 ząbki czosnku - około 20 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 413,
+        "original_text": "200 g koncentratu pomidorowego - mały słoiczek",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "koncentrat pomidorowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 413,
+        "original_text": "50 ml oleju roślinnego do smażenia - 1/5 szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 413,
+        "original_text": "przyprawy: po płaskiej łyżeczce soli, oregano i słodkiej papryki; po 1/3 łyżeczki majeranku, pieprzu i chili",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "oregano"
+            ],
+            [
+                "papryka słodka"
+            ],
+            [
+                "majeranek"
+            ],
+            [
+                "pieprz"
+            ],
+            [
+                "chili"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 414,
+        "original_text": "kości wołowe (najlepiej ze szpikiem)",
+        "quantity": "800 g",
+        "normalized_text": [
+            [
+                "kość wołowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 414,
+        "original_text": "wołowina np. biodrówka, antrykot",
+        "quantity": "500 g",
+        "normalized_text": [
+            [
+                "wołowina",
+                "wołowina biodrówka",
+                "wołowina antrykot"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 414,
+        "original_text": "woda",
+        "quantity": "2 litry",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 414,
+        "original_text": "cebula",
+        "quantity": "250 g",
+        "normalized_text": [
+            [
+                "cebula"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 414,
+        "original_text": "imbir świeży",
+        "quantity": "10 cm kłącza",
+        "normalized_text": [
+            [
+                "imbir"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 414,
+        "original_text": "anyżek",
+        "quantity": "5 gwiazdek",
+        "normalized_text": [
+            [
+                "anyżek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 414,
+        "original_text": "goździki",
+        "quantity": "5 sztuk",
+        "normalized_text": [
+            [
+                "goździk"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 414,
+        "original_text": "cynamon w laskach",
+        "quantity": "2 sztuki",
+        "normalized_text": [
+            [
+                "cynamon w lasce"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 414,
+        "original_text": "kolendra w ziarnach",
+        "quantity": "1 łyżeczka",
+        "normalized_text": [
+            [
+                "kolendra w ziarnach"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 414,
+        "original_text": "kardamon",
+        "quantity": "5 ziaren",
+        "normalized_text": [
+            [
+                "kardamon"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 414,
+        "original_text": "sos rybny",
+        "quantity": "4 łyżki",
+        "normalized_text": [
+            [
+                "sos rybny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 414,
+        "original_text": "cukier",
+        "quantity": "1 łyżeczka",
+        "normalized_text": [
+            [
+                "cukier"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 414,
+        "original_text": "sos hoisin",
+        "quantity": "1-2 łyżki",
+        "normalized_text": [
+            [
+                "sos hoisin"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 414,
+        "original_text": "makaron ryżowy - waga przed ugotowaniem",
+        "quantity": "250 g",
+        "normalized_text": [
+            [
+                "makaron ryżowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 414,
+        "original_text": "polędwica wołowa",
+        "quantity": "300 g",
+        "normalized_text": [
+            [
+                "polędwica wołowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 414,
+        "original_text": "limonka",
+        "quantity": "1 owoc",
+        "normalized_text": [
+            [
+                "limonka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 414,
+        "original_text": "kiełki fasoli mung",
+        "quantity": "60 g",
+        "normalized_text": [
+            [
+                "kiełki fasoli mung"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 414,
+        "original_text": "papryczki chili",
+        "quantity": "do smaku",
+        "normalized_text": [
+            [
+                "papryka chili"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 414,
+        "original_text": "świeża kolendra",
+        "quantity": "1 garść",
+        "normalized_text": [
+            [
+                "kolendra"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 414,
+        "original_text": "świeża bazylia lub mięta",
+        "quantity": "1 garść",
+        "normalized_text": [
+            [
+                "bazylia",
+                "mięta"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 415,
+        "original_text": "migdały ze skórką",
+        "quantity": "250 g",
+        "normalized_text": [
+            [
+                "migdał ze skórką"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 415,
+        "original_text": "woda",
+        "quantity": "180 ml",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 415,
+        "original_text": "cukier zwykły",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "cukier zwykły"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 415,
+        "original_text": "cukier wanilinowy",
+        "quantity": "16 g - 1 saszetka",
+        "normalized_text": [
+            [
+                "cukier wanilinowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 415,
+        "original_text": "cynamon",
+        "quantity": "4 g",
+        "normalized_text": [
+            [
+                "cynamon"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 416,
+        "original_text": "młoda cukinia",
+        "quantity": "300 g - 2 mniejsze",
+        "normalized_text": [
+            [
+                "cukinia młoda"
+            ]
+        ]
+    }
+]
