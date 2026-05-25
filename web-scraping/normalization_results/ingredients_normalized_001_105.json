@@ -1,0 +1,522 @@
+[
+    {
+        "recipe_id": 5,
+        "original_text": "sól",
+        "quantity": "1/4 łyżeczki",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 5,
+        "original_text": "gałka muszkatołowa",
+        "quantity": "spora szczypta",
+        "normalized_text": [
+            [
+                "gałka muszkatołowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 6,
+        "original_text": "ćwiartka z kurczaka lub skrzydło indycze",
+        "quantity": "do 450 g",
+        "normalized_text": [
+            [
+                "ćwiartka z kurczaka",
+                "skrzydło indycze"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 6,
+        "original_text": "młoda włoszczyzna",
+        "quantity": "1 zestaw",
+        "normalized_text": [
+            [
+                "włoszczyzna młoda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 6,
+        "original_text": "woda",
+        "quantity": "1500 ml",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 6,
+        "original_text": "sól i pieprz",
+        "quantity": "po płaskiej łyżeczce",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 6,
+        "original_text": "liść laurowy i ziele angielskie",
+        "quantity": "po 2 sztuki",
+        "normalized_text": [
+            [
+                "liść laurowy"
+            ],
+            [
+                "ziele angielskie"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 6,
+        "original_text": "młode ziemniaki",
+        "quantity": "300 g",
+        "normalized_text": [
+            [
+                "ziemniak młody"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 6,
+        "original_text": "duży pęczek botwinki z buraczkami",
+        "quantity": "500 g",
+        "normalized_text": [
+            [
+                "botwinka z buraczkami"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 6,
+        "original_text": "fasolka szparagowa żółta lub zielona",
+        "quantity": "250 g",
+        "normalized_text": [
+            [
+                "fasolka szparagowa żółta",
+                "fasolka szparagowa zielona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 6,
+        "original_text": "młoda kapusta np. stożkowa",
+        "quantity": "300 g",
+        "normalized_text": [
+            [
+                "kapusta młoda",
+                "kapusta stożkowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 6,
+        "original_text": "czosnek",
+        "quantity": "2 ząbki",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 6,
+        "original_text": "masło",
+        "quantity": "20 g",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 6,
+        "original_text": "świeżo wyciśnięty sok z cytryny",
+        "quantity": "koło 3 łyżki",
+        "normalized_text": [
+            [
+                "sok z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 6,
+        "original_text": "koperek",
+        "quantity": "duży pęczek",
+        "normalized_text": [
+            [
+                "koperek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 6,
+        "original_text": "mascarpone lub śmietana 18 % - na talerz",
+        "quantity": "dowolna ilość",
+        "normalized_text": [
+            [
+                "mascarpone",
+                "śmietana 18%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 6,
+        "original_text": "świeże pieczywo, np. bagietka",
+        "quantity": "dowolna ilość",
+        "normalized_text": [
+            [
+                "pieczywo",
+                "bagietka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 7,
+        "original_text": "klasyczne krakersy solone np. lajkonik",
+        "quantity": "234 g - do 50 sztuk",
+        "normalized_text": [
+            [
+                "krakersy solone"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 7,
+        "original_text": "śmietanka kremówka 30 % - nie z lodówki",
+        "quantity": "100 ml",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 30%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 7,
+        "original_text": "mleczka czekolada - wysokiej jakości",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "czekolada mleczna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 7,
+        "original_text": "mleko - dowolna tłustość",
+        "quantity": "1 litr",
+        "normalized_text": [
+            [
+                "mleko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 7,
+        "original_text": "budyń waniliowy bez cukru",
+        "quantity": "3 saszetki - każda po 40 g",
+        "normalized_text": [
+            [
+                "budyń waniliowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 7,
+        "original_text": "masło - najlepiej 82 %",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "masło",
+                "masło 82%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 7,
+        "original_text": "cukier drobny lub zwykły",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "cukier drobny",
+                "cukier zwykły"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 7,
+        "original_text": "cukier wanilinowy",
+        "quantity": "43 g - 1 op. XXL",
+        "normalized_text": [
+            [
+                "cukier wanilinowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 8,
+        "original_text": "młode zielone szparagi",
+        "quantity": "1 pęczek - 500 g",
+        "normalized_text": [
+            [
+                "szparagi zielone młode"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 8,
+        "original_text": "ryż do risotto arborio",
+        "quantity": "200 g - waga suchego",
+        "normalized_text": [
+            [
+                "ryż do risotto arborio"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 8,
+        "original_text": "domowy bulion drobiowy lub warzywny",
+        "quantity": "700 ml",
+        "normalized_text": [
+            [
+                "bulion drobiowy",
+                "bulion warzywny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 8,
+        "original_text": "białe, wytrawne wino lub bulion",
+        "quantity": "100 ml",
+        "normalized_text": [
+            [
+                "wino białe wytrawne",
+                "bulion"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 8,
+        "original_text": "cebula zwykła lub szalotki",
+        "quantity": "około 120 g",
+        "normalized_text": [
+            [
+                "cebula zwykła",
+                "szalotka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 8,
+        "original_text": "czosnek",
+        "quantity": "2 ząbki",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 8,
+        "original_text": "masło klarowane",
+        "quantity": "40 g",
+        "normalized_text": [
+            [
+                "masło klarowane"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 8,
+        "original_text": "parmezan",
+        "quantity": "40 g",
+        "normalized_text": [
+            [
+                "parmezan"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 8,
+        "original_text": "sól",
+        "quantity": "pół łyżeczki",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 8,
+        "original_text": "pieprz biały",
+        "quantity": "1/3 łyżeczki",
+        "normalized_text": [
+            [
+                "pieprz biały"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 9,
+        "original_text": "makaron np. pappardelle, czy fettuccine",
+        "quantity": "250 g - waga przed ugotowaniem",
+        "normalized_text": [
+            [
+                "makaron",
+                "makaron pappardelle",
+                "makaron fettuccine"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 9,
+        "original_text": "ser gorgonzola np. łagodna dolce",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "ser gorgonzola",
+                "ser gorgonzola dolce"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 9,
+        "original_text": "oliwki czarne bez pestek",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "oliwki czarne"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 9,
+        "original_text": "śmietanka kremówka 30 %",
+        "quantity": "100 ml",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 30%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 9,
+        "original_text": "masło klarowane",
+        "quantity": "15 g",
+        "normalized_text": [
+            [
+                "masło klarowane"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 9,
+        "original_text": "woda z odlewania makaronu",
+        "quantity": "50-100 ml",
+        "normalized_text": [
+            [
+                "woda z makaronu"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 9,
+        "original_text": "świeżo mielony czarny pieprz",
+        "quantity": "na gotowe porcje",
+        "normalized_text": [
+            [
+                "pieprz czarny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 10,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "320 g - 2 szklanki",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 10,
+        "original_text": "duże jajka",
+        "quantity": "3 sztuki - 185 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 10,
+        "original_text": "jogurt naturalny - nie z lodówki",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "jogurt naturalny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 10,
+        "original_text": "cukier drobny lub zwykły",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "cukier drobny",
+                "cukier zwykły"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 10,
+        "original_text": "cukier wanilinowy",
+        "quantity": "43 g - 1 opakowanie XXL",
+        "normalized_text": [
+            [
+                "cukier wanilinowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 10,
+        "original_text": "olej roślinny",
+        "quantity": "50 ml",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 10,
+        "original_text": "proszek do pieczenia",
+        "quantity": "2 płaskie łyżeczki",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 10,
+        "original_text": "młode łodygi rabarbaru",
+        "quantity": "800 g łodyg",
+        "normalized_text": [
+            [
+                "rabarbar młody"
+            ]
+        ]
+    }
+]

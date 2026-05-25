@@ -1,0 +1,550 @@
+[
+    {
+        "recipe_id": 329,
+        "original_text": "majonez",
+        "quantity": "160 g",
+        "normalized_text": [
+            [
+                "majonez"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 329,
+        "original_text": "śmietana 12 %",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "śmietana 12%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 329,
+        "original_text": "ogórki konserwowe",
+        "quantity": "80 g",
+        "normalized_text": [
+            [
+                "ogórek konserwowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 329,
+        "original_text": "grzyby marynowane np. pieczarki",
+        "quantity": "40 g",
+        "normalized_text": [
+            [
+                "grzyb marynowany",
+                "pieczarka marynowana"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 329,
+        "original_text": "cebula szalotka lub cebula czerwona",
+        "quantity": "30 g",
+        "normalized_text": [
+            [
+                "cebula szalotka",
+                "cebula czerwona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 329,
+        "original_text": "musztarda np. francuska",
+        "quantity": "1 łyżeczka",
+        "normalized_text": [
+            [
+                "musztarda",
+                "musztarda francuska"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 329,
+        "original_text": "szczypiorek świeży",
+        "quantity": "2 łyżki",
+        "normalized_text": [
+            [
+                "szczypiorek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 329,
+        "original_text": "świeżo mielony pieprz",
+        "quantity": "1/3 płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 329,
+        "original_text": "natka pietruszki",
+        "quantity": "do dekoracji",
+        "normalized_text": [
+            [
+                "natka pietruszki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 330,
+        "original_text": "6 dużych jajek rozmiar \"l\" - u mnie 380 g po rozbiciu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 330,
+        "original_text": "240 g mąki pszennej tortowej - około 1,5 szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 330,
+        "original_text": "150 g cukru drobnego - trochę ponad pół szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 330,
+        "original_text": "70 ml delikatnego oleju roślinnego",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 330,
+        "original_text": "400 g owoców - u mnie maliny i brzoskwinie z puszki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "owoc"
+            ],
+            [
+                "malina"
+            ],
+            [
+                "brzoskwinia w syropie"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 331,
+        "original_text": "1 duże i dojrzałe awokado - około 250 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "awokado"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 331,
+        "original_text": "mały kawałek czerwonej cebuli - około 30 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cebula czerwona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 331,
+        "original_text": "spora garść pomidorków np. koktajlowych - 150 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pomidor",
+                "pomidor koktajlowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 331,
+        "original_text": "125 g mozzarelli light - kulka w zalewie",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mozzarella light"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 331,
+        "original_text": "50 g ulubionej sałaty - karbowana lub dowolna mieszanka",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sałata",
+                "sałata karbowana",
+                "mieszanka sałat"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 331,
+        "original_text": "2 łyżki ulubionej oliwy - około 20 ml",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "oliwa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 331,
+        "original_text": "1-2 łyżki świeżo wyciśniętego soku z cytryny",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sok z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 331,
+        "original_text": "po szczypcie świeżo mielonego pieprzu i soli",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pieprz"
+            ],
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 331,
+        "original_text": "zioła do wyboru: bazylia, natka pietruszki, oregano",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "bazylia",
+                "natka pietruszki",
+                "oregano"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 332,
+        "original_text": "240 g ugotowanej ciecierzycy* - puszka o wadze 400 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ciecierzyca w puszce"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 332,
+        "original_text": "1 łyżka ulubionej oliwy",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "oliwa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 332,
+        "original_text": "przyprawy: 1/3 płaskiej łyżeczki słodkiej papryki; po sporej szczypcie chili, pieprzu i soli; mała szczypta kuminu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "papryka słodka"
+            ],
+            [
+                "chili"
+            ],
+            [
+                "pieprz"
+            ],
+            [
+                "sól"
+            ],
+            [
+                "kumin"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 332,
+        "original_text": "zioła świeże do wyboru: natka pietruszki; tymianek; rozmaryn; kolendra",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "natka pietruszki",
+                "tymianek",
+                "rozmaryn",
+                "kolendra"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 333,
+        "original_text": "ciecierzyca gotowana z puszki lub ze słoika*",
+        "quantity": "400 g - po odsączeniu",
+        "normalized_text": [
+            [
+                "ciecierzyca w puszce",
+                "ciecierzyca w słoiku"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 333,
+        "original_text": "ziemniaki",
+        "quantity": "400 g - około 2 sztuki",
+        "normalized_text": [
+            [
+                "ziemniak"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 333,
+        "original_text": "bulion warzywny - najlepiej domowy",
+        "quantity": "800 ml",
+        "normalized_text": [
+            [
+                "bulion warzywny",
+                "bulion warzywny domowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 333,
+        "original_text": "cebula lub por",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "cebula",
+                "por"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 333,
+        "original_text": "czosnek swieży",
+        "quantity": "2-4 ząbki",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 333,
+        "original_text": "masło klarowane lub olej do smażenia",
+        "quantity": "20 g",
+        "normalized_text": [
+            [
+                "masło klarowane",
+                "olej"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 333,
+        "original_text": "serek mascarpone",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "serek mascarpone"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 333,
+        "original_text": "sól, pieprz i kumin",
+        "quantity": "po pół płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ],
+            [
+                "kumin"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 333,
+        "original_text": "natka pietruszki",
+        "quantity": "do dekoracji",
+        "normalized_text": [
+            [
+                "natka pietruszki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 334,
+        "original_text": "mąka pszenna typ. 500 np. poznańska",
+        "quantity": "500 g",
+        "normalized_text": [
+            [
+                "mąka pszenna typ 500",
+                "mąka poznańska"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 334,
+        "original_text": "gorąca lub ciepła woda",
+        "quantity": "250 ml",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 334,
+        "original_text": "olej roślinny np. rzepakowy rafinowany",
+        "quantity": "50 ml",
+        "normalized_text": [
+            [
+                "olej roślinny",
+                "olej rzepakowy rafinowany"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 334,
+        "original_text": "sól",
+        "quantity": "1/3 łyżeczki",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 334,
+        "original_text": "śliwki",
+        "quantity": "600 g - waga przed usunięciem pestek",
+        "normalized_text": [
+            [
+                "śliwka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 334,
+        "original_text": "kisiel \"słodka chwila\" np. smak jabłko",
+        "quantity": "30 g - 1 saszetka",
+        "normalized_text": [
+            [
+                "kisiel słodka chwila",
+                "kisiel smak jabłko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 334,
+        "original_text": "cynamon",
+        "quantity": "1 łyżeczka",
+        "normalized_text": [
+            [
+                "cynamon"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 335,
+        "original_text": "1 mniejszy melon cantaloupe - około 1200 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "melon cantaloupe"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 335,
+        "original_text": "150 g szynki dojrzewającej prosciutto di parma",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "szynka dojrzewająca prosciutto di parma"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 335,
+        "original_text": "4 łyżki ulubionej oliwy lub sos balsamiczny",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "oliwa",
+                "sos balsamiczny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 335,
+        "original_text": "garść świeżej bazylii",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "bazylia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 335,
+        "original_text": "odrobina świeżo mielonego pieprzu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 336,
+        "original_text": "200 g makaronu np. świderki, rurki - waga przed ugotowaniem",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "makaron",
+                "makaron świderki",
+                "makaron rurki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 336,
+        "original_text": "3 sery burrata z zalewy - 3 x 125 g (wyjmij wcześniej z lodówki)",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "burrata"
+            ]
+        ]
+    }
+]

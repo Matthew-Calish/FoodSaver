@@ -1,0 +1,528 @@
+[
+    {
+        "recipe_id": 584,
+        "original_text": "500 ml mleka lub napoju roślinnego - 2 szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mleko",
+                "napój roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 584,
+        "original_text": "1 łyżeczka czarnego kakao lub szczypta czarnego barwnika - można pominąć",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "kakao czarne",
+                "barwnik czarny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 584,
+        "original_text": "2 łyżki cukru lub erytrolu albo stewii w proszku - do 20 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier",
+                "erytrol",
+                "stewia w proszku"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 584,
+        "original_text": "czarne ciasteczka typu oreo lub neo",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ciasteczko typu oreo",
+                "ciasteczko typu neo"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 584,
+        "original_text": "żelki w kształcie robaków, duszków itp. stworków",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "żelki w kształcie robaków",
+                "żelki w kształcie duszków"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 584,
+        "original_text": "kolorowe posypki w klimacie halloween",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "posypka kolorowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 584,
+        "original_text": "domowej roboty figurki z masy cukrowej",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "figurka z masy cukrowej"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 585,
+        "original_text": "80 g podłużnych biszkoptów - około 16 sztuk",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "biszkopt podłużny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 585,
+        "original_text": "250 g serka mascarpone - mocno schłodzony",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "serek mascarpone"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 585,
+        "original_text": "200 ml śmietanki kremówki 30 %",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 30%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 585,
+        "original_text": "80 g czekolady deserowej lub gorzkiej",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "czekolada deserowa",
+                "czekolada gorzka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 585,
+        "original_text": "125 ml parzonej kawy espresso*",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "kawa espresso"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 585,
+        "original_text": "3 płaskie łyżki kakao - około 30 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "kakao"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 585,
+        "original_text": "około 250 g \"owoców leśnych\" lub konfitury",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "owoc leśny",
+                "konfitura"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 586,
+        "original_text": "6 grubych plastrów schabu - około 700 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "schab"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 586,
+        "original_text": "1 średnia cebula - do 200 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cebula"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 586,
+        "original_text": "2 szklanki wody - 500 ml",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 586,
+        "original_text": "3 łyżki oleju roślinnego do smażenia",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 586,
+        "original_text": "4 listki laurowe",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "liść laurowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 586,
+        "original_text": "4 ziarna ziela angielskiego",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ziele angielskie"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 586,
+        "original_text": "przyprawy: łyżeczka słodkiej papryki; po pół płaskiej łyżeczki soli i oregano; 1/3 płaskiej łyżeczki pieprzu; szczypta chili",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "papryka słodka"
+            ],
+            [
+                "sól"
+            ],
+            [
+                "oregano"
+            ],
+            [
+                "pieprz"
+            ],
+            [
+                "chili"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 586,
+        "original_text": "2 łyżki oleju lub masła np. klarowanego - do 30 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "olej",
+                "masło",
+                "masło klarowane"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 586,
+        "original_text": "2 płaksie łyżki mąki pszennej - 20 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 587,
+        "original_text": "świeży makaron udon",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "makaron udon"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 587,
+        "original_text": "czosnek",
+        "quantity": "3 ząbki",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 587,
+        "original_text": "masło klarowane",
+        "quantity": "20 g",
+        "normalized_text": [
+            [
+                "masło klarowane"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 587,
+        "original_text": "sos sojowy",
+        "quantity": "2 łyżki",
+        "normalized_text": [
+            [
+                "sos sojowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 587,
+        "original_text": "lao gan ma - chrupiące chili w oleju",
+        "quantity": "1 łyżeczka",
+        "normalized_text": [
+            [
+                "lao gan ma"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 587,
+        "original_text": "parmezan",
+        "quantity": "10 g",
+        "normalized_text": [
+            [
+                "parmezan"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 587,
+        "original_text": "sezam prażony",
+        "quantity": "3 gramy",
+        "normalized_text": [
+            [
+                "sezam prażony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 587,
+        "original_text": "świeży szczypiorek",
+        "quantity": "1 łyżka",
+        "normalized_text": [
+            [
+                "szczypiorek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 587,
+        "original_text": "świeże żółtko jajka - można pominąć",
+        "quantity": "1 sztuka",
+        "normalized_text": [
+            [
+                "żółtko jajka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 588,
+        "original_text": "120 g łodyg młodego selera naciowego - 2-3 sztuki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "seler naciowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 588,
+        "original_text": "2 malutkie lub 1 duży banan - do 200 g miąższu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "banan"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 588,
+        "original_text": "250 ml wody lub soku jabłkowego - 1 szklanka",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "woda",
+                "sok jabłkowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 588,
+        "original_text": "200 g miąższu jabłka lub 2 dojrzałe owoce kiwi",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jabłko",
+                "kiwi"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 588,
+        "original_text": "3 łyżki świeżo wyciśniętego soku z cytryny lub z limonki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sok z cytryny",
+                "sok z limonki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 591,
+        "original_text": "makaron spaghetti n.5",
+        "quantity": "300 g suchego - waga przed ugotowaniem",
+        "normalized_text": [
+            [
+                "makaron spaghetti"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 591,
+        "original_text": "pęczek zielonych szparagów",
+        "quantity": "650 g",
+        "normalized_text": [
+            [
+                "szparag zielony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 591,
+        "original_text": "boczek surowy wędzony",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "boczek surowy wędzony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 591,
+        "original_text": "małe jajka",
+        "quantity": "2 sztuki",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 591,
+        "original_text": "żółtka małych jajek",
+        "quantity": "4 sztuki",
+        "normalized_text": [
+            [
+                "żółtko jajka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 591,
+        "original_text": "tarty ser pecorino romano lub parmezan",
+        "quantity": "40 g",
+        "normalized_text": [
+            [
+                "ser pecorino romano",
+                "parmezan"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 591,
+        "original_text": "świeżo mielony pieprz",
+        "quantity": "pół płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 592,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "240 g - 1,5 szklanki",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 592,
+        "original_text": "mleko - wyjęte wcześniej z lodówki",
+        "quantity": "250 ml - 1 szklanka",
+        "normalized_text": [
+            [
+                "mleko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 592,
+        "original_text": "cukier wanilinowy",
+        "quantity": "1 saszetka XXL - 43 g",
+        "normalized_text": [
+            [
+                "cukier wanilinowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 592,
+        "original_text": "średniej wielkości jajka - wyjęte wcześniej z lodówki",
+        "quantity": "2 sztuki - 100 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 592,
+        "original_text": "drożdże świeże",
+        "quantity": "25 g",
+        "normalized_text": [
+            [
+                "drożdże świeże"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 592,
+        "original_text": "krążki ananasa z puszki",
+        "quantity": "12 krążków - około 430 g",
+        "normalized_text": [
+            [
+                "ananas w puszce"
+            ]
+        ]
+    }
+]

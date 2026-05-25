@@ -1,0 +1,541 @@
+[
+    {
+        "recipe_id": 357,
+        "original_text": "900 g piersi z kurczaka - np. 1,5 piersi",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pierś z kurczaka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 357,
+        "original_text": "1 szklanka ryżu białego np. basmati - 230 g (waga suchego ryżu)",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ryż biały",
+                "ryż basmati"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 357,
+        "original_text": "1 czerwona papryka - około 240 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "papryka czerwona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 357,
+        "original_text": "1 zielona cukinia lub papryka - około 320 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukinia zielona",
+                "papryka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 357,
+        "original_text": "1 żółta cukinia lub papryka - około 220 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukinia żółta",
+                "papryka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 357,
+        "original_text": "6 ząbków czosnku - około 30 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 357,
+        "original_text": "4 łyżki oliwy lub innego oleju do smażenia - 40 ml",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "oliwa",
+                "olej"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 357,
+        "original_text": "przyprawy: 2 łyżeczki mieszanki ziół włoskich; 1 łyżeczka soli, po pół łyżeczki pieprzu, słodkiej papryki, cukru i chili",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mieszanka ziół włoskich"
+            ],
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ],
+            [
+                "papryka słodka"
+            ],
+            [
+                "cukier"
+            ],
+            [
+                "chili"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 358,
+        "original_text": "400 g mąki pszennej tortowej - około 2,5 szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 358,
+        "original_text": "300 g pomidorów krojonych z puszki - 1 szklanka",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pomidor krojony w puszce"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 358,
+        "original_text": "1 duży, dojrzały banan - około 130 g miąższu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "banan"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 358,
+        "original_text": "130 g cukru drobnego - około pół szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 358,
+        "original_text": "100 g powideł śliwkowych, ulubionego dżemu lub konfitur",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "powidła śliwkowe",
+                "dżem",
+                "konfitura"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 358,
+        "original_text": "125 ml oleju roślinnego np. rzepakowego - pół szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "olej roślinny",
+                "olej rzepakowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 358,
+        "original_text": "4 płaskie łyżki przyprawy do piernika",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "przyprawa do piernika"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 358,
+        "original_text": "2 łyżki kakao - do 20 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "kakao"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 358,
+        "original_text": "po łyżeczce proszku do pieczenia i sody oczyszczonej",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ],
+            [
+                "soda oczyszczona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 359,
+        "original_text": "płatki owsiane np. górskie",
+        "quantity": "80 g - 8 łyżek",
+        "normalized_text": [
+            [
+                "płatki owsiane",
+                "płatki owsiane górskie"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 359,
+        "original_text": "woda",
+        "quantity": "350 ml",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 359,
+        "original_text": "mleko zwykłe lub roślinne",
+        "quantity": "100 ml",
+        "normalized_text": [
+            [
+                "mleko zwykłe",
+                "mleko roślinne"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 359,
+        "original_text": "średniej wielkości jabłko",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "jabłko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 359,
+        "original_text": "cukier trzcinowy",
+        "quantity": "1 łyżka",
+        "normalized_text": [
+            [
+                "cukier trzcinowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 359,
+        "original_text": "masło",
+        "quantity": "5 gramów",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 359,
+        "original_text": "cynamon",
+        "quantity": "pół łyżeczki",
+        "normalized_text": [
+            [
+                "cynamon"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 360,
+        "original_text": "zielone szparagi",
+        "quantity": "1 pęczek - 350 g",
+        "normalized_text": [
+            [
+                "szparagi zielone"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 360,
+        "original_text": "ciasto francuskie",
+        "quantity": "1 klasyczne opakowanie - 230 g",
+        "normalized_text": [
+            [
+                "ciasto francuskie"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 360,
+        "original_text": "boczek wędzony w plastrach",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "boczek wędzony w plastrach"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 360,
+        "original_text": "parmezan tarty",
+        "quantity": "10 g",
+        "normalized_text": [
+            [
+                "parmezan"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 360,
+        "original_text": "oliwa",
+        "quantity": "1 łyżka",
+        "normalized_text": [
+            [
+                "oliwa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 360,
+        "original_text": "płatki migdałów",
+        "quantity": "20 g",
+        "normalized_text": [
+            [
+                "płatki migdałów"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 360,
+        "original_text": "jajko przepiórcze lub żółtko małego jajka",
+        "quantity": "1 sztuka",
+        "normalized_text": [
+            [
+                "jajko przepiórcze",
+                "żółtko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 360,
+        "original_text": "sól i pieprz",
+        "quantity": "po szczypcie",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 361,
+        "original_text": "200 g ciasteczek typu digestive (owsiane, pełnoziarniste)",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ciasteczko digestive",
+                "ciasteczko owsiane",
+                "ciasteczko pełnoziarniste"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 361,
+        "original_text": "80 g miękkiego masła - lub trochę więcej",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 361,
+        "original_text": "2 łyżki kakao - do 20 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "kakao"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 361,
+        "original_text": "1 kg mielonego twarogu np. gęsty z kubełka",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "twaróg mielony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 361,
+        "original_text": "1 puszka kajmaku (masa korówkowa) - 460 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "kajmak w puszce"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 361,
+        "original_text": "30 g żelatyny spożywczej - około 3 łyżki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "żelatyna spożywcza"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 361,
+        "original_text": "120 ml wrzątku - niecałe pół szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "wrzątek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 361,
+        "original_text": "500 g świeżych wiśni - waga przed drylowaniem",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "wiśnia świeża"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 361,
+        "original_text": "1 galaretka np. o smaku wiśniowym",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "galaretka",
+                "galaretka wiśniowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 361,
+        "original_text": "400 ml wrzątku - do rozpuszczenia galaretki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "wrzątek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 362,
+        "original_text": "twarożek wysokobiałkowy - serek wiejski",
+        "quantity": "200 g - 1 opakowanie",
+        "normalized_text": [
+            [
+                "twarożek wysokobiałkowy",
+                "serek wiejski"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 362,
+        "original_text": "mąka pszenna chlebowa typ. 750",
+        "quantity": "60 g",
+        "normalized_text": [
+            [
+                "mąka pszenna chlebowa 750"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 362,
+        "original_text": "małe jajka",
+        "quantity": "2 sztuki",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 362,
+        "original_text": "erytrol",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "erytrol"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 362,
+        "original_text": "proszek do pieczenia i soda oczyszczona",
+        "quantity": "po pół płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ],
+            [
+                "soda oczyszczona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 362,
+        "original_text": "masło klarowane - do smażenia",
+        "quantity": "10 g",
+        "normalized_text": [
+            [
+                "masło klarowane"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 363,
+        "original_text": "mąka pszenna np. typ. 500",
+        "quantity": "400 g - ok. 2,5 szklanki",
+        "normalized_text": [
+            [
+                "mąka pszenna",
+                "mąka pszenna 500"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 363,
+        "original_text": "masło",
+        "quantity": "200 g - 1 klasyczna kostka",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    }
+]

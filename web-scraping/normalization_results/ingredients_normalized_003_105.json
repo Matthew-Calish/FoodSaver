@@ -1,0 +1,538 @@
+[
+    {
+        "recipe_id": 15,
+        "original_text": "sól",
+        "quantity": "pół płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 15,
+        "original_text": "mąka krupczatka - do podsypania",
+        "quantity": "do 20 g",
+        "normalized_text": [
+            [
+                "mąka krupczatka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 16,
+        "original_text": "makaron spaghetti",
+        "quantity": "500 g - waga przed ugotowaniem",
+        "normalized_text": [
+            [
+                "makaron spaghetti"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 16,
+        "original_text": "mielona łopatka wieprzowa",
+        "quantity": "1 kg",
+        "normalized_text": [
+            [
+                "łopatka wieprzowa mielona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 16,
+        "original_text": "pulpa pomidorowa z puszki",
+        "quantity": "1 puszka - 400 g",
+        "normalized_text": [
+            [
+                "pulpa pomidorowa w puszce"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 16,
+        "original_text": "koncentrat pomidorowy",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "koncentrat pomidorowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 16,
+        "original_text": "oliwa lub olej do smażenia",
+        "quantity": "5 łyżek",
+        "normalized_text": [
+            [
+                "oliwa",
+                "olej"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 16,
+        "original_text": "cebula",
+        "quantity": "1 sztuka - 160 g",
+        "normalized_text": [
+            [
+                "cebula"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 16,
+        "original_text": "czosnek",
+        "quantity": "5 ząbków",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 16,
+        "original_text": "oregano suszone",
+        "quantity": "1 płaska łyżka",
+        "normalized_text": [
+            [
+                "oregano suszone"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 16,
+        "original_text": "sól i pieprz",
+        "quantity": "po pół płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 16,
+        "original_text": "parmezan tarty lub mozzarella z kostki",
+        "quantity": "dowolna ilość",
+        "normalized_text": [
+            [
+                "parmezan",
+                "mozzarella z kostki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 16,
+        "original_text": "bazylia lub natka pietruszki",
+        "quantity": "do dekoracji",
+        "normalized_text": [
+            [
+                "bazylia",
+                "natka pietruszki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 17,
+        "original_text": "duże jajka - ugotowane na twardo",
+        "quantity": "5 sztuk",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 17,
+        "original_text": "fasola czerwona z puszki",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "fasola czerwona w puszce"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 17,
+        "original_text": "kukurydza z puszki - konserwowa",
+        "quantity": "60 g",
+        "normalized_text": [
+            [
+                "kukurydza konserwowa w puszce"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 17,
+        "original_text": "majonez",
+        "quantity": "60 g",
+        "normalized_text": [
+            [
+                "majonez"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 17,
+        "original_text": "awokado - można pominąć",
+        "quantity": "60 g",
+        "normalized_text": [
+            [
+                "awokado"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 17,
+        "original_text": "sok z limonki - świeżo wyciśnięty",
+        "quantity": "1-2 łyżeczki",
+        "normalized_text": [
+            [
+                "sok z limonki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 17,
+        "original_text": "sól, pieprz, kumin i płatki chili",
+        "quantity": "po sporej szczypcie",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ],
+            [
+                "kumin"
+            ],
+            [
+                "płatki chili"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 18,
+        "original_text": "mleko pełnotłuste 3,2%, owsiane lub sojowe \"barista\"",
+        "quantity": "320 ml",
+        "normalized_text": [
+            [
+                "mleko pełnotłuste 3,2%"
+            ],
+            [
+                "mleko owsiane"
+            ],
+            [
+                "mleko sojowe barista"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 18,
+        "original_text": "wysokiej jakości proszek matcha (najlepiej klasy ceremonialnej lub latte)",
+        "quantity": "2 g - ok. 1 płaska łyżeczka lub 2 miarki chashaku)",
+        "normalized_text": [
+            [
+                "proszek matcha",
+                "proszek matcha ceremonialny",
+                "proszek matcha latte"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 18,
+        "original_text": "gorąca woda o temperaturze około 70-80°c",
+        "quantity": "60-70 ml",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 19,
+        "original_text": "biała kiełbasa - parzona lub surowa",
+        "quantity": "600 g lub więcej",
+        "normalized_text": [
+            [
+                "biała kiełbasa parzona",
+                "biała kiełbasa surowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 19,
+        "original_text": "ziemniaki",
+        "quantity": "do 1 kg",
+        "normalized_text": [
+            [
+                "ziemniak"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 19,
+        "original_text": "cebula",
+        "quantity": "250 g",
+        "normalized_text": [
+            [
+                "cebula"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 19,
+        "original_text": "marchew lub papryka np. czerwona",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "marchew",
+                "papryka",
+                "papryka czerwona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 19,
+        "original_text": "olej roślinny",
+        "quantity": "4 łyżki",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 19,
+        "original_text": "lekki bulion np. warzywny",
+        "quantity": "do 100 ml",
+        "normalized_text": [
+            [
+                "bulion",
+                "bulion warzywny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 19,
+        "original_text": "czosnek",
+        "quantity": "4 ząbki",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 19,
+        "original_text": "majeranek",
+        "quantity": "1 łyżka",
+        "normalized_text": [
+            [
+                "majeranek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 19,
+        "original_text": "sól i pieprz",
+        "quantity": "po pół łyżeczki",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 19,
+        "original_text": "natka pietruszki",
+        "quantity": "do podania",
+        "normalized_text": [
+            [
+                "natka pietruszki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 20,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "240 g",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 20,
+        "original_text": "budyń śmietankowy lub waniliowy bez cukru",
+        "quantity": "1 saszetka - 40 g",
+        "normalized_text": [
+            [
+                "budyń śmietankowy",
+                "budyń waniliowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 20,
+        "original_text": "ser ricotta - wyjęty wcześnie z lodówki",
+        "quantity": "250 g - małe opakowanie",
+        "normalized_text": [
+            [
+                "ser ricotta"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 20,
+        "original_text": "duże jajka - wyjęte wcześnie z lodówki",
+        "quantity": "3 sztuki - 165 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 20,
+        "original_text": "cukier drobny",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 20,
+        "original_text": "cukier wanilinowy",
+        "quantity": "1 saszetka XXL - 43 g",
+        "normalized_text": [
+            [
+                "cukier wanilinowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 20,
+        "original_text": "olej roślinny",
+        "quantity": "100 ml",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 20,
+        "original_text": "masło",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 20,
+        "original_text": "proszek do pieczenia i soda oczyszczona",
+        "quantity": "po 1 płaskiej łyżeczce",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ],
+            [
+                "soda oczyszczona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 20,
+        "original_text": "śmietanka kremówka 36 %",
+        "quantity": "80 ml",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 36%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 20,
+        "original_text": "czekolada biała",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "czekolada biała"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 20,
+        "original_text": "skórka otarta z cytryny",
+        "quantity": "z 1 sztuki",
+        "normalized_text": [
+            [
+                "skórka z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 20,
+        "original_text": "prażone płatki migdałów",
+        "quantity": "40 g",
+        "normalized_text": [
+            [
+                "płatki migdałów prażone"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 20,
+        "original_text": "jadalne suszone płatki kwiatów",
+        "quantity": "piwonia lub róża",
+        "normalized_text": [
+            [
+                "płatki kwiatów jadalne suszone"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 21,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "280 g",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 21,
+        "original_text": "dojrzałe mango lub pulpa z puszki",
+        "quantity": "350 g",
+        "normalized_text": [
+            [
+                "mango",
+                "pulpa z mango w puszce"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 21,
+        "original_text": "budynie śmietankowe lub waniliowe bez cukru",
+        "quantity": "2 saszetki = 2 x 40 g",
+        "normalized_text": [
+            [
+                "budyń śmietankowy",
+                "budyń waniliowy"
+            ]
+        ]
+    }
+]

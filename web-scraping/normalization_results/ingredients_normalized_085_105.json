@@ -1,0 +1,523 @@
+[
+    {
+        "recipe_id": 475,
+        "original_text": "wołowina - łopatka, mostek lub karczek",
+        "quantity": "1500 g",
+        "normalized_text": [
+            [
+                "wołowina łopatka",
+                "wołowina mostek",
+                "wołowina karczek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 475,
+        "original_text": "boczek surowy wędzony lub parzony",
+        "quantity": "250 g",
+        "normalized_text": [
+            [
+                "boczek surowy wędzony",
+                "boczek parzony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 475,
+        "original_text": "czerwone, wytrawne wino np. merlot",
+        "quantity": "500 ml",
+        "normalized_text": [
+            [
+                "wino czerwone wytrawne",
+                "wino merlot"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 475,
+        "original_text": "domowy bulion wołowy",
+        "quantity": "500 ml",
+        "normalized_text": [
+            [
+                "bulion wołowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 475,
+        "original_text": "pieczarki białe np. malutkie",
+        "quantity": "350 g",
+        "normalized_text": [
+            [
+                "pieczarka biała"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 475,
+        "original_text": "marchew",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "marchew"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 475,
+        "original_text": "cebula",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "cebula"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 475,
+        "original_text": "czosnek",
+        "quantity": "4 ząbki",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 475,
+        "original_text": "koncentrat pomidorowy",
+        "quantity": "2 łyżki",
+        "normalized_text": [
+            [
+                "koncentrat pomidorowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 475,
+        "original_text": "olej rośliny do smażenia",
+        "quantity": "2 łyżki",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 475,
+        "original_text": "masło klarowane",
+        "quantity": "2 łyżki - około 30 g",
+        "normalized_text": [
+            [
+                "masło klarowane"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 475,
+        "original_text": "mąka pszenna np. uniwersalna",
+        "quantity": "2 łyżki - około 30 g",
+        "normalized_text": [
+            [
+                "mąka pszenna",
+                "mąka pszenna uniwersalna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 475,
+        "original_text": "świeży tymianek",
+        "quantity": "kilka gałązek",
+        "normalized_text": [
+            [
+                "tymianek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 475,
+        "original_text": "natka pietruszki",
+        "quantity": "kilka gałązek",
+        "normalized_text": [
+            [
+                "natka pietruszki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 475,
+        "original_text": "listek laurowy",
+        "quantity": "2 sztuki",
+        "normalized_text": [
+            [
+                "listek laurowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 475,
+        "original_text": "sól",
+        "quantity": "pół łyżeczki",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 475,
+        "original_text": "pieprz",
+        "quantity": "1/3 łyżeczki",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 476,
+        "original_text": "1 kg wołowiny zrazowej - zrazówka",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "wołowina zrazowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 476,
+        "original_text": "3 cebule - około 580 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cebula"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 476,
+        "original_text": "pół szklanki wody - 125 ml",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 476,
+        "original_text": "olej lub oliwa - 50 ml",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "olej",
+                "oliwa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 476,
+        "original_text": "2 listki laurowe",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "listek laurowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 476,
+        "original_text": "1 płaska łyżka słodkiej papryki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "papryka słodka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 476,
+        "original_text": "po płaskiej łyżeczce pieprzu i tymianku",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pieprz"
+            ],
+            [
+                "tymianek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 476,
+        "original_text": "2 łyżki sosu sojowego lub pół łyżeczki soli",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sos sojowy",
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 476,
+        "original_text": "1 płaska łyżeczka cukru np. trzcinowego",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier",
+                "cukier trzcinowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 476,
+        "original_text": "1,5 płaskiej łyżki skrobi ziemniaczanej",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "skrobia ziemniaczana"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 477,
+        "original_text": "młoda kapusta np. stożkowa",
+        "quantity": "około 700 g - u mnie pół główki",
+        "normalized_text": [
+            [
+                "kapusta młoda",
+                "kapusta stożkowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 477,
+        "original_text": "ulubiony makaron - waga przed ugotowaniem",
+        "quantity": "250 g",
+        "normalized_text": [
+            [
+                "makaron"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 477,
+        "original_text": "boczek surowy wędzony w plastrach lub w kawałku",
+        "quantity": "300 g",
+        "normalized_text": [
+            [
+                "boczek surowy wędzony w plastrach",
+                "boczek surowy wędzony w kawałku"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 477,
+        "original_text": "cebula",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "cebula"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 477,
+        "original_text": "woda lub lekki bulion",
+        "quantity": "250 ml - 1 szklanka",
+        "normalized_text": [
+            [
+                "woda",
+                "bulion lekki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 477,
+        "original_text": "koperek świeży",
+        "quantity": "spora garść",
+        "normalized_text": [
+            [
+                "koperek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 477,
+        "original_text": "pieprz",
+        "quantity": "pół łyżeczki",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 478,
+        "original_text": "ugotowane, mączyste ziemniaki",
+        "quantity": "600 g",
+        "normalized_text": [
+            [
+                "ziemniak mączysty"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 478,
+        "original_text": "twaróg półtłusty",
+        "quantity": "250 g",
+        "normalized_text": [
+            [
+                "twaróg półtłusty"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 478,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "160 g - 1 szklanka",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 478,
+        "original_text": "skrobia ziemniaczana",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "skrobia ziemniaczana"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 478,
+        "original_text": "duże jajko",
+        "quantity": "1 sztuka",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 478,
+        "original_text": "sól",
+        "quantity": "spora szczypta",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 479,
+        "original_text": "400 g mrożonego mango - 1 sztuka pokrojona w kostkę",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mango mrożone"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 479,
+        "original_text": "160 g mrożonego ananasa z puszki - 4 pokrojone krążki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ananas mrożony w puszce"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 479,
+        "original_text": "2 średnie banany - 200 g po obraniu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "banan"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 479,
+        "original_text": "80 g mleczka kokosowego - 3 pełne łyżki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mleczko kokosowe"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 479,
+        "original_text": "dekoracja: plasterki bananów, wiórki kokosowe, kandyzowane owoce",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "banan"
+            ],
+            [
+                "wiórki kokosowe"
+            ],
+            [
+                "owoc kandyzowany"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 480,
+        "original_text": "buraki pieczone",
+        "quantity": "400 g",
+        "normalized_text": [
+            [
+                "burak pieczony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 480,
+        "original_text": "roladka sera koziego",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "roladka sera koziego"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 480,
+        "original_text": "orzechy włoskie",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "orzech włoski"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 480,
+        "original_text": "sałata np. rukola",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "sałata",
+                "rukola"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 480,
+        "original_text": "oliwa z oliwek",
+        "quantity": "4 łyżki",
+        "normalized_text": [
+            [
+                "oliwa z oliwek"
+            ]
+        ]
+    }
+]

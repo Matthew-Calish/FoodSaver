@@ -1,0 +1,556 @@
+[
+    {
+        "recipe_id": 129,
+        "original_text": "800 g skyru naturalnego - nie pitny",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "skyr naturalny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 129,
+        "original_text": "3 duże lub 4 małe jajka - do 200 g po rozbiciu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 129,
+        "original_text": "120 g erytrolu lub zwykłego cukru",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "erytrol",
+                "cukier"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 129,
+        "original_text": "1 saszetka budyniu waniliowego bez cukru - 40 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "budyń waniliowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 129,
+        "original_text": "250 g małych moreli - około 5 sztuk",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "morela"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 129,
+        "original_text": "1 płaska łyżka skrobi ziemniaczanej - można pominąć",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "skrobia ziemniaczana"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 130,
+        "original_text": "200 g łososia wędzonego na zimno",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "łosoś wędzony na zimno"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 130,
+        "original_text": "100 g ulubionej mieszanki sałat - u mnie z rukolą",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mieszanka sałat",
+                "rukola"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 130,
+        "original_text": "pół czerwonej papryki - do 80 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "papryka czerwona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 130,
+        "original_text": "3 małe cebulki szalotki - około 40 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "szalotka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 130,
+        "original_text": "4 kawałki suszonego pomidora z oleju (około 60 g) + 2 łyżki oleju ze słoika",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pomidor suszony w oleju"
+            ],
+            [
+                "olej z pomidorów suszonych"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 130,
+        "original_text": "3-4 łyżki świeżo wyciśniętego soku z cytryny",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sok z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 130,
+        "original_text": "50 g orzechów pinii lub włoskich",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "orzech pinii",
+                "orzech włoski"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 130,
+        "original_text": "do podania: natka pietruszki, świeżo mielony pieprz, ewentualnie oliwa",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "natka pietruszki"
+            ],
+            [
+                "pieprz"
+            ],
+            [
+                "oliwa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 131,
+        "original_text": "300 g mąki pszennej tortowej - niecałe dwie szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 131,
+        "original_text": "4 średnie, dojrzałe banany - 400 g samej pulpy",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "banan"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 131,
+        "original_text": "100 g prawdziwego masła - pół klasycznej kostki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 131,
+        "original_text": "150 g jasnego miodu - płynny lub półpłynny",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "miód jasny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 131,
+        "original_text": "3 łyżki dobrej przyprawy do piernika - około 30 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "przyprawa do piernika"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 131,
+        "original_text": "2 łyżeczki sody oczyszczonej - około 10 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "soda oczyszczona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 131,
+        "original_text": "1 łyżeczka kakao - około 5 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "kakao"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 131,
+        "original_text": "1/3 płaskiej łyżeczki soli",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 131,
+        "original_text": "ewentualne dodatki: banan + kakao i cynamon; polewa czekoladowa",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "banan"
+            ],
+            [
+                "kakao"
+            ],
+            [
+                "cynamon"
+            ],
+            [
+                "polewa czekoladowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 132,
+        "original_text": "800 g karkówki wieprzowej - ewentualnie tłustsza łopatka",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "karkówka wieprzowa",
+                "łopatka wieprzowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 132,
+        "original_text": "4 ząbki czosnku - około 20 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 132,
+        "original_text": "po małej garści siekanych ziół: mięta, oregano i tymianek",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mięta"
+            ],
+            [
+                "oregano"
+            ],
+            [
+                "tymianek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 132,
+        "original_text": "3 łyżki soku z cytryny i łyżeczka startej skórki z cytryny",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sok z cytryny"
+            ],
+            [
+                "skórka z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 132,
+        "original_text": "po płaskiej łyżeczce soli i słodkiej papryki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "papryka słodka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 132,
+        "original_text": "1/3 płaskiej łyżeczki pieprzu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 132,
+        "original_text": "3 łyżki oliwy",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "oliwa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 132,
+        "original_text": "6 x chlebek pita - np. z mojego przepisu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "chlebek pita"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 132,
+        "original_text": "sos tzatziki - np. z mojego przepisu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sos tzatziki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 132,
+        "original_text": "warzywa: sałata; pomidory; cebula, ogórki; mięta",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sałata"
+            ],
+            [
+                "pomidor"
+            ],
+            [
+                "cebula"
+            ],
+            [
+                "ogórek"
+            ],
+            [
+                "mięta"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 133,
+        "original_text": "800 g piersi z kurczaka - 1 bardzo duża lub 2 małe",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pierś z kurczaka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 133,
+        "original_text": "20 g mąki pszennej - 1 pełna łyżka",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 133,
+        "original_text": "20 g tartego parmezanu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "parmezan"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 133,
+        "original_text": "2 łyżki masła klarowanego - do 40 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło klarowane"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 133,
+        "original_text": "przyprawy: płaska łyżeczka soli, pół płaskiej łyżeczki pieprzu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 133,
+        "original_text": "150 ml śmietanki kremówki 30 %",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 30%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 133,
+        "original_text": "200 ml wody lub lekkiego bulionu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "woda",
+                "bulion"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 133,
+        "original_text": "1 większa cebula - do 200 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cebula"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 133,
+        "original_text": "6 ząbków czosnku - około 30 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 133,
+        "original_text": "30 g tartego parmezanu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "parmezan"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 133,
+        "original_text": "2 łyżki masła klarowanego - do 40 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło klarowane"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 133,
+        "original_text": "natka pietruszki lub oregano - kilka listków",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "natka pietruszki",
+                "oregano"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 133,
+        "original_text": "do oproszenia sosu: świeżo mielony pieprz, tarty parmezan",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pieprz"
+            ],
+            [
+                "parmezan"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 135,
+        "original_text": "2 kg świeżo zebranych malin",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "malina"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 135,
+        "original_text": "500-600 g dowolnego cukru",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 135,
+        "original_text": "sok z jednej cytryny",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sok z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 135,
+        "original_text": "2 kg świeżo zebranych malin",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "malina"
+            ]
+        ]
+    }
+]

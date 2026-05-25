@@ -1,0 +1,534 @@
+[
+    {
+        "recipe_id": 572,
+        "original_text": "czosnek",
+        "quantity": "2 ząbki",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 572,
+        "original_text": "zwykła woda",
+        "quantity": "50 ml",
+        "normalized_text": [
+            [
+                "woda zwykła"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 572,
+        "original_text": "ocet ryżowy",
+        "quantity": "10 ml",
+        "normalized_text": [
+            [
+                "ocet ryżowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 572,
+        "original_text": "cukier lub syrop. np. klonowy",
+        "quantity": "1 łyżka",
+        "normalized_text": [
+            [
+                "cukier",
+                "syrop klonowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 572,
+        "original_text": "płatki chili",
+        "quantity": "szczypta",
+        "normalized_text": [
+            [
+                "płatki chili"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 572,
+        "original_text": "szczypiorek lub/oraz prażony sezam",
+        "quantity": "dowolna ilość",
+        "normalized_text": [
+            [
+                "szczypiorek"
+            ],
+            [
+                "sezam prażony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 573,
+        "original_text": "4 małe lub 3 duże jajka - do 200 g po rozbiciu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 573,
+        "original_text": "150 ml mleka - około 3/5 szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mleko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 573,
+        "original_text": "100 g mąki pszennej tortowej - około 4 czubate łyżki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 573,
+        "original_text": "1 łyżka cukru wanilinowego lub waniliowego",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier wanilinowy",
+                "cukier waniliowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 573,
+        "original_text": "szczypta soli",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 573,
+        "original_text": "1 łyżka masła klarowanego - około 15 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło klarowane"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 573,
+        "original_text": "dowolne owoce: truskawki, maliny, jagody, morele..",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "owoc",
+                "truskawka",
+                "malina",
+                "jagoda",
+                "morela"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 573,
+        "original_text": "bita śmietana lub mascarpone z cukrem",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "bita śmietana"
+            ],
+            [
+                "mascarpone"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 574,
+        "original_text": "100 g pieczywa - najlepiej bułka paryska",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pieczywo",
+                "bułka paryska"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 574,
+        "original_text": "3 łyżki ulubionej oliwy lub innego oleju roślinnego do smażenia",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "oliwa",
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 574,
+        "original_text": "przyprawy: po pół łyżeczki suszonego czosnku, tymianku i słodkiej papryki; po sporej szczypcie soli i pieprzu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "czosnek suszony"
+            ],
+            [
+                "tymianek"
+            ],
+            [
+                "papryka słodka"
+            ],
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 575,
+        "original_text": "czekolada gorzka 64 %",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "czekolada gorzka 64%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 575,
+        "original_text": "cukier",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "cukier"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 575,
+        "original_text": "masło",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 575,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "140 g",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 575,
+        "original_text": "średniej wielkości jajka",
+        "quantity": "3 sztuki - około 165 g",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 575,
+        "original_text": "sól",
+        "quantity": "1/4 łyżeczki",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 575,
+        "original_text": "twaróg śmietankowy lub inny mielony",
+        "quantity": "400 g",
+        "normalized_text": [
+            [
+                "twaróg śmietankowy",
+                "twaróg mielony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 575,
+        "original_text": "średniej wielkości jajko",
+        "quantity": "1 sztuka - 55 g",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 575,
+        "original_text": "cukier wanilinowy",
+        "quantity": "45 g - duże opakowanie",
+        "normalized_text": [
+            [
+                "cukier wanilinowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 575,
+        "original_text": "skrobia ziemniaczana",
+        "quantity": "20 g",
+        "normalized_text": [
+            [
+                "skrobia ziemniaczana"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 575,
+        "original_text": "frużelina wiśniowa",
+        "quantity": "300 g",
+        "normalized_text": [
+            [
+                "frużelina wiśniowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 575,
+        "original_text": "wiśnie świeże drylowane",
+        "quantity": "300 g",
+        "normalized_text": [
+            [
+                "wiśnia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 576,
+        "original_text": "400 - 500 g mięsa z kurczaka z rosołu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mięso z kurczaka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 576,
+        "original_text": "2 marchewki z rosołu - 180 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "marchewka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 576,
+        "original_text": "1 pietruszka z rosołu - 170 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pietruszka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 576,
+        "original_text": "niecałe 2,5 szklanki odlanego rosołu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "rosół"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 576,
+        "original_text": "100 g mrożonego groszku",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "groszek mrożony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 576,
+        "original_text": "2 łyżki mąki pszennej",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 576,
+        "original_text": "2 łyżki masła klarowanego",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło klarowane"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 576,
+        "original_text": "po szczypcie soli i pieprzu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 577,
+        "original_text": "ciasteczka typu digestive (owsiane, pełnoziarniste)",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "ciasteczko digestive",
+                "ciasteczko owsiane",
+                "ciasteczko pełnoziarniste"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 577,
+        "original_text": "masło",
+        "quantity": "40 g",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 577,
+        "original_text": "kakao",
+        "quantity": "20 g",
+        "normalized_text": [
+            [
+                "kakao"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 577,
+        "original_text": "twaróg mielony np. dobry w wiaderka",
+        "quantity": "500 g",
+        "normalized_text": [
+            [
+                "twaróg mielony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 577,
+        "original_text": "ser mascarpone",
+        "quantity": "250 g",
+        "normalized_text": [
+            [
+                "ser mascarpone"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 577,
+        "original_text": "śmietanka kremówka 30 %",
+        "quantity": "300 ml",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 30%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 577,
+        "original_text": "czekolada mleczna",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "czekolada mleczna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 577,
+        "original_text": "czekolada deserowa",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "czekolada deserowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 577,
+        "original_text": "cukier puder",
+        "quantity": "50 g lub więcej",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 577,
+        "original_text": "kakao",
+        "quantity": "30 g",
+        "normalized_text": [
+            [
+                "kakao"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 577,
+        "original_text": "żelatyna spożywcza",
+        "quantity": "15 g",
+        "normalized_text": [
+            [
+                "żelatyna spożywcza"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 577,
+        "original_text": "wrzątek - gorąca woda",
+        "quantity": "70 ml",
+        "normalized_text": [
+            [
+                "wrzątek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 577,
+        "original_text": "śmietanka kremówka 30 %",
+        "quantity": "90 ml",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 30%"
+            ]
+        ]
+    }
+]

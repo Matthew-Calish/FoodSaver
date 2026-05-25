@@ -1,0 +1,519 @@
+[
+    {
+        "recipe_id": 431,
+        "original_text": "kawa rozpuszczalna - można pominąć",
+        "quantity": "1 łyżeczka",
+        "normalized_text": [
+            [
+                "kawa rozpuszczalna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 431,
+        "original_text": "ziarna kawy do dekoracji - można pominąć",
+        "quantity": "dowolna ilość",
+        "normalized_text": [
+            [
+                "ziarno kawy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 431,
+        "original_text": "kakao do dekoracji - można pominąć",
+        "quantity": "płaska łyżeczka",
+        "normalized_text": [
+            [
+                "kakao"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 432,
+        "original_text": "spore pomidory np. malinowe",
+        "quantity": "2 sztuki - 450 g",
+        "normalized_text": [
+            [
+                "pomidor",
+                "pomidor malinowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 432,
+        "original_text": "duże jajka",
+        "quantity": "3 sztuki lub więcej",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 432,
+        "original_text": "cebula",
+        "quantity": "1 sztuka - 120 g",
+        "normalized_text": [
+            [
+                "cebula"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 432,
+        "original_text": "oliwa",
+        "quantity": "2 łyżki",
+        "normalized_text": [
+            [
+                "oliwa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 432,
+        "original_text": "świeże ząbki czosnku",
+        "quantity": "2 sztuki",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 432,
+        "original_text": "szpinak np. baby",
+        "quantity": "50 g - spora garść lub więcej",
+        "normalized_text": [
+            [
+                "szpinak",
+                "szpinak baby"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 432,
+        "original_text": "ser feta",
+        "quantity": "70 g",
+        "normalized_text": [
+            [
+                "ser feta"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 432,
+        "original_text": "sól i oregano suszone",
+        "quantity": "po 1/3 łyżeczki",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "oregano suszone"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 432,
+        "original_text": "świeżo mielony pieprz",
+        "quantity": "1/4 łyżeczki",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 432,
+        "original_text": "do podania: natka pietruszki",
+        "quantity": "dowolna ilość",
+        "normalized_text": [
+            [
+                "natka pietruszki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 433,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "160 g - 1 szklanka",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 433,
+        "original_text": "białka jajek",
+        "quantity": "250 g - z około 8 średnich jajek",
+        "normalized_text": [
+            [
+                "białko jaja"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 433,
+        "original_text": "cukier drobny",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 433,
+        "original_text": "olej roślinny",
+        "quantity": "110 ml",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 433,
+        "original_text": "wiórki kokosowe",
+        "quantity": "2 łyżki - 18 g",
+        "normalized_text": [
+            [
+                "wiórki kokosowe"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 433,
+        "original_text": "kakao",
+        "quantity": "1 łyżka - 8 g",
+        "normalized_text": [
+            [
+                "kakao"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 433,
+        "original_text": "skórka otarta z połowy pomarańczy",
+        "quantity": "15 g",
+        "normalized_text": [
+            [
+                "skórka pomarańczowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 433,
+        "original_text": "proszek do pieczenia",
+        "quantity": "1 płaska łyżeczka",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 434,
+        "original_text": "polędwiczka wieprzowa",
+        "quantity": "1 sztuka - 500 g",
+        "normalized_text": [
+            [
+                "polędwiczka wieprzowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 434,
+        "original_text": "świeżo mielony pieprz",
+        "quantity": "pół płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 434,
+        "original_text": "masło klarowane",
+        "quantity": "2 łyżki",
+        "normalized_text": [
+            [
+                "masło klarowane"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 434,
+        "original_text": "cebula np. cukrowa",
+        "quantity": "1 sztuka - 140 g",
+        "normalized_text": [
+            [
+                "cebula",
+                "cebula cukrowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 434,
+        "original_text": "czosnek",
+        "quantity": "5 ząbków",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 434,
+        "original_text": "oliwa z oliwek",
+        "quantity": "3 łyżki",
+        "normalized_text": [
+            [
+                "oliwa z oliwek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 434,
+        "original_text": "musztarda francuska",
+        "quantity": "2 płaskie łyżki",
+        "normalized_text": [
+            [
+                "musztarda francuska"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 434,
+        "original_text": "musztarda delikatesowa łagodna",
+        "quantity": "1 płaska łyżka",
+        "normalized_text": [
+            [
+                "musztarda delikatesowa łagodna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 434,
+        "original_text": "sos sojowy",
+        "quantity": "3 łyżki",
+        "normalized_text": [
+            [
+                "sos sojowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 434,
+        "original_text": "śmietanka kremówka 30 %",
+        "quantity": "5 łyżek",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 30%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 434,
+        "original_text": "oregano i tymianek - świeże",
+        "quantity": "po łyżeczce",
+        "normalized_text": [
+            [
+                "oregano świeże"
+            ],
+            [
+                "tymianek świeży"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 434,
+        "original_text": "woda lub bulion warzywny",
+        "quantity": "100 ml",
+        "normalized_text": [
+            [
+                "woda",
+                "bulion warzywny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 435,
+        "original_text": "200 g ciasteczek typu digestive (owsiane, pełnoziarniste)",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ciasteczko digestive",
+                "ciasteczko owsiane",
+                "ciasteczko pełnoziarniste"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 435,
+        "original_text": "2 łyżki masła - około 30 - 40 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 435,
+        "original_text": "1 niepełna łyżka kakao - około 7 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "kakao"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 435,
+        "original_text": "1kg półtłustego lub tłustego twarogu lub wysokiej jakości sera twarogowego mielonego",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "twaróg półtłusty",
+                "twaróg tłusty",
+                "ser twarogowy mielony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 435,
+        "original_text": "4 bardzo duże jajka - łącznie około 270 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 435,
+        "original_text": "150 g cukru drobnego lub erytrolu - około pół szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier drobny",
+                "erytrol"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 435,
+        "original_text": "1 saszetka budyniu waniliowego bez cukru - około 40 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "budyń waniliowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 435,
+        "original_text": "150 g wiśni bez cukru - konfitura",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "konfitura z wiśni"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 435,
+        "original_text": "100 g pomarańczy bez cukru - konfitura",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "konfitura z pomarańczy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 436,
+        "original_text": "filety śledziowe a'la matjas z oleju",
+        "quantity": "300 g",
+        "normalized_text": [
+            [
+                "filet śledziowy a'la matjas w oleju"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 436,
+        "original_text": "czerwona fasola konserwowa",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "fasola czerwona konserwowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 436,
+        "original_text": "kukurydza konserwowa",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "kukurydza konserwowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 436,
+        "original_text": "ananas z puszki",
+        "quantity": "150 g - 4 krążki",
+        "normalized_text": [
+            [
+                "ananas w puszce"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 436,
+        "original_text": "papryka czerwona marynowana",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "papryka czerwona marynowana"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 436,
+        "original_text": "cebula zwykła lub czerwona",
+        "quantity": "30 g",
+        "normalized_text": [
+            [
+                "cebula zwykła",
+                "cebula czerwona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 436,
+        "original_text": "szczypiorek świeży",
+        "quantity": "spora garść",
+        "normalized_text": [
+            [
+                "szczypiorek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 436,
+        "original_text": "olej rzepakowy lub lniany",
+        "quantity": "30 ml",
+        "normalized_text": [
+            [
+                "olej rzepakowy",
+                "olej lniany"
+            ]
+        ]
+    }
+]

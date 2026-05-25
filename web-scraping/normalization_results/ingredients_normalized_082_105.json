@@ -1,0 +1,522 @@
+[
+    {
+        "recipe_id": 458,
+        "original_text": "cukier trzcinowy",
+        "quantity": "30 g",
+        "normalized_text": [
+            [
+                "cukier trzcinowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 458,
+        "original_text": "cynamon mielony",
+        "quantity": "8 g",
+        "normalized_text": [
+            [
+                "cynamon mielony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 458,
+        "original_text": "do podania: lody waniliowe",
+        "quantity": "dowolna ilość",
+        "normalized_text": [
+            [
+                "lód waniliowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 459,
+        "original_text": "ulubiony makaron np. rurki, czy świderki",
+        "quantity": "300 g - waga przed ugotowaniem",
+        "normalized_text": [
+            [
+                "makaron",
+                "makaron rurki",
+                "makaron świderki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 459,
+        "original_text": "jagody świeże lub mrożone",
+        "quantity": "300 g",
+        "normalized_text": [
+            [
+                "jagoda",
+                "jagoda mrożona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 459,
+        "original_text": "cukier zwykły lub wanilinowy",
+        "quantity": "30 g",
+        "normalized_text": [
+            [
+                "cukier zwykły",
+                "cukier wanilinowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 459,
+        "original_text": "śmietanka kremówka 30 %",
+        "quantity": "100 ml",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 30%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 459,
+        "original_text": "sok z cytryny lub limonki",
+        "quantity": "2 łyżki",
+        "normalized_text": [
+            [
+                "sok z cytryny",
+                "sok z limonki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 459,
+        "original_text": "do podania: serek waniliowy lub twaróg",
+        "quantity": "130 g",
+        "normalized_text": [
+            [
+                "serek waniliowy",
+                "twaróg"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 460,
+        "original_text": "500 g mielonej łopatki wieprzowej lub wołowej",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "łopatka wieprzowa mielona",
+                "łopatka wołowa mielona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 460,
+        "original_text": "1 płaska łyżka mieszanki przypraw do kuchni meksykańskiej",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mieszanka przypraw do kuchni meksykańskiej"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 460,
+        "original_text": "1 puszka fasoli czerwonej lub czarnej - 400 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "fasola czerwona w puszce",
+                "fasola czarna w puszce"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 460,
+        "original_text": "3 łyżki koncentratu pomidorowego - około 40 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "koncentrat pomidorowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 460,
+        "original_text": "1 duża czerwona cebula - około 200 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cebula czerwona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 460,
+        "original_text": "2 łyżki oleju do smażenia",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "olej do smażenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 460,
+        "original_text": "2 ząbki czosnku - około 10 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 460,
+        "original_text": "puszka kukurydzy konserwowej - 400 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "kukurydza konserwowa w puszce"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 460,
+        "original_text": "200 g sałaty lodowej lub pekińskiej",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sałata lodowa",
+                "sałata pekińska"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 460,
+        "original_text": "300 g świeżych pomidorów",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pomidor"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 460,
+        "original_text": "150 g ogórków konserwowych - około 4 sztuki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ogórek konserwowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 460,
+        "original_text": "120 g tartego żółtego sera",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ser żółty tarty"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 460,
+        "original_text": "200 g ulubionego majonezu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "majonez"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 460,
+        "original_text": "200 g śmietany kwaśnej 12 % lub 18 %",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "śmietana kwaśna 12%",
+                "śmietana kwaśna 18%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 460,
+        "original_text": "garść świeżej kolendry lub natki pietruszki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "kolendra",
+                "natka pietruszki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 460,
+        "original_text": "chipsy kukurydziane \"nachosy\" - dowolny smak",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "chipsy kukurydziane nachosy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 461,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "280 g",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 461,
+        "original_text": "serek wiejski np. wysokobiałkowy",
+        "quantity": "200 g - 1 mały kubełek",
+        "normalized_text": [
+            [
+                "serek wiejski",
+                "serek wiejski wysokobiałkowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 461,
+        "original_text": "większe jajka",
+        "quantity": "3 sztuki - minimum 170 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 461,
+        "original_text": "szynka w plasterkach",
+        "quantity": "60 g",
+        "normalized_text": [
+            [
+                "szynka w plasterkach"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 461,
+        "original_text": "parmezan - starty",
+        "quantity": "30 g",
+        "normalized_text": [
+            [
+                "parmezan"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 461,
+        "original_text": "proszek do pieczenia",
+        "quantity": "2 płaskie łyżeczki",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 461,
+        "original_text": "sól i oregano",
+        "quantity": "po pół płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "oregano"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 461,
+        "original_text": "olej do smażenia",
+        "quantity": "do 300 ml",
+        "normalized_text": [
+            [
+                "olej do smażenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 462,
+        "original_text": "3 płaskie łyżki musztardy np. dijon - około 30 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "musztarda",
+                "musztarda dijon"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 462,
+        "original_text": "3 żółtka średnich jajek - do 60 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "żółtko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 462,
+        "original_text": "3 łyżki miękkiego masła - do 60 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 462,
+        "original_text": "3 łyżki soku z cytryny - 30 ml",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sok z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 462,
+        "original_text": "6 łyżek śmietanki 30 % - 40 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "śmietanka 30%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 463,
+        "original_text": "kapusta kiszona",
+        "quantity": "800 g",
+        "normalized_text": [
+            [
+                "kapusta kiszona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 463,
+        "original_text": "pieczarki",
+        "quantity": "400 g",
+        "normalized_text": [
+            [
+                "pieczarka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 463,
+        "original_text": "cebula",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "cebula"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 463,
+        "original_text": "marchew",
+        "quantity": "120 g",
+        "normalized_text": [
+            [
+                "marchew"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 463,
+        "original_text": "olej do smażenia",
+        "quantity": "100 ml",
+        "normalized_text": [
+            [
+                "olej do smażenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 463,
+        "original_text": "listki laurowe",
+        "quantity": "2",
+        "normalized_text": [
+            [
+                "liść laurowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 463,
+        "original_text": "ziele angielskie",
+        "quantity": "2 kulki",
+        "normalized_text": [
+            [
+                "ziele angielskie"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 463,
+        "original_text": "pieprz i sól",
+        "quantity": "po 3/4 płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "pieprz"
+            ],
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 464,
+        "original_text": "2 pełne szklanki płatków owsianych górskich - 260 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "płatek owsiany górski"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 464,
+        "original_text": "pół szklanki orzechów nerkowca lub migdałów - 90 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "orzech nerkowca",
+                "migdał"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 464,
+        "original_text": "50 g pestek słonecznika - dwie małe garście",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pestki słonecznika"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 464,
+        "original_text": "3 łyżki jasnego sezamu - 25 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sezam jasny"
+            ]
+        ]
+    }
+]

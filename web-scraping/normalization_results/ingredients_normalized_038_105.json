@@ -1,0 +1,536 @@
+[
+    {
+        "recipe_id": 208,
+        "original_text": "cukier drobny",
+        "quantity": "170 g",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 208,
+        "original_text": "średniej wielkości jajka",
+        "quantity": "3 sztuki - 165 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 208,
+        "original_text": "olej roślinny",
+        "quantity": "120 ml - niecałe pół szklanki",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 208,
+        "original_text": "proszek do pieczenia i soda oczyszczona",
+        "quantity": "po 1 płaskiej łyżeczce",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ],
+            [
+                "soda oczyszczona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 208,
+        "original_text": "zott primo cremoness z wanilią",
+        "quantity": "2 opakowania - 2 x 200 g",
+        "normalized_text": [
+            [
+                "jogurt z wanilią"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 208,
+        "original_text": "owoce: maliny, borówki, truskawki..",
+        "quantity": "około 100 g łącznie",
+        "normalized_text": [
+            [
+                "owoc"
+            ],
+            [
+                "malina"
+            ],
+            [
+                "borówka"
+            ],
+            [
+                "truskawka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 209,
+        "original_text": "130 g podłużnych biszkoptów - około 16 sztuk",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "biszkopt podłużny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 209,
+        "original_text": "2 budynie śmietankowe lub waniliowe bez cukru - 2 x 40 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "budyń śmietankowy",
+                "budyń waniliowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 209,
+        "original_text": "625 ml mleka lub napoju roślinnego - 2,5 szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mleko",
+                "napój roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 209,
+        "original_text": "50 g masła - 1/4 klasycznej kostki o wadze 200 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 209,
+        "original_text": "4 płaskie łyżki cukru - około 40 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 209,
+        "original_text": "2 galaretki np. truskawkowe - 2 x saszetka po 77 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "galaretka",
+                "galaretka truskawkowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 209,
+        "original_text": "750 ml wrzątku - 3 szklanki ugotowanej wody",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 209,
+        "original_text": "500 go owoców - np. truskawki + maliny",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "owoc"
+            ],
+            [
+                "truskawka"
+            ],
+            [
+                "malina"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 210,
+        "original_text": "3 kg dojrzałych pomidorów - mogą być różne odmiany",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pomidor"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 210,
+        "original_text": "1 płaska łyżka dowolnej soli - około 10-15 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 212,
+        "original_text": "wódka 40 %",
+        "quantity": "500 ml",
+        "normalized_text": [
+            [
+                "wódka 40%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 212,
+        "original_text": "wiórki kokosowe",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "wiórki kokosowe"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 212,
+        "original_text": "mleko zagęszczone niesłodzone 7,5 %",
+        "quantity": "500 ml",
+        "normalized_text": [
+            [
+                "mleko zagęszczone niesłodzone 7,5%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 212,
+        "original_text": "mleko skondensowane słodzone",
+        "quantity": "300 g",
+        "normalized_text": [
+            [
+                "mleko skondensowane słodzone"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 213,
+        "original_text": "twaróg chudy - nie mielony",
+        "quantity": "250 g",
+        "normalized_text": [
+            [
+                "twaróg chudy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 213,
+        "original_text": "średniej wielkości jajka",
+        "quantity": "3 sztuki",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 213,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "80 g - pół szklanki",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 213,
+        "original_text": "erytrol",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "erytrol"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 213,
+        "original_text": "masło klarowane - można pominąć",
+        "quantity": "10 g",
+        "normalized_text": [
+            [
+                "masło klarowane"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 214,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "1 szklanka - 160 g",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 214,
+        "original_text": "jogurt naturalny",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "jogurt naturalny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 214,
+        "original_text": "małe jajka",
+        "quantity": "3 sztuki - do 150 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 214,
+        "original_text": "duży, dojrzały banan - ugnieciony",
+        "quantity": "do 130 g miąższu",
+        "normalized_text": [
+            [
+                "banan"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 214,
+        "original_text": "cukier zwykły lub drobny albo erytrol",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "cukier zwykły",
+                "cukier drobny",
+                "erytrol"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 214,
+        "original_text": "soda oczyszczona",
+        "quantity": "1 płaska łyżeczka",
+        "normalized_text": [
+            [
+                "soda oczyszczona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 214,
+        "original_text": "masło klarowane - do smażenia",
+        "quantity": "20 g",
+        "normalized_text": [
+            [
+                "masło klarowane"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 215,
+        "original_text": "plastry schabu - u mnie od karczku",
+        "quantity": "7 sztuk - 700 g",
+        "normalized_text": [
+            [
+                "schab"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 215,
+        "original_text": "bulion wołowy lub warzywny",
+        "quantity": "500 ml",
+        "normalized_text": [
+            [
+                "bulion wołowy",
+                "bulion warzywny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 215,
+        "original_text": "olej lub oliwa",
+        "quantity": "3 łyżki",
+        "normalized_text": [
+            [
+                "olej",
+                "oliwa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 215,
+        "original_text": "papryka czerwona lub żółta",
+        "quantity": "1 sztuka - 200 g",
+        "normalized_text": [
+            [
+                "papryka czerwona",
+                "papryka żółta"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 215,
+        "original_text": "cebula",
+        "quantity": "2 średnie - 340 g",
+        "normalized_text": [
+            [
+                "cebula"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 215,
+        "original_text": "czosnek",
+        "quantity": "3 ząbki",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 215,
+        "original_text": "koncentrat pomidorowy",
+        "quantity": "1 pełna łyżka - 20 g",
+        "normalized_text": [
+            [
+                "koncentrat pomidorowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 215,
+        "original_text": "słodka papryka mielona",
+        "quantity": "2 płaskie łyżki",
+        "normalized_text": [
+            [
+                "papryka słodka mielona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 215,
+        "original_text": "listki laurowe i ziele alngielskie",
+        "quantity": "po 3 sztuki",
+        "normalized_text": [
+            [
+                "listek laurowy"
+            ],
+            [
+                "ziele angielskie"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 215,
+        "original_text": "sól i ostra papryka",
+        "quantity": "po pół płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "papryka ostra"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 215,
+        "original_text": "pieprz świeżo mielony",
+        "quantity": "1/3 płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 215,
+        "original_text": "mąka pszenna - do zagęszczenia sosu",
+        "quantity": "do 2 płaskich łyżek",
+        "normalized_text": [
+            [
+                "mąka pszenna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 215,
+        "original_text": "lekko ciepła woda - do połączenia z mąką",
+        "quantity": "100 ml",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 216,
+        "original_text": "1500 g ulubionych jabłek - najlepiej mieszane odmiany",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jabłko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 216,
+        "original_text": "1500 ml wody",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 217,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "160 g - 1 szklanka",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 217,
+        "original_text": "skrobia ziemniaczana",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "skrobia ziemniaczana"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 217,
+        "original_text": "gęsty likier np. jajeczny lub słony karmel",
+        "quantity": "200 ml",
+        "normalized_text": [
+            [
+                "likier",
+                "likier jajeczny",
+                "likier słony karmel"
+            ]
+        ]
+    }
+]

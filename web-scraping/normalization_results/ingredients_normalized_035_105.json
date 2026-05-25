@@ -1,0 +1,524 @@
+[
+    {
+        "recipe_id": 191,
+        "original_text": "olej roślinny",
+        "quantity": "50 ml",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 191,
+        "original_text": "kakao",
+        "quantity": "5 g",
+        "normalized_text": [
+            [
+                "kakao"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 191,
+        "original_text": "proszek do pieczenia i soda oczyszczona",
+        "quantity": "po 1 płaskiej łyżeczce",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ],
+            [
+                "soda oczyszczona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 191,
+        "original_text": "sól",
+        "quantity": "1/4 łyżeczki",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 191,
+        "original_text": "banan",
+        "quantity": "pół małego",
+        "normalized_text": [
+            [
+                "banan"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 191,
+        "original_text": "masło orzechowe",
+        "quantity": "25 g",
+        "normalized_text": [
+            [
+                "masło orzechowe"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 191,
+        "original_text": "orzechy ziemne prażone i solone",
+        "quantity": "20 g",
+        "normalized_text": [
+            [
+                "orzech ziemny prażony solony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 192,
+        "original_text": "500 g odciśniętej kiszonej kapusty",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "kapusta kiszona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 192,
+        "original_text": "średnie, twarde jabłko (kwaśne lub słodkie) - do 200 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jabłko kwaśne",
+                "jabłko słodkie"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 192,
+        "original_text": "jedna średniej wielkości marchew - około 150 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "marchew"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 192,
+        "original_text": "8 łyżek oleju roślinnego - lub mniej",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 192,
+        "original_text": "2 płaskie łyżki cukru - do 20 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 192,
+        "original_text": "płaska łyżeczka kminku - lub mniej (można pominąć)",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "kminek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 192,
+        "original_text": "ewentualne dodatki: szczypta pieprzu, świeży koperek",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pieprz"
+            ],
+            [
+                "koperek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 193,
+        "original_text": "40 ml wódki - klasyczna lub smakowa - np. morelowa",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "wódka",
+                "wódka smakowa",
+                "wódka morelowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 193,
+        "original_text": "20 ml likieru brzoskwiniowego - np. archers peach schnapps (lub malibu)",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "likier brzoskwiniowy",
+                "archers peach schnapps",
+                "malibu"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 193,
+        "original_text": "40-60 ml soku pomarańczowego (lub nektar ananasowy)",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sok pomarańczowy",
+                "nektar ananasowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 193,
+        "original_text": "40-60 ml soku z żurawiny 100 % (lub do 40 ml syropu grenadine - grenadyna)",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sok z żurawiny 100%"
+            ],
+            [
+                "syrop grenadine"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 193,
+        "original_text": "dwie garście kostek lodu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "kostki lodu"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 194,
+        "original_text": "zdrowe, kwaśne, twarde jabłka",
+        "quantity": "1 kg",
+        "normalized_text": [
+            [
+                "jabłko kwaśne"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 194,
+        "original_text": "woda - przegotowana i ostudzona",
+        "quantity": "1 litr",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 194,
+        "original_text": "cukier zwykły lub trzcinowy",
+        "quantity": "45 g",
+        "normalized_text": [
+            [
+                "cukier zwykły",
+                "cukier trzcinowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 195,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "240 g - 1,5 szklanki",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 195,
+        "original_text": "budyń śmietankowy bez cukru",
+        "quantity": "1 saszetka - 40 g",
+        "normalized_text": [
+            [
+                "budyń śmietankowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 195,
+        "original_text": "cukier drobny lub zwykły",
+        "quantity": "150 g - około pół szklanki",
+        "normalized_text": [
+            [
+                "cukier drobny",
+                "cukier zwykły"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 195,
+        "original_text": "małe jajka",
+        "quantity": "4 sztuki - 200 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 195,
+        "original_text": "olej roślinny np. rzepakowy",
+        "quantity": "130 ml - nieco ponad pół szklanki",
+        "normalized_text": [
+            [
+                "olej roślinny",
+                "olej rzepakowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 195,
+        "original_text": "skórka z pomarańczy",
+        "quantity": "otarta z 2 sztuk",
+        "normalized_text": [
+            [
+                "skórka z pomarańczy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 195,
+        "original_text": "świeży sok z pomarańczy",
+        "quantity": "125 ml - pół szklanki (z ok.1 sztuki)",
+        "normalized_text": [
+            [
+                "sok z pomarańczy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 195,
+        "original_text": "aromat pomarańczowy - można pominąć",
+        "quantity": "kilka kropel",
+        "normalized_text": [
+            [
+                "aromat pomarańczowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 195,
+        "original_text": "proszek do pieczenia",
+        "quantity": "2 płaskie łyżeczki",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 195,
+        "original_text": "świeży sok z pomarańczy",
+        "quantity": "4 łyżki",
+        "normalized_text": [
+            [
+                "sok z pomarańczy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 195,
+        "original_text": "cukier puder",
+        "quantity": "120 g",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 196,
+        "original_text": "czerwona cebula",
+        "quantity": "400 g",
+        "normalized_text": [
+            [
+                "cebula czerwona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 196,
+        "original_text": "olej roślinny do smażenia",
+        "quantity": "2 łyżki",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 196,
+        "original_text": "cukier",
+        "quantity": "15 g",
+        "normalized_text": [
+            [
+                "cukier"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 196,
+        "original_text": "sól",
+        "quantity": "pół płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 196,
+        "original_text": "pieprz",
+        "quantity": "1/4 łyżeczki",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 196,
+        "original_text": "ocet balsamiczny lub krem z octu balsamicznego",
+        "quantity": "1 łyżeczka",
+        "normalized_text": [
+            [
+                "ocet balsamiczny",
+                "krem z octu balsamicznego"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 197,
+        "original_text": "wiśnie",
+        "quantity": "800 g",
+        "normalized_text": [
+            [
+                "wiśnia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 197,
+        "original_text": "cukier",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "cukier"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 197,
+        "original_text": "skrobia ziemniaczana",
+        "quantity": "15 g",
+        "normalized_text": [
+            [
+                "skrobia ziemniaczana"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 197,
+        "original_text": "mała cytryna lub limonka",
+        "quantity": "sok z 1 sztuki",
+        "normalized_text": [
+            [
+                "cytryna",
+                "limonka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 198,
+        "original_text": "ciastka owsiane pełnoziarniste",
+        "quantity": "220 g",
+        "normalized_text": [
+            [
+                "ciastka owsiane pełnoziarniste"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 198,
+        "original_text": "masło - roztopione i przestudzone",
+        "quantity": "90 g",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 198,
+        "original_text": "cynamon",
+        "quantity": "1 płaska łyżeczka",
+        "normalized_text": [
+            [
+                "cynamon"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 198,
+        "original_text": "półtłusty lub tłusty twaróg lub wysokiej jakości ser twarogowy mielony",
+        "quantity": "1 kg",
+        "normalized_text": [
+            [
+                "twaróg półtłusty",
+                "twaróg tłusty",
+                "ser twarogowy mielony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 198,
+        "original_text": "śmietana kwaśna 18 %",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "śmietana kwaśna 18%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 198,
+        "original_text": "cukier puder",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 198,
+        "original_text": "małe jajka",
+        "quantity": "4 sztuki - 200 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    }
+]

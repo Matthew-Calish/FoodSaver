@@ -1,0 +1,548 @@
+[
+    {
+        "recipe_id": 250,
+        "original_text": "szczypta świeżo mielonego pieprzu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 250,
+        "original_text": "do podania: łodyga selera naciowego, plasterki limonki lub cytryny lub oliwki, a nawet krewetki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "seler naciowy"
+            ],
+            [
+                "limonka"
+            ],
+            [
+                "cytryna"
+            ],
+            [
+                "oliwka"
+            ],
+            [
+                "krewetka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 251,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "160 g - 1 szklanka",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 251,
+        "original_text": "mleko",
+        "quantity": "320 ml",
+        "normalized_text": [
+            [
+                "mleko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 251,
+        "original_text": "szynka chuda w plastrach",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "szynka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 251,
+        "original_text": "ser żółty, cheddar lub mozzarella z kostki",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "ser żółty"
+            ],
+            [
+                "cheddar"
+            ],
+            [
+                "mozzarella"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 251,
+        "original_text": "średniej wielkości jajka",
+        "quantity": "2 sztuki - 110 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 251,
+        "original_text": "olej roślinny lub roztopione masło",
+        "quantity": "2 łyżki",
+        "normalized_text": [
+            [
+                "olej roślinny",
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 251,
+        "original_text": "szczypiorek",
+        "quantity": "garść",
+        "normalized_text": [
+            [
+                "szczypiorek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 251,
+        "original_text": "serek śmietankowy typu almette",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "serek śmietankowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 252,
+        "original_text": "1500 g pomidorów - twarde i świeże",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pomidor"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 252,
+        "original_text": "400 g cebuli - np. 3 cukrowe",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cebula",
+                "cebula cukrowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 252,
+        "original_text": "500 ml wody - 2 szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 252,
+        "original_text": "50 ml octu spirytusowego 10 % - 5 łyżek",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ocet spirytusowy 10%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 252,
+        "original_text": "4 łyżki oleju lub oliwy - 40 ml",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "olej",
+                "oliwa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 252,
+        "original_text": "przyprawy: łyżka cukru; łyżeczka soli",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier"
+            ],
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 252,
+        "original_text": "dodatki: świeże listki bazylii lub oregano",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "bazylia"
+            ],
+            [
+                "oregano"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 254,
+        "original_text": "1 szklanka mąki orkiszowej razowej - pełnoziarnistej - około 140 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka orkiszowa razowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 254,
+        "original_text": "1,5 szklanki mleka, napoju roślinnego lub wody - około 375 ml",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mleko",
+                "napój roślinny",
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 254,
+        "original_text": "2 duże lub 3 małe jajka - około 125 g po rozbiciu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 254,
+        "original_text": "1 łyżka cukru pudru",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 254,
+        "original_text": "3 łyżki oleju lub roztopionego masła - około 30 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "olej",
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 254,
+        "original_text": "300 g twarogu śmietankowego",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "twaróg śmietankowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 254,
+        "original_text": "300 g ulubionego serka waniliowego",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "serek waniliowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 254,
+        "original_text": "2 łyżki cukru pudru",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 254,
+        "original_text": "kilka łyżek ulubionej konfitury - np. z wiśni, czarnej porzeczki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "konfitura",
+                "konfitura z wiśni",
+                "konfitura z czarnej porzeczki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 255,
+        "original_text": "500 g ugotowanych ziemniaków - do 700 g przed obraniem",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ziemniak"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 255,
+        "original_text": "200 g filetów śledziowych a'la matjas z oleju - około 2-3 płaty",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "filet śledziowy a'la matjas"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 255,
+        "original_text": "100 g kukurydzy konserwowej lub nieco mniej - 1 mała puszka",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "kukurydza konserwowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 255,
+        "original_text": "do 40 g cebuli - czyli mały kawałek lub dwie cebulki szalotki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cebula",
+                "szalotka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 255,
+        "original_text": "do 100 g mrożonego groszku - około pół szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "groszek mrożony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 255,
+        "original_text": "60 g ogórków konserwowych - np. 3 malutkie",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ogórek konserwowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 255,
+        "original_text": "60 g ulubionego majonezu - około 3 pełne łyżki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "majonez"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 255,
+        "original_text": "10 g ulubionej musztardy - 1 płaska łyżka",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "musztarda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 255,
+        "original_text": "3 łyżki świeżo siekanego koperku",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "koperek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 255,
+        "original_text": "przyprawy: po 1/4 płaskiej łyżeczki soli i pieprzu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 256,
+        "original_text": "700 g ugotowanych ziemniaków - najlepiej sypkich",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ziemniak"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 256,
+        "original_text": "400 g puree z dyni hohhaido",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "puree z dyni hokkaido"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 256,
+        "original_text": "1 szklanka mąki pszennej np. tortowej - 160 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna",
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 256,
+        "original_text": "1 małe jajko - około 50 g po rozbiciu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 256,
+        "original_text": "przyprawy: po pół płaskiej łyżeczki soli i kurkumy",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "kurkuma"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 257,
+        "original_text": "grubsze kromki ulubionego pieczywa",
+        "quantity": "2 sztuki - 100 g",
+        "normalized_text": [
+            [
+                "pieczywo"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 257,
+        "original_text": "oliwa do grzanek",
+        "quantity": "1 łyżka",
+        "normalized_text": [
+            [
+                "oliwa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 257,
+        "original_text": "serek ricotta lub serek typu almette",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "ser ricotta",
+                "serek śmietankowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 257,
+        "original_text": "nektarynka",
+        "quantity": "połowa owocu - 80 g",
+        "normalized_text": [
+            [
+                "nektarynka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 257,
+        "original_text": "inne owoce: maliny, borówki",
+        "quantity": "łącznie około 20 g",
+        "normalized_text": [
+            [
+                "owoc",
+                "malina",
+                "borówka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 257,
+        "original_text": "płynny miód",
+        "quantity": "1 łyżeczka",
+        "normalized_text": [
+            [
+                "miód"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 257,
+        "original_text": "świeży rozmaryn i mięta",
+        "quantity": "po kilka listków",
+        "normalized_text": [
+            [
+                "rozmaryn"
+            ],
+            [
+                "mięta"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 258,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "240 g - 1,5 szklanki",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 258,
+        "original_text": "masło - najlepiej prawdziwe 82 %",
+        "quantity": "200 g - 1 kostka",
+        "normalized_text": [
+            [
+                "masło 82%"
+            ]
+        ]
+    }
+]

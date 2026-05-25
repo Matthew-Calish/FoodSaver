@@ -1,0 +1,524 @@
+[
+    {
+        "recipe_id": 464,
+        "original_text": "3 łyżki delikatnego oleju - 30 ml",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "olej"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 464,
+        "original_text": "3 łyżki miodu lub ulubionego syropu - do 70 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "miód",
+                "syrop"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 464,
+        "original_text": "50 g kandyzowanego ananasa",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ananas kandyzowany"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 464,
+        "original_text": "50 g suszonego mango",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mango suszone"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 464,
+        "original_text": "80 g kandyzowanej papai",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "papaja kandyzowana"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 464,
+        "original_text": "20 g chipsów kokosowych lub wiórków",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "chipsy kokosowe",
+                "wiórki kokosowe"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 464,
+        "original_text": "50 g chipsów bananowych (suszonych bananów)",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "chipsy bananowe"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 465,
+        "original_text": "1 szklanka mąki pszennej tortowej - 160 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 465,
+        "original_text": "1 szklanka mąki gryczanej - 180 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka gryczana"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 465,
+        "original_text": "2 niepełne szklanki lekko ciepłego mleka - 450 ml",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mleko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 465,
+        "original_text": "1 duże jajko - około 60 g po rozbiciu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 465,
+        "original_text": "15 g świeżych drożdży lub pełna łyżeczka suszonych",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "drożdże świeże",
+                "drożdże suszone"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 465,
+        "original_text": "1 płaska łyżeczka cukru - lub więcej w wersji na słodko",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 465,
+        "original_text": "niewielka szczypta soli",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 465,
+        "original_text": "olej lub masło klarowane do smażenia",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "olej",
+                "masło klarowane"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 466,
+        "original_text": "boczniaki",
+        "quantity": "250 g",
+        "normalized_text": [
+            [
+                "boczniak"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 466,
+        "original_text": "olej do smażenia",
+        "quantity": "2 łyżki",
+        "normalized_text": [
+            [
+                "olej"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 466,
+        "original_text": "natka pietruszki",
+        "quantity": "mała garść",
+        "normalized_text": [
+            [
+                "natka pietruszki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 466,
+        "original_text": "syrop klonowy lub cukier",
+        "quantity": "płaska łyżeczka",
+        "normalized_text": [
+            [
+                "syrop klonowy",
+                "cukier"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 466,
+        "original_text": "sól, pieprz i ostra papryka",
+        "quantity": "po sporej szczypcie",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ],
+            [
+                "papryka ostra"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 467,
+        "original_text": "1 kg czerwonej papryki - u mnie 5 sztuk",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "papryka czerwona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 467,
+        "original_text": "1 większy bakłażan - do 500 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "bakłażan"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 467,
+        "original_text": "60 ml oleju lub oliwy - można dać więcej",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "olej",
+                "oliwa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 467,
+        "original_text": "1 łyżka octu spirytusowego 10 %",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ocet spirytusowy 10%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 467,
+        "original_text": "przyprawy: 1 łyżeczka cukru; 1/3 płaskiej łyżeczki soli; 1/4 płaskiej łyżeczki pieprzu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier"
+            ],
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 467,
+        "original_text": "pół ząbka czosnku - można pominąć",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 467,
+        "original_text": "świeże lub suszone chili do smaku - można pominąć",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "chili świeże",
+                "chili suszone"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 468,
+        "original_text": "świeża dynia np. piżmowa",
+        "quantity": "500 g - waga po obraniu",
+        "normalized_text": [
+            [
+                "dynia",
+                "dynia piżmowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 468,
+        "original_text": "cebula",
+        "quantity": "220 g - 1 duża",
+        "normalized_text": [
+            [
+                "cebula"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 468,
+        "original_text": "czosnek",
+        "quantity": "3 ząbki",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 468,
+        "original_text": "olej do smażenia",
+        "quantity": "2 łyżki",
+        "normalized_text": [
+            [
+                "olej"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 468,
+        "original_text": "masło klarowane",
+        "quantity": "20 g",
+        "normalized_text": [
+            [
+                "masło klarowane"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 468,
+        "original_text": "mleczko kokosowe",
+        "quantity": "1 puszka - 400 g",
+        "normalized_text": [
+            [
+                "mleczko kokosowe"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 468,
+        "original_text": "ciecierzyca konserwowa",
+        "quantity": "260 g po odsączeniu z 1 puszki",
+        "normalized_text": [
+            [
+                "ciecierzyca konserwowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 468,
+        "original_text": "koncentrat pomidorowy",
+        "quantity": "30 g",
+        "normalized_text": [
+            [
+                "koncentrat pomidorowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 468,
+        "original_text": "imbir świeży",
+        "quantity": "kawałek 2 cm",
+        "normalized_text": [
+            [
+                "imbir"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 468,
+        "original_text": "przyprawa curry",
+        "quantity": "1 łyżeczka",
+        "normalized_text": [
+            [
+                "przyprawa curry"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 468,
+        "original_text": "szpinak baby",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "szpinak baby"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 468,
+        "original_text": "kurkuma",
+        "quantity": "pół łyżeczki",
+        "normalized_text": [
+            [
+                "kurkuma"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 468,
+        "original_text": "kmin mielony",
+        "quantity": "1/3 płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "kmin mielony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 468,
+        "original_text": "chili w proszku",
+        "quantity": "1/4 łyżeczki lub więcej",
+        "normalized_text": [
+            [
+                "chili w proszku"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 468,
+        "original_text": "ryż jaśminowy",
+        "quantity": "dowolna ilość",
+        "normalized_text": [
+            [
+                "ryż jaśminowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 468,
+        "original_text": "podsmażone na oliwie z chili pestki dyni",
+        "quantity": "dowolna ilość",
+        "normalized_text": [
+            [
+                "pestki dyni"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 468,
+        "original_text": "świeża kolendra lub natka pietruszki",
+        "quantity": "do dekoracji",
+        "normalized_text": [
+            [
+                "kolendra świeża",
+                "natka pietruszki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 468,
+        "original_text": "limonka lub cytryna",
+        "quantity": "kawałki do dekoracji",
+        "normalized_text": [
+            [
+                "limonka",
+                "cytryna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 469,
+        "original_text": "100 g mąki pszennej tortowej - ponad pół szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 469,
+        "original_text": "5 średniej wielkości jajek - łącznie 250 g po rozbiciu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 469,
+        "original_text": "140 g cukru drobnego - około pół szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 469,
+        "original_text": "3 płaskie łyżki kakao - do 25 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "kakao"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 469,
+        "original_text": "3 łyżki zimnej wody - 20 ml",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    }
+]

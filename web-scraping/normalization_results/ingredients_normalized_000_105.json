@@ -1,0 +1,520 @@
+[
+    {
+        "recipe_id": 1,
+        "original_text": "skyr naturalny z kubełka",
+        "quantity": "450 g - duży kubełek",
+        "normalized_text": [
+            [
+                "skyr naturalny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 1,
+        "original_text": "duże jajka",
+        "quantity": "2 sztuki - 120 g",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 1,
+        "original_text": "budyń waniliowy bez cukru",
+        "quantity": "1 saszetka - 40 g",
+        "normalized_text": [
+            [
+                "budyń waniliowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 1,
+        "original_text": "erytrytol",
+        "quantity": "70 g",
+        "normalized_text": [
+            [
+                "erytrytol"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 1,
+        "original_text": "brzoskwinie z syropu lub inne owoce",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "brzoskwinia w syropie",
+                "owoc"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 1,
+        "original_text": "ulubiony dżem lub konfitura - można pominąć",
+        "quantity": "do 50 g",
+        "normalized_text": [
+            [
+                "dżem",
+                "konfitura"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 2,
+        "original_text": "makaron orzo (w kształcie ryżu)",
+        "quantity": "220 g (waga suchego)",
+        "normalized_text": [
+            [
+                "makaron orzo"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 2,
+        "original_text": "bulion warzywny, drobiowy lub wołowy",
+        "quantity": "700 ml",
+        "normalized_text": [
+            [
+                "bulion warzywny",
+                "bulion drobiowy",
+                "bulion wołowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 2,
+        "original_text": "młode zielone szparagi",
+        "quantity": "1 pęczek - 500 g",
+        "normalized_text": [
+            [
+                "szparag zielony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 2,
+        "original_text": "cebula",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "cebula"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 2,
+        "original_text": "mini pomidorki",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "pomidor koktajlowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 2,
+        "original_text": "czosnek",
+        "quantity": "3 ząbki",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 2,
+        "original_text": "oliwa",
+        "quantity": "3 łyżki",
+        "normalized_text": [
+            [
+                "oliwa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 2,
+        "original_text": "masło klarowane",
+        "quantity": "20 g",
+        "normalized_text": [
+            [
+                "masło klarowane"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 2,
+        "original_text": "świeżo wyciśnięty sok z cytryny",
+        "quantity": "2 łyżki",
+        "normalized_text": [
+            [
+                "sok z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 2,
+        "original_text": "sól",
+        "quantity": "pół płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 2,
+        "original_text": "pieprz",
+        "quantity": "1/3 łyżeczki",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 2,
+        "original_text": "tarty parmezan lub cheddar",
+        "quantity": "dowolna ilość",
+        "normalized_text": [
+            [
+                "parmezan",
+                "cheddar"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 2,
+        "original_text": "natka pietruszki lub kolendra",
+        "quantity": "garść",
+        "normalized_text": [
+            [
+                "natka pietruszki",
+                "kolendra"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 3,
+        "original_text": "ogórki świeże - najlepiej młode gruntowe",
+        "quantity": "250 g",
+        "normalized_text": [
+            [
+                "ogórek",
+                "ogórek gruntowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 3,
+        "original_text": "marchew - najlepiej młoda",
+        "quantity": "250 g",
+        "normalized_text": [
+            [
+                "marchew"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 3,
+        "original_text": "czerwona cebula",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "cebula czerwona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 3,
+        "original_text": "czosnek",
+        "quantity": "5 ząbków",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 3,
+        "original_text": "sos sojowy",
+        "quantity": "3 łyżki",
+        "normalized_text": [
+            [
+                "sos sojowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 3,
+        "original_text": "oliwa",
+        "quantity": "2 łyżki",
+        "normalized_text": [
+            [
+                "oliwa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 3,
+        "original_text": "olej sezamowy - można pominąć",
+        "quantity": "1 łyżka",
+        "normalized_text": [
+            [
+                "olej sezamowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 3,
+        "original_text": "ocet ryżowy, jabłkowy lub winny",
+        "quantity": "2 łyżki",
+        "normalized_text": [
+            [
+                "ocet ryżowy",
+                "ocet jabłkowy",
+                "ocet winny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 3,
+        "original_text": "sezam",
+        "quantity": "20 g",
+        "normalized_text": [
+            [
+                "sezam"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 3,
+        "original_text": "syrop klonowy lub inny",
+        "quantity": "1 łyżka",
+        "normalized_text": [
+            [
+                "syrop klonowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 3,
+        "original_text": "chili świeże lub w płatkach",
+        "quantity": "ilość zależy od ostrości",
+        "normalized_text": [
+            [
+                "chili",
+                "chili w płatkach"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 3,
+        "original_text": "orzechy ziemne prażone solone",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "orzech ziemny prażony solony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 3,
+        "original_text": "kolendra lub natka pietruszki",
+        "quantity": "garść",
+        "normalized_text": [
+            [
+                "kolendra",
+                "natka pietruszki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 4,
+        "original_text": "młoda kapusta - spora główka",
+        "quantity": "1500 g - waga przed pokrojeniem",
+        "normalized_text": [
+            [
+                "kapusta młoda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 4,
+        "original_text": "woda",
+        "quantity": "150 ml",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 4,
+        "original_text": "kiełbasa np. leśna",
+        "quantity": "350 g",
+        "normalized_text": [
+            [
+                "kiełbasa",
+                "kiełbasa leśna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 4,
+        "original_text": "cebula",
+        "quantity": "280 g - 2 średnie sztuki",
+        "normalized_text": [
+            [
+                "cebula"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 4,
+        "original_text": "olej roślinny",
+        "quantity": "40 ml",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 4,
+        "original_text": "świeży koperek",
+        "quantity": "duży pęczek",
+        "normalized_text": [
+            [
+                "koperek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 4,
+        "original_text": "świeżo wyciśnięty sok z cytryny",
+        "quantity": "1 łyżka",
+        "normalized_text": [
+            [
+                "sok z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 4,
+        "original_text": "pieprz i cukier",
+        "quantity": "po pół płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "pieprz"
+            ],
+            [
+                "cukier"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 4,
+        "original_text": "sól",
+        "quantity": "1 płaska łyżeczka",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 4,
+        "original_text": "masło",
+        "quantity": "40 g",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 4,
+        "original_text": "mąka pszenna",
+        "quantity": "15 g",
+        "normalized_text": [
+            [
+                "mąka pszenna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 5,
+        "original_text": "makaron np. fusilli lub penne",
+        "quantity": "200 g - waga przed ugotowaniem",
+        "normalized_text": [
+            [
+                "makaron",
+                "makaron fusilli",
+                "makaron penne"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 5,
+        "original_text": "duży kalafior",
+        "quantity": "800 g ugotowanych różyczek",
+        "normalized_text": [
+            [
+                "kalafior"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 5,
+        "original_text": "ser cheddar",
+        "quantity": "130 g",
+        "normalized_text": [
+            [
+                "ser cheddar"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 5,
+        "original_text": "czerwona papryka",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "papryka czerwona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 5,
+        "original_text": "mąka pszenna np. uniwersalna",
+        "quantity": "30 g",
+        "normalized_text": [
+            [
+                "mąka pszenna",
+                "mąka uniwersalna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 5,
+        "original_text": "masło",
+        "quantity": "40 g",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 5,
+        "original_text": "mleko",
+        "quantity": "300 ml",
+        "normalized_text": [
+            [
+                "mleko"
+            ]
+        ]
+    }
+]

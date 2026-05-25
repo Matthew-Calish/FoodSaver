@@ -1,0 +1,518 @@
+[
+    {
+        "recipe_id": 223,
+        "original_text": "śmietana kwaśna 18%",
+        "quantity": "30 g",
+        "normalized_text": [
+            [
+                "śmietana kwaśna 18%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 223,
+        "original_text": "twaróg mielony półtłusty",
+        "quantity": "800 g",
+        "normalized_text": [
+            [
+                "twaróg mielony półtłusty"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 223,
+        "original_text": "budyń śmietankowy bez cukru",
+        "quantity": "40 g - 1 saszetka",
+        "normalized_text": [
+            [
+                "budyń śmietankowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 223,
+        "original_text": "duże jajka",
+        "quantity": "2 sztuki - 120 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 223,
+        "original_text": "śmietanka kremówka 30%",
+        "quantity": "200 ml",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 30%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 223,
+        "original_text": "czekolada gorzka 64%",
+        "quantity": "90 g",
+        "normalized_text": [
+            [
+                "czekolada gorzka 64%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 223,
+        "original_text": "czekolada mleczna",
+        "quantity": "90 g",
+        "normalized_text": [
+            [
+                "czekolada mleczna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 223,
+        "original_text": "cukier drobny",
+        "quantity": "130 g",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 223,
+        "original_text": "frużelina malinowa",
+        "quantity": "300 g",
+        "normalized_text": [
+            [
+                "frużelina malinowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 223,
+        "original_text": "maliny",
+        "quantity": "250 g",
+        "normalized_text": [
+            [
+                "malina"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 224,
+        "original_text": "cukinia - im młodsza, tym lepiej",
+        "quantity": "300 g - 2 małe lub 1 duża",
+        "normalized_text": [
+            [
+                "cukinia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 224,
+        "original_text": "burrata lub mozzarella di bufala",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "burrata",
+                "mozzarella di bufala"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 224,
+        "original_text": "pistacje lub orzeszki piniowe",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "pistacja",
+                "orzeszek piniowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 224,
+        "original_text": "świeżo wyciśnięty sok z cytryny",
+        "quantity": "3 łyżki",
+        "normalized_text": [
+            [
+                "sok z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 224,
+        "original_text": "skórka otarta z cytryny",
+        "quantity": "z połowy 1 sztuki",
+        "normalized_text": [
+            [
+                "skórka z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 224,
+        "original_text": "oliwa - najlepiej extra vergine",
+        "quantity": "3 łyżki",
+        "normalized_text": [
+            [
+                "oliwa",
+                "oliwa extra vergine"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 224,
+        "original_text": "miód płynny lub syrop - można pominąć",
+        "quantity": "1 łyżeczka",
+        "normalized_text": [
+            [
+                "miód płynny",
+                "syrop"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 224,
+        "original_text": "sól",
+        "quantity": "1/4 płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 224,
+        "original_text": "pieprz",
+        "quantity": "1/3 płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 224,
+        "original_text": "płatki chili",
+        "quantity": "szczypta",
+        "normalized_text": [
+            [
+                "płatki chili"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 224,
+        "original_text": "bazylia świeża",
+        "quantity": "kilka listków",
+        "normalized_text": [
+            [
+                "bazylia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 225,
+        "original_text": "średniej wielkości jajka",
+        "quantity": "4-6",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 225,
+        "original_text": "sos sojowy",
+        "quantity": "100 ml",
+        "normalized_text": [
+            [
+                "sos sojowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 225,
+        "original_text": "mirin (słodkie wino ryżowe)",
+        "quantity": "100 ml",
+        "normalized_text": [
+            [
+                "mirin"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 225,
+        "original_text": "woda",
+        "quantity": "50 ml",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 225,
+        "original_text": "cukier",
+        "quantity": "1 łyżeczka",
+        "normalized_text": [
+            [
+                "cukier"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 225,
+        "original_text": "czosnek - można pominąć",
+        "quantity": "1 ząbek",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 225,
+        "original_text": "imbir - można pominąć",
+        "quantity": "1 cm korzenia",
+        "normalized_text": [
+            [
+                "imbir"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 226,
+        "original_text": "2 szklanki wody - 500 ml",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 226,
+        "original_text": "około 7 cm suszonych wodorostów kombu - można pominąć",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "wodorosty kombu"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 226,
+        "original_text": "pół małej garści płatków bonito (suszony tuńczyk) - można pominąć",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "płatki bonito"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 226,
+        "original_text": "2 łyżki ulubionej pasty miso - lub więcej",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pasta miso"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 226,
+        "original_text": "150 g naturalnego tofu - najlepiej miękkiego",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "tofu naturalne",
+                "tofu miękkie"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 226,
+        "original_text": "pół małej garści suszonych wodorostów wakame",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "wodorosty wakame"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 226,
+        "original_text": "garść świeżo siekanej szalotki ze szczypiorkiem",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "szalotka",
+                "szczypiorek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 227,
+        "original_text": "400 g mąki pszennej - 300 g tortowej i 100 g krupczatki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa",
+                "mąka pszenna krupczatka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 227,
+        "original_text": "200 g zimnego masła - 1 klasyczna kostka",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 227,
+        "original_text": "3 żółtka większych jajek - około 65 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "żółtko jajka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 227,
+        "original_text": "80 g cukru pudru - 4 czubate łyżki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 227,
+        "original_text": "1 łyżeczka proszku do pieczenia",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 227,
+        "original_text": "600 g borówek amerykańskich",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "borówka amerykańska"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 227,
+        "original_text": "30 g proszku kisielowego np. smak cytrynowy",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "proszek kisielowy",
+                "proszek kisielowy cytrynowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 228,
+        "original_text": "200 g płatków owsianych pełnoziarnistych lub górskich - 1,5 szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "płatki owsiane pełnoziarniste",
+                "płatki owsiane górskie"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 228,
+        "original_text": "150 g masła orzechowego - najlepiej bez dodatków",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło orzechowe"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 228,
+        "original_text": "70 g cukru trzcinowego - 5 pełnych łyżek",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier trzcinowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 228,
+        "original_text": "2 duże jajka - minimum 120 g po rozbiciu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 228,
+        "original_text": "40 g mąki pszennej lub owsianej - 2 czubate łyżki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna",
+                "mąka owsiana"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 228,
+        "original_text": "płaska łyżeczka proszku do pieczenia i pół łyżeczki soli",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ],
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 228,
+        "original_text": "ewentualne dodatki: garść orzechów arachidowych, łyżka cukru trzcinowego",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "orzech arachidowy"
+            ],
+            [
+                "cukier trzcinowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 229,
+        "original_text": "\"pijane\" wiórki kokosowe z przepisu na likier kokosowy",
+        "quantity": "300 g",
+        "normalized_text": [
+            [
+                "wiórki kokosowe"
+            ]
+        ]
+    }
+]
