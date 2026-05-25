@@ -11,11 +11,11 @@ class RecipeCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
 
-    final totalIngredients = recipe.ingredients.length;
-    final matchedIngredients = 2;
+    final totalIngredients = recipe.totalCount;
+    final matchedIngredients = recipe.matchedCount;
 
 
-    final bool hasAllIngredients = matchedIngredients == totalIngredients;
+    final bool hasAllIngredients = matchedIngredients == totalIngredients && totalIngredients > 0;
     final Color ingredientsColor = hasAllIngredients
         ? Colors.lightGreen
         : Colors.orange;
@@ -33,50 +33,50 @@ class RecipeCard extends StatelessWidget {
           mainAxisSize: MainAxisSize.min,
           children: [
 
-            Stack(
-              children: [
-                Image.network(
-                  recipe.imagePath ?? '',
+          Stack(
+            children: [
+              Image.network(
+                recipe.imageUrl,
+                height: 150.0,
+                width: double.infinity,
+                fit: BoxFit.cover,
+                errorBuilder: (context, error, stackTrace) => Container(
                   height: 150.0,
                   width: double.infinity,
-                  fit: BoxFit.cover,
-                  errorBuilder: (context, error, stackTrace) => Container(
-                    height: 150.0,
-                    width: double.infinity,
-                    color: Colors.grey[300],
-                    child: const Icon(
-                      Icons.broken_image,
-                      color: Colors.grey,
-                      size: 50,
-                    ),
+                  color: Colors.grey[300],
+                  child: const Icon(
+                    Icons.broken_image,
+                    color: Colors.grey,
+                    size: 50,
                   ),
                 ),
-              ],
-            ),
+              ),
+            ],
+          ),
 
-            Padding(
-              padding: const EdgeInsets.fromLTRB(16.0, 10, 16.0, 16.0),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(
-                    recipe.name,
-                    style: const TextStyle(
-                      fontSize: 23.0,
-                      fontWeight: FontWeight.bold,
-                      color: Colors.black87,
-                    ),
+          Padding(
+            padding: const EdgeInsets.fromLTRB(16.0, 10, 16.0, 16.0),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  recipe.title,
+                  style: const TextStyle(
+                    fontSize: 23.0,
+                    fontWeight: FontWeight.bold,
+                    color: Colors.black87,
                   ),
-                  const SizedBox(height: 6),
+                ),
+                const SizedBox(height: 6),
 
-                  Text(
-                    recipe.shortDesc,
-                    style: TextStyle(
-                      fontWeight: FontWeight.w600,
-                      fontSize: 14,
-                      color: Colors.grey[600],
-                    ),
+                Text(
+                  recipe.description,
+                  style: TextStyle(
+                    fontWeight: FontWeight.w600,
+                    fontSize: 14,
+                    color: Colors.grey[600],
                   ),
+                ),
 
                   const SizedBox(height: 16.0),
 

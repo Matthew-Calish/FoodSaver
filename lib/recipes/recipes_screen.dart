@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:foodsaver/recipes/recipe_card.dart';
 import 'package:provider/provider.dart';
 import '../common/widgets.dart';
+import '../food/food_viewmodel.dart';
 import 'filter_options.dart';
 import 'recipes_viewmodel.dart';
 
@@ -12,7 +13,6 @@ class RecipesScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-
     final viewModel = context.watch<RecipesViewModel>();
 
     return Scaffold(body: _buildBody(viewModel));
