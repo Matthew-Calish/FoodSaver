@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import 'package:foodsaver/recipes/selected_recipe_screen.dart';
+import '../common/navigation.dart';
 import 'filter_options.dart';
 import 'scraping/recipe.dart';
 
@@ -32,14 +34,33 @@ class RecipesViewModel extends ChangeNotifier {
       prepTime: '3 godz.',
     )
   ];
-  bool _isLoading = false;
-  String? _errorMessage;
 
+  List<Recipe> _filteredRecipes = [];
 
   List<Recipe> get recipes => _recipes;
+  List<Recipe> get filteredRecipes => _filteredRecipes;
+
+  bool _isLoading = false;
   bool get isLoading => _isLoading;
+
+  String? _errorMessage;
   String? get errorMessage => _errorMessage;
 
+  Recipe? _selectedRecipe;
+  Recipe? get selectedRecipe => _selectedRecipe;
+
+  void selectRecipe(Recipe recipe) {
+    _selectedRecipe = recipe;
+    notifyListeners();
+  }
+
+  void goToSelectedRecipeScreen(BuildContext context){
+    animatedNavigation(context, const SelectedRecipeScreen(), _selectedRecipeScreenDispose);
+  }
+
+  void _selectedRecipeScreenDispose(){
+    _selectedRecipe = null;
+  }
 
   FilterOption _selectedFilterOption = FilterOption.dopasowane;
   FilterOption get selectedFilterOption => _selectedFilterOption;

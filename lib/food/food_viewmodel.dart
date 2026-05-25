@@ -8,6 +8,7 @@ import 'package:foodsaver/common/categories.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:path_provider/path_provider.dart';
 
+import '../common/navigation.dart';
 import 'add&edit_food_screen.dart';
 
 class FoodViewModel extends ChangeNotifier {
@@ -201,39 +202,7 @@ class FoodViewModel extends ChangeNotifier {
   }
 
   void goToAddEditFoodScreen(BuildContext context){
-    Navigator.push(
-        context,
-        PageRouteBuilder(
-
-          pageBuilder: (context, animation, secondaryAnimation) {
-            return const AddEditFoodScreen();
-          },
-
-          transitionDuration: const Duration(milliseconds: 300),
-
-          transitionsBuilder: (context, animation, secondaryAnimation, child) {
-            const begin = Offset(1.0, 0.0);
-            const end = Offset.zero;
-
-            var curvedAnimation = CurvedAnimation(
-              parent: animation,
-              curve: Curves.easeOutCubic,
-            );
-
-            var slideTween = Tween(begin: begin, end: end);
-
-            return FadeTransition(
-              opacity: curvedAnimation,
-              child: SlideTransition(
-                position: slideTween.animate(curvedAnimation),
-                child: child,
-              ),
-            );
-          },
-        )
-    ).then((_) {
-      _addEditScreenDispose();
-    });
+    animatedNavigation(context, const AddEditFoodScreen(), _addEditScreenDispose);
   }
 
   void _addEditScreenDispose(){

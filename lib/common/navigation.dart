@@ -56,3 +56,40 @@ class _FadeIndexedStackState extends State<FadeIndexedStack>
     );
   }
 }
+
+
+void animatedNavigation(BuildContext context, Widget screen, void Function() onDispose){
+  Navigator.push(
+      context,
+      PageRouteBuilder(
+
+        pageBuilder: (context, animation, secondaryAnimation) {
+          return screen;
+        },
+
+        transitionDuration: const Duration(milliseconds: 300),
+
+        transitionsBuilder: (context, animation, secondaryAnimation, child) {
+          const begin = Offset(1.0, 0.0);
+          const end = Offset.zero;
+
+          var curvedAnimation = CurvedAnimation(
+            parent: animation,
+            curve: Curves.easeOutCubic,
+          );
+
+          var slideTween = Tween(begin: begin, end: end);
+
+          return FadeTransition(
+            opacity: curvedAnimation,
+            child: SlideTransition(
+              position: slideTween.animate(curvedAnimation),
+              child: child,
+            ),
+          );
+        },
+      )
+  ).then((_) {
+    onDispose();
+  });
+}
