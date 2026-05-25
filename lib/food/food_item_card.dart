@@ -8,10 +8,9 @@ import 'dart:math' as math;
 import 'food_viewmodel.dart';
 
 class FoodItemCard extends StatelessWidget {
+
   final FoodViewModel viewModel;
-
   final FoodItem foodItem;
-
   final VoidCallback onEdit;
   final VoidCallback onDelete;
 
@@ -26,10 +25,6 @@ class FoodItemCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Card(
-      elevation: 4,
-      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
-
-      clipBehavior: Clip.antiAlias,
       child: Column(
         mainAxisSize: MainAxisSize.min,
         crossAxisAlignment: CrossAxisAlignment.stretch,

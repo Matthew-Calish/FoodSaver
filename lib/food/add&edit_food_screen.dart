@@ -240,16 +240,16 @@ class _AddEditFoodScreen extends State<AddEditFoodScreen> {
   }) {
     return InkWell(
       onTap: onTap,
-      borderRadius: BorderRadius.circular(12),
+      borderRadius: BorderRadius.circular(30),
       child: Container(
         padding: const EdgeInsets.all(12),
         decoration: BoxDecoration(
           border: Border.all(color: isError ? Colors.red : Colors.grey[300]!),
-          borderRadius: BorderRadius.circular(12),
+          borderRadius: BorderRadius.circular(30),
           color: isError ? Colors.red[50] : Colors.transparent,
         ),
         child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
+          crossAxisAlignment: CrossAxisAlignment.center,
           children: [
             Text(
               label,
@@ -263,20 +263,19 @@ class _AddEditFoodScreen extends State<AddEditFoodScreen> {
             const SizedBox(height: 4),
 
             Row(
+              mainAxisAlignment: MainAxisAlignment.center,
               children: [
                 Icon(icon, size: 20),
                 const SizedBox(width: 8),
-                Expanded(
-                  child: Text(
-                    date != null
-                        ? DateFormat('dd.MM.yyyy').format(date)
-                        : 'Wybierz',
-                    style: const TextStyle(
-                      fontWeight: FontWeight.bold,
-                      fontSize: 14,
-                    ),
-                    overflow: TextOverflow.ellipsis,
+                Text(
+                  date != null
+                      ? DateFormat('dd.MM.yyyy').format(date)
+                      : 'Wybierz',
+                  style: const TextStyle(
+                    fontWeight: FontWeight.bold,
+                    fontSize: 14,
                   ),
+                  overflow: TextOverflow.ellipsis,
                 ),
               ],
             ),
@@ -324,7 +323,7 @@ class _AddEditFoodScreen extends State<AddEditFoodScreen> {
         // width: double.infinity,
         decoration: BoxDecoration(
           color: Colors.grey[200],
-          borderRadius: BorderRadius.circular(16),
+          borderRadius: BorderRadius.circular(30),
           border: Border.all(
             color: Colors.grey[400]!,
             style: BorderStyle.solid,
@@ -383,7 +382,7 @@ class _AddEditFoodScreen extends State<AddEditFoodScreen> {
 
   Widget _saveButton(FoodViewModel viewModel) {
     return foodSaverGradientContainer(
-      borderRadius: 12,
+      borderRadius: 30,
       child: FilledButton.icon(
         onPressed: () {
           if (_formKey.currentState!.validate() && _expirationDate != null) {
@@ -413,7 +412,7 @@ class _AddEditFoodScreen extends State<AddEditFoodScreen> {
           backgroundColor: Colors.transparent,
           padding: const EdgeInsets.symmetric(vertical: 16),
           shape: RoundedRectangleBorder(
-            borderRadius: BorderRadius.circular(12),
+            borderRadius: BorderRadius.circular(30),
           ),
         ),
       ),

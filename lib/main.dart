@@ -3,9 +3,9 @@ import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:provider/provider.dart';
 import 'food/food_viewmodel.dart';
 import 'recipes/recipes_viewmodel.dart';
-import 'themes/mainTheme.dart';
+import 'themes/main_theme.dart';
 
-import 'rootScreen.dart';
+import 'root_screen.dart';
 
 void main() {
   runApp(

@@ -1,7 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'common/navigation.dart';
 import 'food/food_screen.dart';
-import 'recipes/recipesScreen.dart';
+import 'recipes/recipes_screen.dart';
 import 'common/widgets.dart';
 
 class RootScreen extends StatefulWidget {
@@ -35,7 +36,14 @@ class _RootScreenState extends State<RootScreen> {
           child: Container() //bubel
         )
       ),
-      body: IndexedStack(index: _currentIndex, children: _screens),
+      body: GestureDetector(
+        behavior: HitTestBehavior.opaque,
+        onTap: () => FocusManager.instance.primaryFocus?.unfocus(),
+          child: FadeIndexedStack(
+            index: _currentIndex,
+            children: _screens,
+          )
+      ),
       bottomNavigationBar: _foodSaverBottomBar(),
     );
   }
