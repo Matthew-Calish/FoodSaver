@@ -1,0 +1,529 @@
+[
+    {
+        "recipe_id": 174,
+        "original_text": "3 łyżki świeżo wyciśniętego soku z cytryny lub z limonki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sok z cytryny",
+                "sok z limonki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 174,
+        "original_text": "dekoracja/dodatki: liście szpinaku, plasterki kiwi i limonki, listki mięty",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "szpinak",
+                "kiwi",
+                "limonka",
+                "mięta"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 174,
+        "original_text": "1 szklanka napoju roślinnego, np. migdałowego - 250 ml",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "napój roślinny",
+                "napój migdałowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 174,
+        "original_text": "1 łyżka klasycznego kakao - około 15 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "kakao"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 174,
+        "original_text": "1 pełna łyżka masła orzechowego - około 40 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło orzechowe"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 174,
+        "original_text": "2-3 daktyle bez pestek - około 20 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "daktyl"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 174,
+        "original_text": "dekoracja/dodatki: chia, daktyle, borówki, maliny, kakao, cynamon",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "chia",
+                "daktyl",
+                "borówka",
+                "malina",
+                "kakao",
+                "cynamon"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 174,
+        "original_text": "1 szklanka napoju roślinnego, np. ryżowego - 250 ml",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "napój roślinny",
+                "napój ryżowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 174,
+        "original_text": "250 g truskawek świeżych lub rozmrożonych",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "truskawka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 174,
+        "original_text": "1 duży banan - około 140 g po obraniu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "banan"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 174,
+        "original_text": "3 łyżki świeżo wyciśniętego soku z cytryny lub z limonki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sok z cytryny",
+                "sok z limonki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 174,
+        "original_text": "dekoracja/dodatki: nasiona wanilii lub pasta waniliowa, truskawki, listki mięty, plasterki bananów",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "nasiona wanilii",
+                "pasta waniliowa",
+                "truskawka",
+                "mięta",
+                "banan"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 175,
+        "original_text": "małe jajka ugotowane na półtwardo",
+        "quantity": "4 sztuki - 200 g",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 175,
+        "original_text": "łosoś wędzony na gorąco",
+        "quantity": "120 g",
+        "normalized_text": [
+            [
+                "łosoś wędzony na gorąco"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 175,
+        "original_text": "twaróg chudy lub półtłusty",
+        "quantity": "120 g",
+        "normalized_text": [
+            [
+                "twaróg chudy",
+                "twaróg półtłusty"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 175,
+        "original_text": "czerwona cebula lub szczypiorek",
+        "quantity": "30 g",
+        "normalized_text": [
+            [
+                "cebula czerwona",
+                "szczypiorek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 175,
+        "original_text": "sól",
+        "quantity": "1/3 łyżeczki lub więcej",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 175,
+        "original_text": "świeżo mielony pieprz",
+        "quantity": "1/4 łyżeczki lub więcej",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 175,
+        "original_text": "świeżo wyciskany sok z cytryny - można pominąć",
+        "quantity": "1 łyżka",
+        "normalized_text": [
+            [
+                "sok z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 175,
+        "original_text": "płatki chili - można pominać",
+        "quantity": "szczypta",
+        "normalized_text": [
+            [
+                "płatki chili"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 176,
+        "original_text": "200 g miękkiego masła - 1 klasyczna kostka",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 176,
+        "original_text": "2 budynie śmietankowe lub waniliowe bez cukru - 2 x 40 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "budyń śmietankowy",
+                "budyń waniliowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 176,
+        "original_text": "2 szklanki dowolnego mleka - 500 ml",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mleko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 176,
+        "original_text": "4 łyżki cukru pudru - 60 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 176,
+        "original_text": "500 g truskawek - świeże lub mrożone",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "truskawka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 176,
+        "original_text": "1 klasyczna galaretka truskawkowa",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "galaretka truskawkowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 176,
+        "original_text": "500 ml śmietanki kremówki 30 % - mocno schłodzona",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 30%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 176,
+        "original_text": "250 g sera mascarpone - mocno schłodzony",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ser mascarpone"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 176,
+        "original_text": "4 łyżki cukru pudru - 60 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 176,
+        "original_text": "270 g herbatników - mniej lub więcej",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "herbatniki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 176,
+        "original_text": "30 g czekolady mlecznej lub deserowej",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "czekolada mleczna",
+                "czekolada deserowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 177,
+        "original_text": "200 g ciasteczek typu digestive (owsiane, pełnoziarniste)",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ciasteczka digestive"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 177,
+        "original_text": "50 g masła - 1/4 kostki o wadze 200 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 177,
+        "original_text": "1 kg mielonego twarogu np. gęsty z kubełka",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "twaróg mielony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 177,
+        "original_text": "500 g puree z dyni pieczonej hokkaido",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "puree z dyni hokkaido"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 177,
+        "original_text": "3 średnie lub nieco większe jajka - około 190 g po rozbiciu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 177,
+        "original_text": "150 g cukru drobnego - około pół szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 177,
+        "original_text": "1 budyń waniliowy lub śmietankowy bez cukru - około 40 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "budyń waniliowy",
+                "budyń śmietankowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 177,
+        "original_text": "1 saszetka cukru wanilinowego - 16 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier wanilinowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 177,
+        "original_text": "krem z mascarpone i śmietanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "krem z mascarpone",
+                "krem ze śmietanki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 177,
+        "original_text": "cynamon do oprószenia sernika",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cynamon"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 179,
+        "original_text": "1 kg małych, twardych, ale dojrzałych pomidorów",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pomidor"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 179,
+        "original_text": "1300 ml wody - trochę ponad 5 szklanek",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 179,
+        "original_text": "1 czubata łyżka soli kamiennej - około 30 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sól kamienna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 179,
+        "original_text": "4 ząbki czosnku - około 20 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 179,
+        "original_text": "mały kawałek korzenia chrzanu + ewentualnie liście",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "korzeń chrzanu",
+                "liście chrzanu"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 179,
+        "original_text": "mały kawałek kopru lub baldachy",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "koper"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 179,
+        "original_text": "przeprawy: 4 małe listki laurowe; 4 ziarna ziela angielskiego; po pół łyżeczki ziaren pieprzu i gorczycy",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "liść laurowy",
+                "ziele angielskie",
+                "pieprz",
+                "gorczyca"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 180,
+        "original_text": "160 g mąki orkiszowej razowej typ. 2000 - 1 pełna szklanka",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka orkiszowa razowa 2000"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 180,
+        "original_text": "100 g masła - pół klasycznej kostki (lub kostka roślinna)",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło",
+                "kostka roślinna"
+            ]
+        ]
+    }
+]

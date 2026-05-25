@@ -1,0 +1,539 @@
+[
+    {
+        "recipe_id": 147,
+        "original_text": "pieprz",
+        "quantity": "spora szczypta",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 148,
+        "original_text": "2 nogi wieprzowe - łącznie około 1 kg",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "noga wieprzowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 148,
+        "original_text": "1 golonka wieprzowa - około 800 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "golonka wieprzowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 148,
+        "original_text": "1800 ml wody - trochę ponad 7 szklanek",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 148,
+        "original_text": "2 średnie lub większe marchewki - około 260 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "marchew"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 148,
+        "original_text": "1 spora cebula",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cebula"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 148,
+        "original_text": "1 korzeń pietruszki - około 160 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pietruszka korzeń"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 148,
+        "original_text": "spory kawałek korzenia selera - około 150 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "seler korzeń"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 148,
+        "original_text": "pół główki czosnku - około 6 ząbków",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 148,
+        "original_text": "przyprawy i zioła: 3 liście laurowe, 5 ziaren ziela angielskiego, 1 łyżka soli, płaska łyżeczka pieprzu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "liść laurowy"
+            ],
+            [
+                "ziele angielskie"
+            ],
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 149,
+        "original_text": "60 g tahini - pasta z sezamu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "tahini"
+            ],
+            [
+                "pasta z sezamu"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 149,
+        "original_text": "2 łyżki soku z cytryny",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sok z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 149,
+        "original_text": "1 mały ząbek czosnku - około 4 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 149,
+        "original_text": "50 ml zimnej wody",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 149,
+        "original_text": "pół łyżeczki jasnego miodu lub syropu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "miód jasny",
+                "syrop"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 149,
+        "original_text": "2 ogórki gruntowe - do 200 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ogórek gruntowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 149,
+        "original_text": "3 rzodkiewki - około 50 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "rzodkiewka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 149,
+        "original_text": "2 łyżki dowolnego sosu sojowego",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sos sojowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 149,
+        "original_text": "1 łyżeczka oliwy lub oleju sezamowego",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "oliwa",
+                "olej sezamowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 149,
+        "original_text": "1 łyżeczka soku z cytryny lub octu ryżowego",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sok z cytryny",
+                "ocet ryżowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 149,
+        "original_text": "szczypta płatków chili i sezam prażony",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "płatki chili"
+            ],
+            [
+                "sezam prażony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 149,
+        "original_text": "1 batat - około 450 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "batat"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 149,
+        "original_text": "2 łyżki oliwy lub innego oleju do smażenia",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "oliwa",
+                "olej"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 149,
+        "original_text": "przyprawy: pół łyżeczki słodkiej papryki; po sporej szczypcie pieprzu, soli i płatków chili",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "papryka słodka"
+            ],
+            [
+                "pieprz"
+            ],
+            [
+                "sól"
+            ],
+            [
+                "płatki chili"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 149,
+        "original_text": "puszka ciecierzycy - 400 g - masa bez zalewy to 240 g*",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ciecierzyca w puszce"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 149,
+        "original_text": "100 g komosy ryżowej lub ryżu - waga przed ugotowaniem",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "komosa ryżowa",
+                "ryż"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 149,
+        "original_text": "100 g młodych liści szpinaku lub ulubiona sałata",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "szpinak",
+                "sałata"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 149,
+        "original_text": "100 g marynowanej rzodkwi lub ulubiona kiszonka",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "rzodkiew marynowana",
+                "kiszonka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 150,
+        "original_text": "żołądki drobiowe - dowolne",
+        "quantity": "1 kg",
+        "normalized_text": [
+            [
+                "żołądek drobiowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 150,
+        "original_text": "olej do smażenia",
+        "quantity": "2 łyżki",
+        "normalized_text": [
+            [
+                "olej"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 150,
+        "original_text": "cebula",
+        "quantity": "270 g - 2 sztuki",
+        "normalized_text": [
+            [
+                "cebula"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 150,
+        "original_text": "marchew",
+        "quantity": "230 g - 2 sztuki",
+        "normalized_text": [
+            [
+                "marchew"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 150,
+        "original_text": "czosnek",
+        "quantity": "4 ząbki",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 150,
+        "original_text": "listek laurowy i ziele angielskie",
+        "quantity": "po 4 sztuki",
+        "normalized_text": [
+            [
+                "liść laurowy"
+            ],
+            [
+                "ziele angielskie"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 150,
+        "original_text": "mąka pszenna",
+        "quantity": "15 g -1 łyżka",
+        "normalized_text": [
+            [
+                "mąka pszenna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 150,
+        "original_text": "woda",
+        "quantity": "300 ml",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 150,
+        "original_text": "sól",
+        "quantity": "1 płaska łyżeczka",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 150,
+        "original_text": "pieprz mielony",
+        "quantity": "pół płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "pieprz mielony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 150,
+        "original_text": "śmietanka kremówka 30 %",
+        "quantity": "100 ml",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 30%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 151,
+        "original_text": "nasiona chia",
+        "quantity": "4 płaskie łyżki - do 40 g",
+        "normalized_text": [
+            [
+                "nasiona chia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 151,
+        "original_text": "mleko - lub napój roślinny",
+        "quantity": "250 ml - 1 szklanka",
+        "normalized_text": [
+            [
+                "mleko",
+                "napój roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 151,
+        "original_text": "erytrol lub cukier zwykły",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "erytrol",
+                "cukier zwykły"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 151,
+        "original_text": "esencja waniliowa",
+        "quantity": "pół łyżeczki",
+        "normalized_text": [
+            [
+                "esencja waniliowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 151,
+        "original_text": "truskawki świeże lub mrożone",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "truskawka",
+                "truskawka mrożona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 152,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "300 g",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 152,
+        "original_text": "miód płynny",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "miód płynny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 152,
+        "original_text": "masło - prosto z lodówki",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 152,
+        "original_text": "przyprawa do piernika",
+        "quantity": "25 g",
+        "normalized_text": [
+            [
+                "przyprawa do piernika"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 152,
+        "original_text": "soda oczyszczona",
+        "quantity": "1 łyżeczka",
+        "normalized_text": [
+            [
+                "soda oczyszczona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 153,
+        "original_text": "200 g filetów śledziowych a'la matjas z oleju - około 2-3 płaty",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "filet śledziowy a'la matjas"
+            ]
+        ]
+    }
+]

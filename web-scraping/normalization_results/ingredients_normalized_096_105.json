@@ -1,0 +1,535 @@
+[
+    {
+        "recipe_id": 544,
+        "original_text": "1 łyżka żelatyny w proszku - do 15 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "żelatyna w proszku"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 544,
+        "original_text": "70 ml wrzątku - nieco ponad 1/4 szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "wrzątek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 544,
+        "original_text": "50-100 g płatków migdałów",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "płatki migdałów"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 545,
+        "original_text": "mąka pszenna (tortowa + krupczatka)",
+        "quantity": "400 g",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ],
+            [
+                "mąka pszenna krupczatka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 545,
+        "original_text": "zimne masło - prosto z lodówki",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 545,
+        "original_text": "żółtka większych jajek",
+        "quantity": "3 sztuki - około 65 g",
+        "normalized_text": [
+            [
+                "żółtko jajka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 545,
+        "original_text": "cukier puder",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 545,
+        "original_text": "proszek do pieczenia",
+        "quantity": "1 łyżeczka",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 545,
+        "original_text": "młody, świeży rabarbar",
+        "quantity": "400 g - około 4 łodyg",
+        "normalized_text": [
+            [
+                "rabarbar"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 545,
+        "original_text": "kisiel - proszek, np. smak malinowy",
+        "quantity": "30 g",
+        "normalized_text": [
+            [
+                "kisiel",
+                "kisiel malinowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 546,
+        "original_text": "2 szklanki mąki pszennej uniwersalnej - 320 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna uniwersalna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 546,
+        "original_text": "150 g masła - 3/4 klasycznej kostki o wadze 200 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 546,
+        "original_text": "100 g drobnego cukru - 5 czubatych łyżek",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 546,
+        "original_text": "70 g kwaśnej śmietany 18 % - około 4 pełne łyżki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "śmietana kwaśna 18%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 546,
+        "original_text": "pół łyżeczki proszku do pieczenia",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 546,
+        "original_text": "1 kg półtłustego lub tłustego twarogu lub sera twarogowego mielonego",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "twaróg półtłusty"
+            ],
+            [
+                "twaróg tłusty"
+            ],
+            [
+                "twaróg mielony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 546,
+        "original_text": "4 małe jajka - około 190 g po robiciu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 546,
+        "original_text": "150 g cukru drobnego - około pół szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 546,
+        "original_text": "50 g masła - 1/4 klasycznej kostki o wadze 200 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 546,
+        "original_text": "1 budyń waniliowy lub śmietankowy bez cukru - do 40 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "budyń waniliowy"
+            ],
+            [
+                "budyń śmietankowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 546,
+        "original_text": "600 g truskawek świeżych lub rozmrożonych",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "truskawka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 547,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "220 g",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 547,
+        "original_text": "wiórki kokosowe",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "wiórki kokosowe"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 547,
+        "original_text": "duże jajka",
+        "quantity": "2 sztuki",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 547,
+        "original_text": "mleczko kokosowe z puszki - gęste",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "mleczko kokosowe w puszce"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 547,
+        "original_text": "cukier wanilinowy",
+        "quantity": "16 g - 1 mała saszetka",
+        "normalized_text": [
+            [
+                "cukier wanilinowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 547,
+        "original_text": "proszek do pieczenia i soda oczyszczona",
+        "quantity": "po pół płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ],
+            [
+                "soda oczyszczona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 547,
+        "original_text": "olej do smażenia lub smalec",
+        "quantity": "minimum 300 ml",
+        "normalized_text": [
+            [
+                "olej do smażenia"
+            ],
+            [
+                "smalec"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 547,
+        "original_text": "cukier puder",
+        "quantity": "80 g",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 547,
+        "original_text": "woda - wrzątek",
+        "quantity": "25 ml",
+        "normalized_text": [
+            [
+                "woda",
+                "wrzątek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 547,
+        "original_text": "wiórki kokosowe",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "wiórki kokosowe"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 548,
+        "original_text": "młode buraki",
+        "quantity": "400 g",
+        "normalized_text": [
+            [
+                "burak"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 548,
+        "original_text": "mała botwinka - można pominąć",
+        "quantity": "1 pęczek",
+        "normalized_text": [
+            [
+                "botwinka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 548,
+        "original_text": "młode ziemniaki",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "ziemniak"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 548,
+        "original_text": "młoda marchew",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "marchew"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 548,
+        "original_text": "lekki bulion warzywny",
+        "quantity": "1 litr",
+        "normalized_text": [
+            [
+                "bulion warzywny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 548,
+        "original_text": "masło klarowane",
+        "quantity": "10 g",
+        "normalized_text": [
+            [
+                "masło klarowane"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 548,
+        "original_text": "kremowy jogurt naturalny",
+        "quantity": "400 g",
+        "normalized_text": [
+            [
+                "jogurt naturalny kremowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 548,
+        "original_text": "świeży koperek",
+        "quantity": "1 peczek",
+        "normalized_text": [
+            [
+                "koperek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 548,
+        "original_text": "świeżo wyciśnięty sok z cytryny",
+        "quantity": "2-3 łyżki",
+        "normalized_text": [
+            [
+                "sok z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 548,
+        "original_text": "sól, pieprz i cukier",
+        "quantity": "po pół płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ],
+            [
+                "cukier"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 548,
+        "original_text": "jajka ugotowane na twardo",
+        "quantity": "dowolna ilość",
+        "normalized_text": [
+            [
+                "jajko ugotowane na twardo"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 548,
+        "original_text": "ogórki małosolne lub świeże",
+        "quantity": "dowolna ilość",
+        "normalized_text": [
+            [
+                "ogórek małosolny"
+            ],
+            [
+                "ogórek świeży"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 548,
+        "original_text": "szczypiorek lub czosnek",
+        "quantity": "odrobina",
+        "normalized_text": [
+            [
+                "szczypiorek"
+            ],
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 548,
+        "original_text": "rzodkiewka",
+        "quantity": "dowolna ilość",
+        "normalized_text": [
+            [
+                "rzodkiewka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 549,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "320 g - 2 szklanki",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 549,
+        "original_text": "bardzo duże jajka",
+        "quantity": "4 sztuki - około 265 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 549,
+        "original_text": "olej roślinny",
+        "quantity": "150 ml",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 549,
+        "original_text": "kajmak z puszki - masa korówkowa",
+        "quantity": "250 g",
+        "normalized_text": [
+            [
+                "kajmak w puszce"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 549,
+        "original_text": "cukier np. drobny",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "cukier",
+                "cukier drobny"
+            ]
+        ]
+    }
+]

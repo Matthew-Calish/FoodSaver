@@ -1,0 +1,529 @@
+[
+    {
+        "recipe_id": 180,
+        "original_text": "50 g naturalnej masła orzechowego - pasty",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło orzechowe naturalne"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 180,
+        "original_text": "80 g cukru brązowego lub trzcinowego - 4 czubate łyżki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier brązowy",
+                "cukier trzcinowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 180,
+        "original_text": "spora szczypta soli - nie pomijaj",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 181,
+        "original_text": "płatki owsiane zwykłe",
+        "quantity": "60 g",
+        "normalized_text": [
+            [
+                "płatki owsiane zwykłe"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 181,
+        "original_text": "woda",
+        "quantity": "250 ml - 1 szklanka",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 181,
+        "original_text": "mleko zwykłe lub roślinne",
+        "quantity": "250 ml",
+        "normalized_text": [
+            [
+                "mleko zwykłe",
+                "mleko roślinne"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 181,
+        "original_text": "spore, kwaśne jabłko",
+        "quantity": "150 g po obraniu i starciu",
+        "normalized_text": [
+            [
+                "jabłko kwaśne"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 181,
+        "original_text": "proszek budyniowy śmietankowy - można pominąć",
+        "quantity": "20 g - 2 płaskie łyżki",
+        "normalized_text": [
+            [
+                "proszek budyniowy śmietankowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 181,
+        "original_text": "erytrytol lub zwykły cukier albo miód",
+        "quantity": "20 g - lub więcej",
+        "normalized_text": [
+            [
+                "erytrytol",
+                "cukier zwykły",
+                "miód"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 181,
+        "original_text": "cynamon",
+        "quantity": "1 płaska łyżeczka",
+        "normalized_text": [
+            [
+                "cynamon"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 182,
+        "original_text": "cukinia - im młodsza, tym lepiej",
+        "quantity": "400 g - 2 średnie",
+        "normalized_text": [
+            [
+                "cukinia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 182,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "400 g - 2,5 szklanki",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 182,
+        "original_text": "kakao",
+        "quantity": "60 g - 3 czubate łyżki",
+        "normalized_text": [
+            [
+                "kakao"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 182,
+        "original_text": "cukier drobny",
+        "quantity": "200 g - około 4/5 szklanki",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 182,
+        "original_text": "małe jajka",
+        "quantity": "4 sztuki - 200 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 182,
+        "original_text": "olej roślinny - np. rzepakowy",
+        "quantity": "125 ml - pół szklanki",
+        "normalized_text": [
+            [
+                "olej roślinny",
+                "olej rzepakowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 182,
+        "original_text": "jogurt naturalny - kremowy",
+        "quantity": "120 g - niecałe pół szklanki",
+        "normalized_text": [
+            [
+                "jogurt naturalny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 182,
+        "original_text": "proszek do pieczenia i soda oczyszczona",
+        "quantity": "po 1,5 płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ],
+            [
+                "soda oczyszczona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 182,
+        "original_text": "czekolada deserowa lub gorzka",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "czekolada deserowa",
+                "czekolada gorzka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 182,
+        "original_text": "mleko zwykłe lub roślinne",
+        "quantity": "125 ml",
+        "normalized_text": [
+            [
+                "mleko zwykłe",
+                "mleko roślinne"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 183,
+        "original_text": "soczewica czerwona - waga przed ugotowaniem",
+        "quantity": "1 szklanka - 200 g",
+        "normalized_text": [
+            [
+                "soczewica czerwona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 183,
+        "original_text": "pulpa lub przecier z pomidorów",
+        "quantity": "1 puszka - 400 g",
+        "normalized_text": [
+            [
+                "pulpa z pomidorów",
+                "przecier z pomidorów"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 183,
+        "original_text": "woda lub bulion warzywny",
+        "quantity": "380 ml - około 1,5 szklanki",
+        "normalized_text": [
+            [
+                "woda",
+                "bulion warzywny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 183,
+        "original_text": "masło klarowane lub oliwa",
+        "quantity": "40 g",
+        "normalized_text": [
+            [
+                "masło klarowane",
+                "oliwa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 183,
+        "original_text": "śmietanka kremówka 30 %",
+        "quantity": "100 ml",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 30%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 183,
+        "original_text": "ziemniaki",
+        "quantity": "500 g",
+        "normalized_text": [
+            [
+                "ziemniak"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 183,
+        "original_text": "spora cebula",
+        "quantity": "180 g",
+        "normalized_text": [
+            [
+                "cebula"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 183,
+        "original_text": "średnia marchewka",
+        "quantity": "130 g",
+        "normalized_text": [
+            [
+                "marchewka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 183,
+        "original_text": "czosnek",
+        "quantity": "2-3 ząbki",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 183,
+        "original_text": "świeżo wyciśnięty sok z cytryny",
+        "quantity": "2 łyżki",
+        "normalized_text": [
+            [
+                "sok z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 183,
+        "original_text": "sól",
+        "quantity": "1,5 płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 183,
+        "original_text": "pieprz, słodka papryka i oregano",
+        "quantity": "po pół płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "pieprz"
+            ],
+            [
+                "papryka słodka"
+            ],
+            [
+                "oregano"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 183,
+        "original_text": "chili i cukier",
+        "quantity": "po 1/4 płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "chili"
+            ],
+            [
+                "cukier"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 184,
+        "original_text": "kasza manna błyskawiczna lub zwykła",
+        "quantity": "180 g - niecała szklanka",
+        "normalized_text": [
+            [
+                "kasza manna błyskawiczna",
+                "kasza manna zwykła"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 184,
+        "original_text": "kefir, jogurt lub maślanka",
+        "quantity": "380 ml - około 1,5 szklanki",
+        "normalized_text": [
+            [
+                "kefir",
+                "jogurt",
+                "maślanka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 184,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "160 g - 1 szklanka",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 184,
+        "original_text": "średniej wielkości jajka",
+        "quantity": "3 sztuki - 160 gramów po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 184,
+        "original_text": "roztopione masło",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 184,
+        "original_text": "cukier drobny lub zwykły",
+        "quantity": "130 g - około pół szkalnki",
+        "normalized_text": [
+            [
+                "cukier drobny",
+                "cukier zwykły"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 184,
+        "original_text": "cukier wanilinowy",
+        "quantity": "1 saszetka - 16 g",
+        "normalized_text": [
+            [
+                "cukier wanilinowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 184,
+        "original_text": "kakao",
+        "quantity": "1 łyżka - do 15 g",
+        "normalized_text": [
+            [
+                "kakao"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 184,
+        "original_text": "proszek do pieczenia",
+        "quantity": "1,5 płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 185,
+        "original_text": "mąka pszenna uniwersalna",
+        "quantity": "500 g",
+        "normalized_text": [
+            [
+                "mąka pszenna uniwersalna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 185,
+        "original_text": "cukier puder",
+        "quantity": "120 g",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 185,
+        "original_text": "masło",
+        "quantity": "200 g - 1 kostka",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 185,
+        "original_text": "miód naturalny - najlepiej płynny",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "miód naturalny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 185,
+        "original_text": "jajka",
+        "quantity": "2 duże - 130 g po rozbiuciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 185,
+        "original_text": "soda oczyszczona",
+        "quantity": "1 płaska łyżeczka",
+        "normalized_text": [
+            [
+                "soda oczyszczona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 185,
+        "original_text": "mleko - dowolne",
+        "quantity": "1 litr",
+        "normalized_text": [
+            [
+                "mleko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 185,
+        "original_text": "kasza manna - również błyskawiczna",
+        "quantity": "130 g",
+        "normalized_text": [
+            [
+                "kasza manna",
+                "kasza manna błyskawiczna"
+            ]
+        ]
+    }
+]

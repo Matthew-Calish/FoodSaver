@@ -1,0 +1,527 @@
+[
+    {
+        "recipe_id": 321,
+        "original_text": "świeży ogórek",
+        "quantity": "150g",
+        "normalized_text": [
+            [
+                "ogórek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 321,
+        "original_text": "sezam - najlepiej prażony",
+        "quantity": "1 łyżeczka",
+        "normalized_text": [
+            [
+                "sezam",
+                "sezam prażony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 323,
+        "original_text": "podłużne biszkopty",
+        "quantity": "około 85 g - 9 sztuk",
+        "normalized_text": [
+            [
+                "biszkopt podłużny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 323,
+        "original_text": "parzona kawa espresso*",
+        "quantity": "100 ml",
+        "normalized_text": [
+            [
+                "kawa espresso"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 323,
+        "original_text": "likier amaretto lub wino marsala",
+        "quantity": "30 ml",
+        "normalized_text": [
+            [
+                "likier amaretto",
+                "wino marsala"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 323,
+        "original_text": "serek mascarpone",
+        "quantity": "250 g - małe opakowanie",
+        "normalized_text": [
+            [
+                "ser mascarpone"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 323,
+        "original_text": "śmietanka słodka 30 %",
+        "quantity": "120 g",
+        "normalized_text": [
+            [
+                "śmietanka słodka 30%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 323,
+        "original_text": "cukier puder",
+        "quantity": "30 g - 3 płaskie łyżki",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 323,
+        "original_text": "śmietan fix",
+        "quantity": "1 saszetka lub 9 g glukozy",
+        "normalized_text": [
+            [
+                "śmietan-fix"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 323,
+        "original_text": "kakao",
+        "quantity": "około 30 g - 3 płaskie łyżki",
+        "normalized_text": [
+            [
+                "kakao"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 323,
+        "original_text": "truskawki",
+        "quantity": "około 200 g",
+        "normalized_text": [
+            [
+                "truskawka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 324,
+        "original_text": "ulubiony makaron pszenny np. świderki",
+        "quantity": "500 g - waga przed ugotowaniem",
+        "normalized_text": [
+            [
+                "makaron pszenny",
+                "makaron świderki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 324,
+        "original_text": "pulpa lub przecier z pomidorów",
+        "quantity": "400 g - 1 puszka",
+        "normalized_text": [
+            [
+                "pulpa pomidorowa",
+                "przecier pomidorowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 324,
+        "original_text": "serek mascarpone",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "ser mascarpone"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 324,
+        "original_text": "masło klarowane lub oliwa",
+        "quantity": "30 g",
+        "normalized_text": [
+            [
+                "masło klarowane",
+                "oliwa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 324,
+        "original_text": "nieduża cebula",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "cebula"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 324,
+        "original_text": "ząbki czosnku",
+        "quantity": "2 sztuki",
+        "normalized_text": [
+            [
+                "ząbek czosnku"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 324,
+        "original_text": "oregano i sól",
+        "quantity": "po pół płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "oregano"
+            ],
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 324,
+        "original_text": "pieprz i chili",
+        "quantity": "po 1/4 płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "pieprz"
+            ],
+            [
+                "chili"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 324,
+        "original_text": "świeże listki bazylii",
+        "quantity": "do dekoracji",
+        "normalized_text": [
+            [
+                "liść bazylii"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 324,
+        "original_text": "tarty ser typu parmezan",
+        "quantity": "dowolna ilość",
+        "normalized_text": [
+            [
+                "ser parmezan"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 324,
+        "original_text": "ulubiona oliwa do polania dania",
+        "quantity": "dowolna ilość",
+        "normalized_text": [
+            [
+                "oliwa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 325,
+        "original_text": "200 ml aquafaby - wody z 1 puszki ciecierzycy o wadze 400 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "aquafaba w puszce"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 325,
+        "original_text": "240 g cukru drobnego - około 1 szklanka",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 326,
+        "original_text": "mąka pszenna uniwersalna",
+        "quantity": "400 g",
+        "normalized_text": [
+            [
+                "mąka pszenna uniwersalna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 326,
+        "original_text": "lekko ciepła woda lub chude mleko",
+        "quantity": "220 ml",
+        "normalized_text": [
+            [
+                "woda",
+                "mleko chude"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 326,
+        "original_text": "olej roślinny",
+        "quantity": "50 ml",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 326,
+        "original_text": "drożdże świeże",
+        "quantity": "10 g",
+        "normalized_text": [
+            [
+                "drożdże świeże"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 326,
+        "original_text": "sól",
+        "quantity": "1 płaska łyżeczka",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 326,
+        "original_text": "cukier",
+        "quantity": "mała szczypta",
+        "normalized_text": [
+            [
+                "cukier"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 326,
+        "original_text": "spore cebule",
+        "quantity": "2 sztuki - 250 g po obraniu",
+        "normalized_text": [
+            [
+                "cebula"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 326,
+        "original_text": "olej roślinny",
+        "quantity": "2 łyżki",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 326,
+        "original_text": "mak niebieski - nie mielony",
+        "quantity": "2 łyżki",
+        "normalized_text": [
+            [
+                "mak niebieski"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 326,
+        "original_text": "sól",
+        "quantity": "pół łyżeczki",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 326,
+        "original_text": "małe żółtko lub jajko przepiórcze - do posmarowania bułek",
+        "quantity": "1 sztuka",
+        "normalized_text": [
+            [
+                "żółtko",
+                "jajko przepiórcze"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 327,
+        "original_text": "60 ml parzonej kawy espresso*",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "kawa espresso"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 327,
+        "original_text": "150-200 ml toniku**",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "tonik"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 327,
+        "original_text": "spora garść kostek lodu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "kostka lodu"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 327,
+        "original_text": "ewentualne dodatki do wyboru: skórka lub plasterek limonki, cytryny lub pomarańczy",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "skórka limonki",
+                "plasterek limonki",
+                "skórka cytryny",
+                "plasterek cytryny",
+                "skórka pomarańczy",
+                "plasterek pomarańczy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 328,
+        "original_text": "150 g świeżego szpinaku np. baby",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "szpinak",
+                "szpinak baby"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 328,
+        "original_text": "600 g gęstego jogurtu naturalnego",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jogurt naturalny gęsty"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 328,
+        "original_text": "100 g sera feta - można pominąć",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ser feta"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 328,
+        "original_text": "2 jajka ugotowane na twardo - można pominąć",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jajko ugotowane"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 328,
+        "original_text": "1 mały ząbek czosnku - około 4 g (lub mniej)",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ząbek czosnku"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 328,
+        "original_text": "1 łyżka masła klarowanego - do 15 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło klarowane"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 328,
+        "original_text": "50 ml wody - 1/5 szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 328,
+        "original_text": "po średniej garści koperku i szczypiorku",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "koperek"
+            ],
+            [
+                "szczypiorek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 328,
+        "original_text": "1-2 łyżka świeżo wyciśniętego soku z cytryny - lub mniej",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sok z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 328,
+        "original_text": "po 1/4 płaskiej łyżeczki soli i pieprzu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 329,
+        "original_text": "filety śledziowe a'la matjas z oleju",
+        "quantity": "300 g - ok. 3 spore płaty",
+        "normalized_text": [
+            [
+                "filet śledziowy a'la matjas w oleju"
+            ]
+        ]
+    }
+]

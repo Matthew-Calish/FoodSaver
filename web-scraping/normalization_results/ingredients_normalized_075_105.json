@@ -1,0 +1,534 @@
+[
+    {
+        "recipe_id": 423,
+        "original_text": "śmietana 18 %",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "śmietana 18%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 423,
+        "original_text": "szczypiorek i natka pietruszki",
+        "quantity": "po 2 łyżki",
+        "normalized_text": [
+            [
+                "szczypiorek"
+            ],
+            [
+                "natka pietruszki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 423,
+        "original_text": "sól i pieprz",
+        "quantity": "po pół łyżeczki",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 424,
+        "original_text": "około 600 g schabu (najlepiej od karku) = 6 kotletów",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "schab"
+            ],
+            [
+                "schab z karku"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 424,
+        "original_text": "2 duże lub 3 małe jajka - do 140 g po rozbiciu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 424,
+        "original_text": "70 g bułki tartej - około 6 pełnych łyżek",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "bułka tarta"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 424,
+        "original_text": "40 g mąki pszennej uniwersalnej - około 4 płaskie łyżki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna uniwersalna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 424,
+        "original_text": "przyprawy: łyżeczka słodkiej papryki; po sporej szczypcie soli i pieprzu - na każdego kotleta",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "papryka słodka"
+            ],
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 424,
+        "original_text": "60 ml oleju roślinnego do smażenia - łyżka na kotleta",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 425,
+        "original_text": "mąką pszenna uniwersalna",
+        "quantity": "320 - 2 szklanki",
+        "normalized_text": [
+            [
+                "mąka pszenna uniwersalna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 425,
+        "original_text": "masło lub kostka roślinna do pieczenia",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "masło",
+                "kostka roślinna do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 425,
+        "original_text": "cukier puder",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 425,
+        "original_text": "orzechy włoskie - rozdrobnione",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "orzech włoski"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 425,
+        "original_text": "przyprawa do piernika",
+        "quantity": "1 płaska łyżka",
+        "normalized_text": [
+            [
+                "przyprawa do piernika"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 425,
+        "original_text": "kwaśne, twarde jabłka",
+        "quantity": "1,5 kg",
+        "normalized_text": [
+            [
+                "jabłko kwaśne"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 425,
+        "original_text": "cukier trzcinowy",
+        "quantity": "2 łyżki",
+        "normalized_text": [
+            [
+                "cukier trzcinowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 425,
+        "original_text": "żurawina suszona",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "żurawina suszona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 425,
+        "original_text": "cynamon",
+        "quantity": "1 łyżeczka",
+        "normalized_text": [
+            [
+                "cynamon"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 425,
+        "original_text": "płatki migdałów lub wiórki kokosowe",
+        "quantity": "40 g",
+        "normalized_text": [
+            [
+                "płatki migdałów",
+                "wiórki kokosowe"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 425,
+        "original_text": "cukier puder - do oprószenia szarlotki",
+        "quantity": "1 łyżeczka",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 426,
+        "original_text": "4 duże jajka - około 250 g po rozbiciu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 426,
+        "original_text": "3/4 szklanki mąki pszennej tortowej - 120 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 426,
+        "original_text": "1/4 szklanki drobnego cukru - 70 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 426,
+        "original_text": "4 łyżki oleju roślinnego - do 50 ml",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 426,
+        "original_text": "łyżeczka proszku do pieczenia",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 426,
+        "original_text": "2 kg kwaśnych jabłek - najlepiej antonówka lub szara reneta",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jabłko kwaśne"
+            ],
+            [
+                "jabłko antonówka"
+            ],
+            [
+                "jabłko szara reneta"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 426,
+        "original_text": "1 szklanka wody - 250 ml",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 426,
+        "original_text": "2 galaretki - klasyczne opakowanie około 77 g - dowolny smak",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "galaretka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 426,
+        "original_text": "500 ml śmietanki kremówki 30 % - schłodzona",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 30%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 426,
+        "original_text": "250 g serka mascarpone - mocno schłodzony",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "serek mascarpone"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 426,
+        "original_text": "50 g cukru pudru - około 3 łyżki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 426,
+        "original_text": "1 łyżka żelatyny uniwersalnej w proszku - 10 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "żelatyna uniwersalna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 426,
+        "original_text": "50 ml wrzątku - zagotowana woda",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 426,
+        "original_text": "30 g drobno startej czekolady - np. deserowej",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "czekolada"
+            ],
+            [
+                "czekolada deserowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 427,
+        "original_text": "mąka pszenna uniwersalna",
+        "quantity": "260 g",
+        "normalized_text": [
+            [
+                "mąka pszenna uniwersalna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 427,
+        "original_text": "olej roślinny",
+        "quantity": "160 g - około 3/4 szanki",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 427,
+        "original_text": "woda",
+        "quantity": "125 ml - pół szklanki",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 427,
+        "original_text": "kakao",
+        "quantity": "25 g",
+        "normalized_text": [
+            [
+                "kakao"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 427,
+        "original_text": "większe jajka",
+        "quantity": "5 jajek - 305 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 427,
+        "original_text": "cukier drobny",
+        "quantity": "180 g",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 427,
+        "original_text": "cukier wanilinowy",
+        "quantity": "43 g - saszetka XXL",
+        "normalized_text": [
+            [
+                "cukier wanilinowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 427,
+        "original_text": "proszek do pieczenia i soda oczyszczona",
+        "quantity": "po 1 płaskiej łyżeczce",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ],
+            [
+                "soda oczyszczona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 427,
+        "original_text": "masło - bardzo miękkie",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 427,
+        "original_text": "mleko - tłustość dowolna",
+        "quantity": "1 litr",
+        "normalized_text": [
+            [
+                "mleko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 427,
+        "original_text": "budyń waniliowy lub śmietankowy bez cukru",
+        "quantity": "2 saszetki - 2 x 40 g",
+        "normalized_text": [
+            [
+                "budyń waniliowy"
+            ],
+            [
+                "budyń śmietankowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 427,
+        "original_text": "cukier drobny",
+        "quantity": "120 g",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 427,
+        "original_text": "mąka pszenna uniwersalna",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "mąka pszenna uniwersalna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 427,
+        "original_text": "cukierki michałki klasyczne",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "cukierki michałki klasyczne"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 427,
+        "original_text": "kakao",
+        "quantity": "10 g",
+        "normalized_text": [
+            [
+                "kakao"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 427,
+        "original_text": "serek mascarpone - mocno schłodzony",
+        "quantity": "250 g",
+        "normalized_text": [
+            [
+                "serek mascarpone"
+            ]
+        ]
+    }
+]

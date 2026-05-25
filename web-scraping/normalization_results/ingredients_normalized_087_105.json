@@ -1,0 +1,520 @@
+[
+    {
+        "recipe_id": 487,
+        "original_text": "20 g kakao - 2 pełne łyżki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "kakao"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 487,
+        "original_text": "dekoracja do wyboru: około 6 mini bezików; prażone płatki migdałów; domowy biszkopt",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "bezik"
+            ],
+            [
+                "płatki migdałów"
+            ],
+            [
+                "biszkopt"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 488,
+        "original_text": "duże jajka - ugotowane na twardo",
+        "quantity": "7 sztuk",
+        "normalized_text": [
+            [
+                "jajko ugotowane na twardo"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 488,
+        "original_text": "szprotki wędzone całe",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "szprotka wędzona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 488,
+        "original_text": "majonez",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "majonez"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 488,
+        "original_text": "szczypiorek siekany",
+        "quantity": "3 łyżki",
+        "normalized_text": [
+            [
+                "szczypiorek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 488,
+        "original_text": "świeżo mielony pieprz",
+        "quantity": "1/3 łyżeczki",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 489,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 489,
+        "original_text": "cukier np. drobny",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "cukier",
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 489,
+        "original_text": "duże jajka",
+        "quantity": "4 sztuki - 240 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 489,
+        "original_text": "olej roślinny",
+        "quantity": "40 ml",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 489,
+        "original_text": "przyprawa do piernika",
+        "quantity": "10 g",
+        "normalized_text": [
+            [
+                "przyprawa do piernika"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 489,
+        "original_text": "kakao",
+        "quantity": "15 g",
+        "normalized_text": [
+            [
+                "kakao"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 489,
+        "original_text": "śmietanka kremówka 30 % - temp. pomieszczenia",
+        "quantity": "250 ml",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 30%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 489,
+        "original_text": "serek mascarpone - mocno schłodzony",
+        "quantity": "250 g",
+        "normalized_text": [
+            [
+                "serek mascarpone"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 489,
+        "original_text": "czekolada biała",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "czekolada biała"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 489,
+        "original_text": "cukier puder",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 489,
+        "original_text": "przyprawa do piernika",
+        "quantity": "1 łyżeczka",
+        "normalized_text": [
+            [
+                "przyprawa do piernika"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 489,
+        "original_text": "serek mascarpone - mocno schłodzony",
+        "quantity": "250 g",
+        "normalized_text": [
+            [
+                "serek mascarpone"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 489,
+        "original_text": "krem typu nutella",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "krem typu nutella"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 490,
+        "original_text": "400 g świeżej fasolki szparagowej - u mnie żółta",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "fasolka szparagowa",
+                "fasolka szparagowa żółta"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 490,
+        "original_text": "150 g pomidorów - u mnie koktajlowe",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pomidor",
+                "pomidor koktajlowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 490,
+        "original_text": "150 g sera feta - ewentualnie ser sałatkowy",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ser feta",
+                "ser sałatkowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 490,
+        "original_text": "50 g oliwek - u mnie kalamata",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "oliwka",
+                "oliwka kalamata"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 490,
+        "original_text": "3 łyżki ulubionej oliwy",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "oliwa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 490,
+        "original_text": "garść świeżej bazylii",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "bazylia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 490,
+        "original_text": "świeżo mielony pieprz",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 491,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "160 g - 1 szklanka",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 491,
+        "original_text": "budyń waniliowy lub śmietankowy bez cukru",
+        "quantity": "40 g - 1 saszetka",
+        "normalized_text": [
+            [
+                "budyń waniliowy",
+                "budyń śmietankowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 491,
+        "original_text": "masło",
+        "quantity": "80 g",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 491,
+        "original_text": "cukier drobny",
+        "quantity": "120 g",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 491,
+        "original_text": "duże jajka",
+        "quantity": "3 sztuki - około 185 g",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 491,
+        "original_text": "jogurt naturalny - kremowy",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "jogurt naturalny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 491,
+        "original_text": "proszek do pieczenia",
+        "quantity": "1 łyżeczka",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 492,
+        "original_text": "pieczone lub gotowane w mundurkach buraki",
+        "quantity": "300 g",
+        "normalized_text": [
+            [
+                "burak pieczony",
+                "burak gotowany"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 492,
+        "original_text": "ciecierzyca lub cieciorka z puszki",
+        "quantity": "250 g",
+        "normalized_text": [
+            [
+                "ciecierzyca w puszce"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 492,
+        "original_text": "sałata roszponka lub rukola",
+        "quantity": "80 g",
+        "normalized_text": [
+            [
+                "roszponka",
+                "rukola"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 492,
+        "original_text": "cebula czerwona",
+        "quantity": "70 g",
+        "normalized_text": [
+            [
+                "cebula czerwona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 492,
+        "original_text": "orzechy włoskie lub pekan",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "orzech włoski",
+                "orzech pekan"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 492,
+        "original_text": "ser feta",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "ser feta"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 492,
+        "original_text": "oliwa extra vergine",
+        "quantity": "4 łyżki",
+        "normalized_text": [
+            [
+                "oliwa extra vergine"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 492,
+        "original_text": "sok z limonki lub cytryny - świeżo wyciśnięty",
+        "quantity": "2-3 łyżki",
+        "normalized_text": [
+            [
+                "sok z limonki",
+                "sok z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 492,
+        "original_text": "musztarda",
+        "quantity": "1 łyżeczka",
+        "normalized_text": [
+            [
+                "musztarda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 492,
+        "original_text": "świeżo mielony pieprz",
+        "quantity": "1/3 płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 493,
+        "original_text": "2 szklanki mąki pszennej np. tortowej lub uniwersalnej - 320 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna",
+                "mąka pszenna tortowa",
+                "mąka pszenna uniwersalna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 493,
+        "original_text": "1 niecała szklanka oleju roślinnego - 230 ml",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 493,
+        "original_text": "1 szklanka mleka - 250 ml",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mleko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 493,
+        "original_text": "niecałe 3/4 szklanki cukru drobnego - około 180 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 493,
+        "original_text": "2 małe jajka - u mnie 100 g po rozbiciu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 493,
+        "original_text": "1 budyń czekoladowy bez cukru - 45 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "budyń czekoladowy"
+            ]
+        ]
+    }
+]

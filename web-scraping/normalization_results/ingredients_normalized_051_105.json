@@ -1,0 +1,543 @@
+[
+    {
+        "recipe_id": 289,
+        "original_text": "opcjonalnie pełna szklanka ananasa z puszki lub 1 świeży",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ananas w puszce",
+                "ananas"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 290,
+        "original_text": "2 kg cukinii - u mnie 6 sztuk",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukinia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 290,
+        "original_text": "1,5 kg papryki - u mnie 2 czerwone i 5 żółtych",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "papryka czerwona"
+            ],
+            [
+                "papryka żółta"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 290,
+        "original_text": "1,5 kg pomidorów - można zastąpić 1 kg pomidorów z puszki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pomidor",
+                "pomidor w puszce"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 290,
+        "original_text": "1 kg cebuli - u mnie 5 sztuk",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cebula"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 290,
+        "original_text": "5 łyżek oleju roślinnego do smażenia",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 290,
+        "original_text": "2 łyżki octu spirytusowego 10 % - można pominąć",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ocet spirytusowy 10%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 290,
+        "original_text": "przyprawy i zioła: 2 łyżeczki suszonego oregano; 2 płaskie łyżeczki soli; 1 płaska łyżeczka pieprzu; 0,5 łyżeczki chili",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "oregano suszone"
+            ],
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ],
+            [
+                "chili"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 291,
+        "original_text": "spory filet z piersi z kurczaka",
+        "quantity": "300 g",
+        "normalized_text": [
+            [
+                "pierś z kurczaka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 291,
+        "original_text": "ananas z puszki",
+        "quantity": "130 g - 4 krążki",
+        "normalized_text": [
+            [
+                "ananas w puszce"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 291,
+        "original_text": "owoc granatu",
+        "quantity": "30 g - mała garść",
+        "normalized_text": [
+            [
+                "owoc granatu"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 291,
+        "original_text": "orzechy włoskie",
+        "quantity": "30 g",
+        "normalized_text": [
+            [
+                "orzech włoski"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 291,
+        "original_text": "ulubiona sałata",
+        "quantity": "do 50 g",
+        "normalized_text": [
+            [
+                "sałata"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 291,
+        "original_text": "oliwa",
+        "quantity": "1 łyżka",
+        "normalized_text": [
+            [
+                "oliwa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 291,
+        "original_text": "sól, pieprz, słodka papryka",
+        "quantity": "po sporej szczypcie",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ],
+            [
+                "papryka słodka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 291,
+        "original_text": "oliwa",
+        "quantity": "2 łyżki",
+        "normalized_text": [
+            [
+                "oliwa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 291,
+        "original_text": "sok z cytryny",
+        "quantity": "2 łyżki",
+        "normalized_text": [
+            [
+                "sok z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 291,
+        "original_text": "musztarda zwykłą lub miodowa",
+        "quantity": "1 łyżka",
+        "normalized_text": [
+            [
+                "musztarda zwykła",
+                "musztarda miodowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 291,
+        "original_text": "miód płynny",
+        "quantity": "1 płaska łyżeczka",
+        "normalized_text": [
+            [
+                "miód"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 292,
+        "original_text": "grzyby leśne np. podgrzybki",
+        "quantity": "500 g",
+        "normalized_text": [
+            [
+                "grzyby leśne",
+                "podgrzybek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 292,
+        "original_text": "średnia cebula",
+        "quantity": "do 200 g",
+        "normalized_text": [
+            [
+                "cebula"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 292,
+        "original_text": "pomidory suszone z oleju",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "pomidor suszony w oleju"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 292,
+        "original_text": "czosnek",
+        "quantity": "2 ząbki",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 292,
+        "original_text": "masło klarowane",
+        "quantity": "20 g",
+        "normalized_text": [
+            [
+                "masło klarowane"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 292,
+        "original_text": "śmietanka kremówka 30 %",
+        "quantity": "200 ml",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 30%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 292,
+        "original_text": "świeża natka pietruszki",
+        "quantity": "2 garście",
+        "normalized_text": [
+            [
+                "natka pietruszki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 292,
+        "original_text": "sól i pieprz",
+        "quantity": "po pół płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 292,
+        "original_text": "makaron suchy np. tagliatelle",
+        "quantity": "250 g",
+        "normalized_text": [
+            [
+                "makaron",
+                "makaron tagliatelle"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 293,
+        "original_text": "1,5 szklanki mąki pszennej tortowej - 240 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 293,
+        "original_text": "1 saszetka budyniu waniliowego bez cukru - około 40 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "budyń waniliowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 293,
+        "original_text": "po płaskiej łyżeczce proszku do pieczenia i sody oczyszczonej",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ],
+            [
+                "soda oczyszczona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 293,
+        "original_text": "200 g szpinaku świeżego baby",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "szpinak"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 293,
+        "original_text": "150 g cukru drobnego - około pół szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 293,
+        "original_text": "4 średniej wielkości jajka - około 210 g po rozbiciu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 293,
+        "original_text": "100 ml oleju roślinnego - niecałe pół szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 293,
+        "original_text": "skórka otarta z jednej cytryny",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "skórka z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 293,
+        "original_text": "150 g zimnego serka mascarpone",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "serek mascarpone"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 293,
+        "original_text": "150 g zimnej śmietanki 30 % - około pół szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "śmietanka 30%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 293,
+        "original_text": "2 łyżki cukru pudru",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 293,
+        "original_text": "jajeczka czekoladowe, maliny, borówki, kwiatki bratków",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jajeczko czekoladowe"
+            ],
+            [
+                "malina"
+            ],
+            [
+                "borówka"
+            ],
+            [
+                "kwiat bratka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 294,
+        "original_text": "uniwersalna mąka bezglutenowa do wypieku chleba - schär mix bread",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "mąka bezglutenowa",
+                "mąka Schär Mix Bread"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 294,
+        "original_text": "serek puszysty naturalny typu almette",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "serek puszysty naturalny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 294,
+        "original_text": "średnie lub większe jajka",
+        "quantity": "2 sztuki - 110 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 294,
+        "original_text": "cukier zwykły lub drobny",
+        "quantity": "40 g",
+        "normalized_text": [
+            [
+                "cukier",
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 294,
+        "original_text": "cukier wanilinowy",
+        "quantity": "16 g - mała saszetka",
+        "normalized_text": [
+            [
+                "cukier wanilinowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 294,
+        "original_text": "proszek do pieczenia - bezglutenowy",
+        "quantity": "1 łyżeczka",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 294,
+        "original_text": "olej roślinny do smażenia",
+        "quantity": "do 300 ml",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 294,
+        "original_text": "cukier puder - do dekoracji pączków",
+        "quantity": "do 20 g",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 295,
+        "original_text": "wysokiej jakości surowy łosoś bez skóry",
+        "quantity": "500 g",
+        "normalized_text": [
+            [
+                "łosoś surowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 295,
+        "original_text": "sok z limonki lub z cytryny",
+        "quantity": "150 ml - 4 limonki",
+        "normalized_text": [
+            [
+                "sok z limonki",
+                "sok z cytryny"
+            ]
+        ]
+    }
+]

@@ -1,0 +1,512 @@
+[
+    {
+        "recipe_id": 229,
+        "original_text": "biała czekolada",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "czekolada biała"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 229,
+        "original_text": "śmietanka kremówka 30 %",
+        "quantity": "120 ml",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 30%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 229,
+        "original_text": "wiórki kokosowe - do obtoczenia kokosanek",
+        "quantity": "do 20 g",
+        "normalized_text": [
+            [
+                "wiórki kokosowe"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 230,
+        "original_text": "kawałki dyni hokkaido ze skórą",
+        "quantity": "800 g lub więcej",
+        "normalized_text": [
+            [
+                "dynia hokkaido"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 230,
+        "original_text": "bulion drobiowy lub warzywny",
+        "quantity": "500 ml",
+        "normalized_text": [
+            [
+                "bulion drobiowy",
+                "bulion warzywny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 230,
+        "original_text": "mleczko lub krem kokosowy",
+        "quantity": "1 puszka - 400 g",
+        "normalized_text": [
+            [
+                "mleczko kokosowe",
+                "krem kokosowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 230,
+        "original_text": "olej lub oliwa",
+        "quantity": "3 łyżki",
+        "normalized_text": [
+            [
+                "olej",
+                "oliwa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 230,
+        "original_text": "spora cebula",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "cebula"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 230,
+        "original_text": "czosnek",
+        "quantity": "3 duże ząbki",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 230,
+        "original_text": "imbir świeży",
+        "quantity": "1 cm korzenia",
+        "normalized_text": [
+            [
+                "imbir"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 230,
+        "original_text": "przypraw curry w proszku",
+        "quantity": "2 płaskie łyżeczki",
+        "normalized_text": [
+            [
+                "przyprawa curry w proszku"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 230,
+        "original_text": "sól",
+        "quantity": "pół płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 230,
+        "original_text": "świeżo mielony pieprz",
+        "quantity": "1/4 łyżeczki",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 230,
+        "original_text": "pesto bazyliowe",
+        "quantity": "dowolna ilość",
+        "normalized_text": [
+            [
+                "pesto bazyliowe"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 230,
+        "original_text": "natka pietruszki lub kolendra",
+        "quantity": "mała garść",
+        "normalized_text": [
+            [
+                "natka pietruszki",
+                "kolendra"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 230,
+        "original_text": "mleczko kokosowe lub śmietana",
+        "quantity": "dowolna ilość",
+        "normalized_text": [
+            [
+                "mleczko kokosowe",
+                "śmietana"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 230,
+        "original_text": "ulubione pieczywo lub grzanki",
+        "quantity": "dowolna ilość",
+        "normalized_text": [
+            [
+                "pieczywo",
+                "grzanki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 231,
+        "original_text": "240 g mąki pszennej uniwersalnej - około 1,5 szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna uniwersalna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 231,
+        "original_text": "120 g prawdziwego masła - trochę ponad pół kostki o wadze 200 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 231,
+        "original_text": "4 łyżki cukru pudru - około 80 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 231,
+        "original_text": "1 duże jajko - około 60 g po rozbiciu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 231,
+        "original_text": "2 łyżki przyprawy do piernika - około 20 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "przyprawa do piernika"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 231,
+        "original_text": "1 łyżka kakao - około 8 g (można pominąć)",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "kakao"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 231,
+        "original_text": "1 płaska łyżeczka sody oczyszczonej",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "soda oczyszczona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 231,
+        "original_text": "20 ml wody - 2 łyżki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 231,
+        "original_text": "20 ml świeżo wyciśniętego soku z cytryny - 2 łyżki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sok z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 231,
+        "original_text": "80 g cukru pudru - około 4 czubate łyżki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 232,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "320 g - 2 szklanki",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 232,
+        "original_text": "mleko",
+        "quantity": "150 ml",
+        "normalized_text": [
+            [
+                "mleko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 232,
+        "original_text": "olej",
+        "quantity": "100 ml",
+        "normalized_text": [
+            [
+                "olej"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 232,
+        "original_text": "jajka",
+        "quantity": "3 średnie - 160 g po rozbiuciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 232,
+        "original_text": "cukier drobny",
+        "quantity": "170 g",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 232,
+        "original_text": "czekolada biała",
+        "quantity": "80 g",
+        "normalized_text": [
+            [
+                "czekolada biała"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 232,
+        "original_text": "soda i proszek do pieczenia",
+        "quantity": "po 1 łyżeczce",
+        "normalized_text": [
+            [
+                "soda oczyszczona"
+            ],
+            [
+                "proszek do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 232,
+        "original_text": "świeże truskawki",
+        "quantity": "300 g",
+        "normalized_text": [
+            [
+                "truskawka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 233,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "450 g",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 233,
+        "original_text": "bardzo miękkie masło",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 233,
+        "original_text": "kakao",
+        "quantity": "1 płaska łyżka",
+        "normalized_text": [
+            [
+                "kakao"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 233,
+        "original_text": "maślanka",
+        "quantity": "320 ml",
+        "normalized_text": [
+            [
+                "maślanka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 233,
+        "original_text": "cukier puder",
+        "quantity": "250 g",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 233,
+        "original_text": "duże jajka",
+        "quantity": "3 sztuki - łącznie około 180 g",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 233,
+        "original_text": "olej roślinny",
+        "quantity": "300 ml",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 233,
+        "original_text": "ekstrakt z wanilii",
+        "quantity": "1 łyżeczka",
+        "normalized_text": [
+            [
+                "ekstrakt z wanilii"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 233,
+        "original_text": "czerwony barwnik w żelu lub proszku",
+        "quantity": "minimum 1 łyżeczka",
+        "normalized_text": [
+            [
+                "barwnik czerwony w żelu",
+                "barwnik czerwony w proszku"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 233,
+        "original_text": "soda oczyszczona",
+        "quantity": "1 płaska łyżeczka",
+        "normalized_text": [
+            [
+                "soda oczyszczona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 233,
+        "original_text": "ocet winny",
+        "quantity": "1 łyżka",
+        "normalized_text": [
+            [
+                "ocet winny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 233,
+        "original_text": "serek kremowy, śmietankowy typu philadelphia",
+        "quantity": "600 g",
+        "normalized_text": [
+            [
+                "serek kremowy śmietankowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 233,
+        "original_text": "bardzo miękkie masło",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 233,
+        "original_text": "cukier puder",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 233,
+        "original_text": "ekstrakt z wanilii",
+        "quantity": "1 łyżeczka",
+        "normalized_text": [
+            [
+                "ekstrakt z wanilii"
+            ]
+        ]
+    }
+]

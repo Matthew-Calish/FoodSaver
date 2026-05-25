@@ -1,0 +1,516 @@
+[
+    {
+        "recipe_id": 29,
+        "original_text": "natka pietruszki lub szczypiorek",
+        "quantity": "mała garść",
+        "normalized_text": [
+            [
+                "natka pietruszki",
+                "szczypiorek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 30,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 30,
+        "original_text": "skrobia/mąka ziemniaczana",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "skrobia ziemniaczana",
+                "mąka ziemniaczana"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 30,
+        "original_text": "cukier puder",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 30,
+        "original_text": "bardzo miękkie masło masła",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 30,
+        "original_text": "średniej wielkości jajka",
+        "quantity": "4 sztuki - 220 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 30,
+        "original_text": "duża cytryna",
+        "quantity": "sok 50 ml + otarta skórka",
+        "normalized_text": [
+            [
+                "cytryna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 30,
+        "original_text": "proszek do pieczenia",
+        "quantity": "1 łyżeczka",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 30,
+        "original_text": "lukier cytrynowy lukier cytrynowy",
+        "quantity": "1 porcja lub więcej",
+        "normalized_text": [
+            [
+                "lukier cytrynowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 31,
+        "original_text": "skrobia/mąka ziemniaczana",
+        "quantity": "320 g",
+        "normalized_text": [
+            [
+                "skrobia ziemniaczana",
+                "mąka ziemniaczana"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 31,
+        "original_text": "średniej wielkości jajka",
+        "quantity": "5 sztuk - 270 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 31,
+        "original_text": "olej roślinny",
+        "quantity": "200 ml",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 31,
+        "original_text": "cukier drobny",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 31,
+        "original_text": "kakao - można pominąć",
+        "quantity": "1 płaska łyżka",
+        "normalized_text": [
+            [
+                "kakao"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 31,
+        "original_text": "skórka otarta z cytryny - można pominąć",
+        "quantity": "z 1 sztuki",
+        "normalized_text": [
+            [
+                "skórka z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 31,
+        "original_text": "proszek do pieczenia i soda oczyszczona",
+        "quantity": "po 1 płaskiej łyżeczce",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ],
+            [
+                "soda oczyszczona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 32,
+        "original_text": "mąka pszenna uniwersalna",
+        "quantity": "160 g - 1 szklanka",
+        "normalized_text": [
+            [
+                "mąka pszenna uniwersalna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 32,
+        "original_text": "masło",
+        "quantity": "80 g",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 32,
+        "original_text": "cukier puder",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 32,
+        "original_text": "żółtko jajka",
+        "quantity": "1 sztuka - 20 g",
+        "normalized_text": [
+            [
+                "żółtko jajka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 32,
+        "original_text": "śmietana kwaśna 12-18 %",
+        "quantity": "10 g",
+        "normalized_text": [
+            [
+                "śmietana kwaśna 12-18%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 32,
+        "original_text": "proszek do pieczenia - można pominąć",
+        "quantity": "pół łyżeczki",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 32,
+        "original_text": "czekolada gorzka, mleczna lub biała",
+        "quantity": "70 g",
+        "normalized_text": [
+            [
+                "czekolada gorzka",
+                "czekolada mleczna",
+                "czekolada biała"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 32,
+        "original_text": "śmietanka kremówka 30-36 %",
+        "quantity": "40 ml",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 30-36%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 32,
+        "original_text": "dżem lub konfitura z pomarańczy - ze słoika",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "dżem pomarańczowy",
+                "konfitura pomarańczowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 32,
+        "original_text": "kisiel np. cytrynowy lub pomarańczowy",
+        "quantity": "15 g",
+        "normalized_text": [
+            [
+                "kisiel",
+                "kisiel cytrynowy",
+                "kisiel pomarańczowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 32,
+        "original_text": "woda",
+        "quantity": "20 ml",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 33,
+        "original_text": "jajka ugotowane na twardo",
+        "quantity": "5 średnich",
+        "normalized_text": [
+            [
+                "jajko ugotowane na twardo"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 33,
+        "original_text": "rzodkiewka",
+        "quantity": "2 sztuki - do 40 g",
+        "normalized_text": [
+            [
+                "rzodkiewka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 33,
+        "original_text": "majonez",
+        "quantity": "40 g",
+        "normalized_text": [
+            [
+                "majonez"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 33,
+        "original_text": "chrzan tarty",
+        "quantity": "1 płaska łyżka",
+        "normalized_text": [
+            [
+                "chrzan tarty"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 33,
+        "original_text": "sól i pieprz",
+        "quantity": "po sporej szczypcie",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 33,
+        "original_text": "rzeżucha - do dekoracji",
+        "quantity": "dowolna ilość",
+        "normalized_text": [
+            [
+                "rzeżucha"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 34,
+        "original_text": "mąka pszenna np. typ. 500",
+        "quantity": "400 g - ok. 2,5 szklanki",
+        "normalized_text": [
+            [
+                "mąka pszenna 500"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 34,
+        "original_text": "masło",
+        "quantity": "200 g - 1 klasyczna kostka",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 34,
+        "original_text": "cukier puder",
+        "quantity": "100 g - około pół szklanki",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 34,
+        "original_text": "śmietana kwaśna 18 %",
+        "quantity": "do 50 g - 2 łyżki",
+        "normalized_text": [
+            [
+                "śmietana kwaśna 18%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 34,
+        "original_text": "żółtka jajek",
+        "quantity": "2 sztuki - około 40 g",
+        "normalized_text": [
+            [
+                "żółtko jajka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 34,
+        "original_text": "śmietanka kremówka 30 % - temp. pomieszczenia",
+        "quantity": "40 g",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 30%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 34,
+        "original_text": "czekolada mleczna",
+        "quantity": "80 g",
+        "normalized_text": [
+            [
+                "czekolada mleczna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 34,
+        "original_text": "śmietanka kremówka 30 % - temp. pomieszczenia",
+        "quantity": "300 g",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 30%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 34,
+        "original_text": "wiórki kokosowe",
+        "quantity": "250 g",
+        "normalized_text": [
+            [
+                "wiórki kokosowe"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 34,
+        "original_text": "czekolada biała",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "czekolada biała"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 34,
+        "original_text": "sól",
+        "quantity": "spora szczypta",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 35,
+        "original_text": "duże jajka - ugotowane na twardo",
+        "quantity": "5 sztuk",
+        "normalized_text": [
+            [
+                "jajko ugotowane na twardo"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 35,
+        "original_text": "gotowane krewetki",
+        "quantity": "100 g - waga po obraniu",
+        "normalized_text": [
+            [
+                "krewetka gotowana"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 35,
+        "original_text": "majonez",
+        "quantity": "60 g - lub więcej",
+        "normalized_text": [
+            [
+                "majonez"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 35,
+        "original_text": "świeżo wyciśnięty sok z cytryny",
+        "quantity": "1 łyżka lub więcej",
+        "normalized_text": [
+            [
+                "sok z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 35,
+        "original_text": "skórka otarta z cytryny",
+        "quantity": "z połówki",
+        "normalized_text": [
+            [
+                "skórka z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 35,
+        "original_text": "pieprz biały",
+        "quantity": "1/4 płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "pieprz biały"
+            ]
+        ]
+    }
+]

@@ -30,6 +30,7 @@ preshed==3.0.13
 pydantic==2.13.4
 pydantic_core==2.46.4
 Pygments==2.20.0
+python-dotenv==1.2.2
 RapidFuzz==3.14.5
 requests==2.34.2
 rich==15.0.0

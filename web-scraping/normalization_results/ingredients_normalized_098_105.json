@@ -1,0 +1,518 @@
+[
+    {
+        "recipe_id": 555,
+        "original_text": "oliwa z oliwek",
+        "quantity": "4 łyżki",
+        "normalized_text": [
+            [
+                "oliwa z oliwek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 555,
+        "original_text": "sól",
+        "quantity": "1 płaska łyżeczka",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 555,
+        "original_text": "pieprz",
+        "quantity": "pół łyżeczki",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 555,
+        "original_text": "listki bazylii",
+        "quantity": "do dekoracji",
+        "normalized_text": [
+            [
+                "bazylia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 556,
+        "original_text": "200 g mąki pszennej uniwersalnej - 1 szklanka + 2 łyżki z lekkim czubem",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna uniwersalna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 556,
+        "original_text": "100 g zimnego masła 82% - pół klasycznej kostki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło 82%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 556,
+        "original_text": "50 g cukru pudru - około 3 łyżki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 556,
+        "original_text": "1 żółto średniego jajka - 15-20 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "żółtko jajka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 556,
+        "original_text": "1 łyżka śmietany kwaśnej 18 % - około 25 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "śmietana kwaśna 18%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 556,
+        "original_text": "skórka otarta z 3 cytryn + sok z tych cytryn - u mnie 200 ml soku",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "skórka cytrynowa"
+            ],
+            [
+                "sok z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 556,
+        "original_text": "100 ml wody - przeczytaj uwagi w przepisie",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 556,
+        "original_text": "100 g masła 82% nie z lodówki - pół klasycznej kostki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło 82%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 556,
+        "original_text": "100 g cukru pudru - około pół szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 556,
+        "original_text": "1 saszetka budyniu waniliowego bez cukru - 40 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "budyń waniliowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 556,
+        "original_text": "3 żółtka średnich jajek - do 60 g łącznie",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "żółtko jajka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 556,
+        "original_text": "4 białka średnich jajek - u mnie łącznie 170 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "białko jajka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 556,
+        "original_text": "200 g cukru drobnego - około 4/5 szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 556,
+        "original_text": "2 niepełne łyżki skrobi ziemniaczanej - około 25 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "skrobia ziemniaczana"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 557,
+        "original_text": "ugotowany biały ryż",
+        "quantity": "300 g",
+        "normalized_text": [
+            [
+                "ryż biały ugotowany"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 557,
+        "original_text": "kukurydza konserwowa",
+        "quantity": "250 g",
+        "normalized_text": [
+            [
+                "kukurydza konserwowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 557,
+        "original_text": "chuda szynka w plasterkach",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "szynka chuda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 557,
+        "original_text": "ananas z puszki",
+        "quantity": "250 g",
+        "normalized_text": [
+            [
+                "ananas w puszce"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 557,
+        "original_text": "ser żółty",
+        "quantity": "120 g",
+        "normalized_text": [
+            [
+                "ser żółty"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 557,
+        "original_text": "majonez",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "majonez"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 557,
+        "original_text": "jogurt naturalny",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "jogurt naturalny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 557,
+        "original_text": "sól i pieprz",
+        "quantity": "po pół łyżeczki",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 558,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "280 g - 1 i 3/4 szklanki",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 558,
+        "original_text": "budyń śmietankowy bez cukru",
+        "quantity": "40 g - 1 saszetka",
+        "normalized_text": [
+            [
+                "budyń śmietankowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 558,
+        "original_text": "średniej wielkości jajka 5 sztuk",
+        "quantity": "około 290 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 558,
+        "original_text": "olej roślinny do smażenia",
+        "quantity": "180 ml",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 558,
+        "original_text": "cukier drobny",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 558,
+        "original_text": "cukier wanilinowy",
+        "quantity": "saszetka XXL - 43 g",
+        "normalized_text": [
+            [
+                "cukier wanilinowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 558,
+        "original_text": "proszek do pieczenia",
+        "quantity": "2 płaskie łyżeczki",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 558,
+        "original_text": "cynamon",
+        "quantity": "2 łyżeczki",
+        "normalized_text": [
+            [
+                "cynamon"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 558,
+        "original_text": "prażone jabłka np. ze słoika",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "jabłko prażone"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 559,
+        "original_text": "mąka pszenna uniwersalna",
+        "quantity": "320 g - 2 szklanki",
+        "normalized_text": [
+            [
+                "mąka pszenna uniwersalna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 559,
+        "original_text": "syrop cytrynowy np. herbapol lub łowicz",
+        "quantity": "50 ml",
+        "normalized_text": [
+            [
+                "syrop cytrynowy",
+                "syrop cytrynowy herbapol",
+                "syrop cytrynowy łowicz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 559,
+        "original_text": "masło",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 559,
+        "original_text": "śmietana kwaśna 18 %",
+        "quantity": "30 g",
+        "normalized_text": [
+            [
+                "śmietana kwaśna 18%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 559,
+        "original_text": "cukier puder",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 559,
+        "original_text": "cynamon i imbir",
+        "quantity": "po 1 łyżeczce",
+        "normalized_text": [
+            [
+                "cynamon"
+            ],
+            [
+                "imbir"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 559,
+        "original_text": "soda oczyszczona",
+        "quantity": "1 płaska łyżeczka",
+        "normalized_text": [
+            [
+                "soda oczyszczona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 559,
+        "original_text": "syrop cytrynowy np. herbapol lub łowicz",
+        "quantity": "40 ml",
+        "normalized_text": [
+            [
+                "syrop cytrynowy",
+                "syrop cytrynowy herbapol",
+                "syrop cytrynowy łowicz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 559,
+        "original_text": "cukier puder",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 560,
+        "original_text": "młoda cukinia",
+        "quantity": "1 sztuka - około 420 g",
+        "normalized_text": [
+            [
+                "cukinia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 560,
+        "original_text": "jabłka - najlepiej twarde i kwaśne",
+        "quantity": "2 małe - 350 g",
+        "normalized_text": [
+            [
+                "jabłko",
+                "jabłko twarde",
+                "jabłko kwaśne"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 560,
+        "original_text": "duże jajka",
+        "quantity": "2 sztuki - 120 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 560,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "160 g - 1 szklanka",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 560,
+        "original_text": "jogurt naturalny",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "jogurt naturalny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 560,
+        "original_text": "erytrol lub zwykły cukier",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "erytrol",
+                "cukier"
+            ]
+        ]
+    }
+]

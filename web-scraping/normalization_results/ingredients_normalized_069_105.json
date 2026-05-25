@@ -1,0 +1,533 @@
+[
+    {
+        "recipe_id": 392,
+        "original_text": "kisiel cytrynowy bez cukru",
+        "quantity": "2 saszetki - łącznie ok. 80 g",
+        "normalized_text": [
+            [
+                "kisiel cytrynowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 392,
+        "original_text": "cukier drobny",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 392,
+        "original_text": "masło lub kostka roślinna do pieczenia",
+        "quantity": "180 g",
+        "normalized_text": [
+            [
+                "masło",
+                "kostka roślinna do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 392,
+        "original_text": "skórka z cytryny",
+        "quantity": "otarta z 1 sztuki",
+        "normalized_text": [
+            [
+                "skórka z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 392,
+        "original_text": "proszek do pieczenia",
+        "quantity": "1 łyżeczka",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 392,
+        "original_text": "lukier cytrynowy",
+        "quantity": "niecałe 140 g",
+        "normalized_text": [
+            [
+                "lukier cytrynowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 393,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "320 g - 2 szklanki",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 393,
+        "original_text": "świeża marchew - drobno starta",
+        "quantity": "350 g",
+        "normalized_text": [
+            [
+                "marchew"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 393,
+        "original_text": "średniej wielkości jajka",
+        "quantity": "5 sztuk - około 270 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 393,
+        "original_text": "olej roślinny np. rzepakowy",
+        "quantity": "150 ml",
+        "normalized_text": [
+            [
+                "olej roślinny",
+                "olej rzepakowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 393,
+        "original_text": "cukier drobny",
+        "quantity": "130 g",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 393,
+        "original_text": "cukier wanilinowy",
+        "quantity": "43 g - saszetka XXL",
+        "normalized_text": [
+            [
+                "cukier wanilinowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 393,
+        "original_text": "cynamon",
+        "quantity": "1 płaska łyżka",
+        "normalized_text": [
+            [
+                "cynamon"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 393,
+        "original_text": "proszek do pieczenia",
+        "quantity": "2 płaskie łyżeczki",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 393,
+        "original_text": "soda oczyszczona",
+        "quantity": "1 płaska łyżeczka",
+        "normalized_text": [
+            [
+                "soda oczyszczona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 393,
+        "original_text": "serek kremowy naturalny typu. philadelphia",
+        "quantity": "125-135 g",
+        "normalized_text": [
+            [
+                "serek kremowy naturalny",
+                "serek philadelphia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 393,
+        "original_text": "cukier puder",
+        "quantity": "30 g",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 393,
+        "original_text": "pasta waniliowa - można pominąć",
+        "quantity": "1/4 łyżeczki",
+        "normalized_text": [
+            [
+                "pasta waniliowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 394,
+        "original_text": "makaron np. pappardelle, czy fettuccine",
+        "quantity": "250 g - waga przed ugotowaniem",
+        "normalized_text": [
+            [
+                "makaron",
+                "makaron pappardelle",
+                "makaron fettuccine"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 394,
+        "original_text": "ser ricotta",
+        "quantity": "250 g - 1 opakowanie",
+        "normalized_text": [
+            [
+                "ser ricotta"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 394,
+        "original_text": "pulpa z pomidorów",
+        "quantity": "400 g - 1 puszka",
+        "normalized_text": [
+            [
+                "pulpa z pomidora"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 394,
+        "original_text": "oliwa",
+        "quantity": "20 ml",
+        "normalized_text": [
+            [
+                "oliwa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 394,
+        "original_text": "oregano",
+        "quantity": "1 łyżeczka",
+        "normalized_text": [
+            [
+                "oregano"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 394,
+        "original_text": "pieprz i sól",
+        "quantity": "po 1/3 łyżeczki",
+        "normalized_text": [
+            [
+                "pieprz"
+            ],
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 394,
+        "original_text": "bazylia świeża i parmezan tarty - do podania",
+        "quantity": "dowolna ilość",
+        "normalized_text": [
+            [
+                "bazylia"
+            ],
+            [
+                "parmezan tarty"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 395,
+        "original_text": "białe pieczywo tostowe lub bułka paryska",
+        "quantity": "6 kromek - 200 g łącznie",
+        "normalized_text": [
+            [
+                "pieczywo tostowe białe",
+                "bułka paryska"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 395,
+        "original_text": "mleko",
+        "quantity": "200 ml",
+        "normalized_text": [
+            [
+                "mleko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 395,
+        "original_text": "cukier wanilinowy lub waniliowy",
+        "quantity": "20 g",
+        "normalized_text": [
+            [
+                "cukier wanilinowy",
+                "cukier waniliowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 395,
+        "original_text": "masło do smażenia",
+        "quantity": "40 g",
+        "normalized_text": [
+            [
+                "masło do smażenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 396,
+        "original_text": "1 litr wody - 4 szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 396,
+        "original_text": "300 ml soku z kiszonej kapusty - więcej lub mniej",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sok z kapusty kiszonej"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 396,
+        "original_text": "250 g boczku wędzonego lub żeberek",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "boczek wędzony",
+                "żeberka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 396,
+        "original_text": "200 g kiełbasy np. lekko podsuszanej",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "kiełbasa",
+                "kiełbasa podsuszana"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 396,
+        "original_text": "kawałek korzenia selera - około 100 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "seler korzeń"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 396,
+        "original_text": "1 korzeń pietruszki - około 100 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pietruszka korzeń"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 396,
+        "original_text": "2 małe marchewki - do 150 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "marchew"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 396,
+        "original_text": "1 mała cebula - do 50 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cebula"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 396,
+        "original_text": "100 g śmietany kwaśnej 18 %",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "śmietana kwaśna 18%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 396,
+        "original_text": "2 płaskie łyżki mąki pszennej np. uniwersalnej",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna",
+                "mąka pszenna uniwersalna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 396,
+        "original_text": "przyprawy i zioła: 2 liście laurowe; 2 ziarna ziela angielskiego; 1/3 łyżeczki pieprzu; 3 łyżki majeranku",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "liść laurowy"
+            ],
+            [
+                "ziele angielskie"
+            ],
+            [
+                "pieprz"
+            ],
+            [
+                "majeranek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 397,
+        "original_text": "świeży łosoś bez skóry - filet bez ości",
+        "quantity": "500 g",
+        "normalized_text": [
+            [
+                "łosoś filet"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 397,
+        "original_text": "ziemniaki - najlepiej młode",
+        "quantity": "400 g",
+        "normalized_text": [
+            [
+                "ziemniak",
+                "ziemniak młody"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 397,
+        "original_text": "marchew",
+        "quantity": "2 sztuki - 240 g",
+        "normalized_text": [
+            [
+                "marchew"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 397,
+        "original_text": "por",
+        "quantity": "1 sztuka - 250 g",
+        "normalized_text": [
+            [
+                "por"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 397,
+        "original_text": "woda lub bulion warzywny",
+        "quantity": "600 ml",
+        "normalized_text": [
+            [
+                "woda",
+                "bulion warzywny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 397,
+        "original_text": "serek mascarpone",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "serek mascarpone"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 397,
+        "original_text": "masło klarowane lub oliwa",
+        "quantity": "30 g",
+        "normalized_text": [
+            [
+                "masło klarowane",
+                "oliwa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 397,
+        "original_text": "świeży koperek - posiekany",
+        "quantity": "dwie garście",
+        "normalized_text": [
+            [
+                "koperek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 397,
+        "original_text": "sól i oregano",
+        "quantity": "po 1 łyżeczce",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "oregano"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 397,
+        "original_text": "pieprz świeżo mielony",
+        "quantity": "pół płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    }
+]

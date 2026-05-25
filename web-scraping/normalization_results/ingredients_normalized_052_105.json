@@ -1,0 +1,523 @@
+[
+    {
+        "recipe_id": 295,
+        "original_text": "czerwona cebula",
+        "quantity": "1 sztuka - 100 g",
+        "normalized_text": [
+            [
+                "cebula czerwona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 295,
+        "original_text": "świeża kolendra",
+        "quantity": "pełna garść",
+        "normalized_text": [
+            [
+                "kolendra"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 295,
+        "original_text": "awokado - można pominąć",
+        "quantity": "1 sztuka",
+        "normalized_text": [
+            [
+                "awokado"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 295,
+        "original_text": "ogórek świeży - można pominąć",
+        "quantity": "1 sztuka - 150 g",
+        "normalized_text": [
+            [
+                "ogórek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 295,
+        "original_text": "mini pomidorki - można pominąć",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "pomidor mini"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 295,
+        "original_text": "papryczka chili lub jalapeno",
+        "quantity": "odrobina świeżej",
+        "normalized_text": [
+            [
+                "papryczka chili",
+                "papryczka jalapeno"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 295,
+        "original_text": "czosnek",
+        "quantity": "1 ząbek",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 295,
+        "original_text": "sól",
+        "quantity": "pół płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 295,
+        "original_text": "pieprz",
+        "quantity": "1/4 płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 296,
+        "original_text": "ulubiony majonez",
+        "quantity": "około 150 g",
+        "normalized_text": [
+            [
+                "majonez"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 296,
+        "original_text": "ostra musztarda",
+        "quantity": "około 15 g",
+        "normalized_text": [
+            [
+                "musztarda ostra"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 296,
+        "original_text": "czosnek",
+        "quantity": "1 ząbek",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 296,
+        "original_text": "sok z cytryny - świeżo wyciśnięty",
+        "quantity": "2 łyżki",
+        "normalized_text": [
+            [
+                "sok z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 296,
+        "original_text": "sos worcestershire lub filet anchois z sardeli",
+        "quantity": "1 łyżki lub 1 filet",
+        "normalized_text": [
+            [
+                "sos worcestershire",
+                "anchois"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 296,
+        "original_text": "tarty parmezan",
+        "quantity": "30 g",
+        "normalized_text": [
+            [
+                "parmezan tarty"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 296,
+        "original_text": "pieprz",
+        "quantity": "szczypta",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 296,
+        "original_text": "młode, białe szparagi",
+        "quantity": "1 pęczek - 550 g",
+        "normalized_text": [
+            [
+                "szparagi białe"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 296,
+        "original_text": "sałata rzymska",
+        "quantity": "1 duża lub 2 małe",
+        "normalized_text": [
+            [
+                "sałata rzymska"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 296,
+        "original_text": "bagietka lub pszenny paluch",
+        "quantity": "około 100 g",
+        "normalized_text": [
+            [
+                "bagietka",
+                "paluch pszenny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 296,
+        "original_text": "olej roślinny do smażenia",
+        "quantity": "2 łyżki",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 296,
+        "original_text": "parmezan tarty lub w płatkach",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "parmezan tarty",
+                "parmezan w płatkach"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 297,
+        "original_text": "4 duże jajka lub 5 małych - około 285 g po rozbiciu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 297,
+        "original_text": "1 klasyczna zielona papryka - około 180 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "papryka zielona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 297,
+        "original_text": "1 cebula czosnkowa lub cukrowa - około 180 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cebula czosnkowa",
+                "cebula cukrowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 297,
+        "original_text": "2 średniej wielkości dojrzałe pomidory - około 280 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pomidor"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 297,
+        "original_text": "4 łyżki koncentratu pomidorowego - około 100 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "koncentrat pomidorowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 297,
+        "original_text": "3 łyżki oliwy lub innego oleju roślinnego do smażenia",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "oliwa",
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 297,
+        "original_text": "przyprawy: 1 łyżeczka oregano; 1 płaska łyżeczka soli; 1/3 płaskiej łyżeczki pieprzu; szczypta płatków chili",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "oregano"
+            ],
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ],
+            [
+                "płatki chili"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 298,
+        "original_text": "świeże truskawki",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "truskawka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 298,
+        "original_text": "dojrzałe nektarynki",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "nektarynka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 298,
+        "original_text": "ser pleśniowy - np. gorgonzola",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "ser pleśniowy",
+                "gorgonzola"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 298,
+        "original_text": "sałata rukola",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "rukola"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 298,
+        "original_text": "orzechy włoskie",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "orzech włoski"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 298,
+        "original_text": "oliwa extra vergine lub zwykła",
+        "quantity": "3 łyżki",
+        "normalized_text": [
+            [
+                "oliwa extra vergine",
+                "oliwa zwykła"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 298,
+        "original_text": "świeżo wyciśnięty sok z cytryny",
+        "quantity": "2 łyżki",
+        "normalized_text": [
+            [
+                "sok z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 298,
+        "original_text": "płynny miód lub syrop klonowy",
+        "quantity": "1 łyżka",
+        "normalized_text": [
+            [
+                "miód",
+                "syrop klonowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 298,
+        "original_text": "świeżo mielony pieprz",
+        "quantity": "pół łyżeczki",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 299,
+        "original_text": "4 duże jajka lub 5 małych - około 260 g po rozbiciu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 299,
+        "original_text": "250 g prawdziwego masła 82 %",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło 82%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 299,
+        "original_text": "250 g cukru białego lub trzcinowego",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier biały",
+                "cukier trzcinowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 299,
+        "original_text": "200 g dobrej jakości czekolady gorzkiej 60-80 %",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "czekolada gorzka 60-80%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 299,
+        "original_text": "100 g dobrej jakości czekolady mlecznej",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "czekolada mleczna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 299,
+        "original_text": "160 g mąki pszennej tortowej - 1 szklanka",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 299,
+        "original_text": "100 g ulubionych, czekoladowych ciasteczek",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ciasteczka czekoladowe"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 299,
+        "original_text": "do 200 g świeżych truskawek",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "truskawka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 299,
+        "original_text": "spora szczypta soli",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 300,
+        "original_text": "240 g wysokiej jakości surowego łososia bez skóry",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "łosoś surowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 300,
+        "original_text": "mały kawałek pora - odcinek około 3 cm (około 20 g)",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "por"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 300,
+        "original_text": "2 łyżki sosu sojowego (klasyczny lub bezglutenowy)",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sos sojowy",
+                "sos sojowy bezglutenowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 300,
+        "original_text": "łyżka sezamu - u mnie mieszanka białego i czarnego",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sezam biały",
+                "sezam czarny"
+            ]
+        ]
+    }
+]

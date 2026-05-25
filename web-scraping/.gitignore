@@ -6,3 +6,9 @@ html_recipes/
 norm_tester.py
 testing.py
 recipe_matching.py
+
+!recipes.json
+!ingredient_recipeID_qty.json
+!normalization_results/*
+
+.env

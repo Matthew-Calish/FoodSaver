@@ -25,17 +25,22 @@ def names_to_ids(ingredient_names):
     if not ingredient_names:
         return []
 
-    normalizer = IngredientNormalizer()
+    # normalizer = IngredientNormalizer()
     normalized_names = set()
     for name in ingredient_names:
-        normalized = normalizer.normalize(name.strip().lower())
+        # normalized = normalizer.normalize(name.strip().lower())
 
-        for group in normalized:
-            for n in group:
-                normalized_names.add(n)
+        # for group in normalized:
+        #     for n in group:
+        #         normalized_names.add(n)
 
-        if len(normalized) > 0:
-            print(f"Normalized: '{name}' -> {normalized}")
+        # if len(normalized) > 0:
+        #     print(f"Normalized: '{name}' -> {normalized}")
+        # else:
+        #     print(f"Normalization failed: '{name}'")
+        normalized_names.add(name)
+
+
 
     if not normalized_names:
         return []
@@ -81,6 +86,8 @@ def search_recipes_by_ids(ingredient_ids):
                 r.image_url,
                 r.description,
                 r.preparation,
+                r.preparation_time,
+                r.kcal_100g,
                 COUNT(ri.id) as total_ingredients,
                 SUM(
                     CASE WHEN ri.ingredient_main_id IN ({placeholders}) 
@@ -168,12 +175,20 @@ def search_recipes_by_ids(ingredient_ids):
             recipes_result.append({
                 "recipe_id": r_id,
                 "title": row["title"],
+
                 "matched_count": row["matched_ingredients"],
                 "total_count": row["total_ingredients"],
                 "missing_count": row["total_ingredients"] - row["matched_ingredients"],
+
                 "ingredients": ingredients_by_recipe.get(r_id, []),
                 "matched_ingredients_flat": flat_matched_ingredients.get(r_id, []),
                 "matched_ingredients_grouped": matched_grouped_dict,
+
+                "source_url": row["source_url"],
+                "image_url": row["image_url"],
+                "description": row["description"],
+                "prep_time": row["preparation_time"],
+                "kcal_100g": row["kcal_100g"],
                 "preparation": row["preparation"]
             })
 
@@ -192,5 +207,4 @@ def search_recipes(request: IngredientRequest):
         result = search_recipes_by_ids(ingredient_ids)
         return result
     except Exception as e:
-        # Return a clean error if something goes wrong
         raise HTTPException(status_code=500, detail=str(e))

@@ -24,5 +24,6 @@ CREATE TABLE IF NOT EXISTS przepis_skladnik (
     ingredient_alt3_id        INTEGER          REFERENCES ingredient(id),  -- nullable
     ingredient_alt4_id        INTEGER          REFERENCES ingredient(id),  -- nullable
     original_text             TEXT             
+    quantity                  TEXT
 );
 

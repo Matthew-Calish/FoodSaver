@@ -1,0 +1,518 @@
+[
+    {
+        "recipe_id": 538,
+        "original_text": "4 ziarna ziela angielskiego",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ziele angielskie"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 538,
+        "original_text": "4 małe listki laurowe",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "liść laurowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 538,
+        "original_text": "500 ml wody - 2 szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 538,
+        "original_text": "60 g cukru - około 4 łyżki cukru",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 538,
+        "original_text": "120 ml octu spirytusowego 10 % - niecałe pół szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ocet spirytusowy 10%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 539,
+        "original_text": "twaróg - np. chudy (83 kcal w 100 gramach)",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "twaróg",
+                "twaróg chudy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 539,
+        "original_text": "dojrzałe banany",
+        "quantity": "2 średnie - 200 g pulpy",
+        "normalized_text": [
+            [
+                "banan"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 539,
+        "original_text": "bardzo duże jajka",
+        "quantity": "2 sztuki - 135 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 539,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "120 g - około 3/4 szklanki",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 539,
+        "original_text": "cukier zwykły lub drobny albo erytrol",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "cukier zwykły",
+                "cukier drobny",
+                "erytrol"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 539,
+        "original_text": "proszek do pieczenia",
+        "quantity": "pół łyżeczki",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 539,
+        "original_text": "masło klarowane - do smażenia",
+        "quantity": "20 g",
+        "normalized_text": [
+            [
+                "masło klarowane"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 540,
+        "original_text": "twaróg chudy lub półtłusty",
+        "quantity": "250 g",
+        "normalized_text": [
+            [
+                "twaróg chudy",
+                "twaróg półtłusty"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 540,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 540,
+        "original_text": "duże jajko",
+        "quantity": "1 sztuka",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 540,
+        "original_text": "cukier wanilinowy - saszetka",
+        "quantity": "16 g",
+        "normalized_text": [
+            [
+                "cukier wanilinowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 540,
+        "original_text": "masło klarowane - do smażenia",
+        "quantity": "30 g",
+        "normalized_text": [
+            [
+                "masło klarowane"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 541,
+        "original_text": "duże jajka ugotowane na twardo",
+        "quantity": "4 sztuki - 250 g",
+        "normalized_text": [
+            [
+                "jajko na twardo"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 541,
+        "original_text": "tuńczyk z puszki z zalewy",
+        "quantity": "1 mała puszka - 150 g po odsączeniu",
+        "normalized_text": [
+            [
+                "tuńczyk w zalewie"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 541,
+        "original_text": "majonez",
+        "quantity": "70 g",
+        "normalized_text": [
+            [
+                "majonez"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 541,
+        "original_text": "ogórek kiszony",
+        "quantity": "2 małe - 80 g",
+        "normalized_text": [
+            [
+                "ogórek kiszony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 541,
+        "original_text": "koperek i szczypiorek - siekane",
+        "quantity": "po garści",
+        "normalized_text": [
+            [
+                "koperek"
+            ],
+            [
+                "szczypiorek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 541,
+        "original_text": "sól i pieprz",
+        "quantity": "po 1/4 płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 542,
+        "original_text": "650 g mąki pszennej uniwersalnej - około 4 szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna uniwersalna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 542,
+        "original_text": "100 g prawdziwego masła - pół klasycznej kostki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 542,
+        "original_text": "1 szklanka lekko ciepłego mleka - 250 ml",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mleko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 542,
+        "original_text": "140 g cukru drobnego - około pół szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 542,
+        "original_text": "4 żółtka średniej wielkości jajek - do 70 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "żółtko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 542,
+        "original_text": "40 g świeżych drożdży lub 14 g drożdży instant",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "drożdże świeże",
+                "drożdże instant"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 542,
+        "original_text": "1/4 płaskiej łyżeczki soli",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 542,
+        "original_text": "1 kg kwaśnych jabłek - około 4 większe sztuki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jabłko kwaśne"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 542,
+        "original_text": "1 saszetka cukru wanilinowego - 16 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier wanilinowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 542,
+        "original_text": "2 łyżki cynamonu - około 15 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cynamon"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 542,
+        "original_text": "2 łyżki cukru brązowego - do 30 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier brązowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 542,
+        "original_text": "150 g serka mascarpone",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "serek mascarpone"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 542,
+        "original_text": "60 g cukru pudru - około 4 pełne łyżki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 542,
+        "original_text": "1 łyżka świeżo wyciśniętego soku z cytryny",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sok z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 542,
+        "original_text": "2 łyżki gorącej wody - 20 ml",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 543,
+        "original_text": "maliny świeże lub mrożone",
+        "quantity": "500 g",
+        "normalized_text": [
+            [
+                "malina świeża",
+                "malina mrożona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 543,
+        "original_text": "cukier wanilinowy xxl",
+        "quantity": "43 g - 1 duża saszetka",
+        "normalized_text": [
+            [
+                "cukier wanilinowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 543,
+        "original_text": "świeżo wyciśnięty sok z cytryny",
+        "quantity": "2 łyżki",
+        "normalized_text": [
+            [
+                "sok z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 543,
+        "original_text": "skrobia ziemniaczana lub kukurydziana",
+        "quantity": "20 g - 2 płaskie łyżki",
+        "normalized_text": [
+            [
+                "skrobia ziemniaczana",
+                "skrobia kukurydziana"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 543,
+        "original_text": "woda",
+        "quantity": "50 ml",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 544,
+        "original_text": "około 150 g podłużnych biszkoptów - maksymalnie 1 opakowanie 200 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "biszkopty podłużne"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 544,
+        "original_text": "220 ml mleka lub napoju roślinnego - niepełna szklanka]",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mleko",
+                "napój roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 544,
+        "original_text": "2 kg kwaśnych jabłek - najlepiej antonówka lub szara reneta",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jabłko kwaśne",
+                "jabłko antonówka",
+                "jabłko szara reneta"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 544,
+        "original_text": "2 galaretki - klasyczne opakowanie około 77 g - dowolny smak",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "galaretka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 544,
+        "original_text": "500 ml wrzątku - 2 szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 544,
+        "original_text": "500 ml śmietanki kremówki 30 % - cały kartonik",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 30%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 544,
+        "original_text": "50 g cukru pudru - około 3 pełne łyżki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    }
+]

@@ -1,0 +1,529 @@
+[
+    {
+        "recipe_id": 310,
+        "original_text": "cukier puder",
+        "quantity": "120 g",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 310,
+        "original_text": "śmietanka kremówka 36 % - mocno schłodzona",
+        "quantity": "500 ml",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 36%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 310,
+        "original_text": "śmietanka kremówka 30 % - mocno schłodzona",
+        "quantity": "500 ml",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 30%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 310,
+        "original_text": "kajmak z puszki - masa krówkowa",
+        "quantity": "400 g",
+        "normalized_text": [
+            [
+                "kajmak w puszce",
+                "masa krówkowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 311,
+        "original_text": "sałata rukola, roszponka lub szpinak baby",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "rukola"
+            ],
+            [
+                "roszponka"
+            ],
+            [
+                "szpinak baby"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 311,
+        "original_text": "świeża brzoskwinia",
+        "quantity": "1 duża - 240 g",
+        "normalized_text": [
+            [
+                "brzoskwinia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 311,
+        "original_text": "burrata lub mozzarella bufala",
+        "quantity": "2 kulki - 2 x 125 g",
+        "normalized_text": [
+            [
+                "burrata",
+                "mozzarella bufala"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 311,
+        "original_text": "szynka parmeńska - prosciutto di parma",
+        "quantity": "70 g - plasterki",
+        "normalized_text": [
+            [
+                "szynka parmeńska",
+                "prosciutto di parma"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 311,
+        "original_text": "orzechy włoskie - można pominąć",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "orzech włoski"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 311,
+        "original_text": "czerwona cebula - cienko krojona",
+        "quantity": "35 g",
+        "normalized_text": [
+            [
+                "cebula czerwona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 311,
+        "original_text": "musztarda francuska",
+        "quantity": "35 g",
+        "normalized_text": [
+            [
+                "musztarda francuska"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 311,
+        "original_text": "delikatna oliwa",
+        "quantity": "3 łyżki",
+        "normalized_text": [
+            [
+                "oliwa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 311,
+        "original_text": "świeżo wyciśnięty sok z cytryny",
+        "quantity": "2 łyżki",
+        "normalized_text": [
+            [
+                "sok z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 311,
+        "original_text": "syrop klonowy",
+        "quantity": "1 łyżka",
+        "normalized_text": [
+            [
+                "syrop klonowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 311,
+        "original_text": "świeżo mielony pieprz",
+        "quantity": "1/4 łyżeczki",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 312,
+        "original_text": "5 dużych lub 6 małych jajek - około 325 g po rozbiciu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 312,
+        "original_text": "50 g serka mascarpone - bardzo czubata łyżka",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "serek mascarpone"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 312,
+        "original_text": "15 g masła - około 1 łyżka",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 313,
+        "original_text": "300 g makaronu do spaghetti - waga przed ugotowaniem",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "makaron spaghetti"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 313,
+        "original_text": "500 g dużych krewetek mrożonych lub świeżych",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "krewetka",
+                "krewetka mrożona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 313,
+        "original_text": "100 ml śmietanki kremówki 30 % lub 36 %",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 30%",
+                "śmietanka kremówka 36%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 313,
+        "original_text": "40 g masła - najlepiej klarowanego - około 2 łyżki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło",
+                "masło klarowane"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 313,
+        "original_text": "3 łyżki dobrej jakości oliwy",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "oliwa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 313,
+        "original_text": "40 g cebuli - najlepiej mini szalotki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cebula",
+                "szalotka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 313,
+        "original_text": "2-3 ząbki czosnku - około 10-15 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 313,
+        "original_text": "2-3 łyżki świeżo wyciśniętego soku z limonki lub cytryny",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sok z limonki",
+                "sok z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 313,
+        "original_text": "spora garść natki pietruszki lub kolendry",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "natka pietruszki",
+                "kolendra"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 313,
+        "original_text": "przyprawy: pół płaskiej łyżeczki soli; spora szczypta suszonych płatków chili, świeżo mielony pieprz",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "płatki chili suszone"
+            ],
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 314,
+        "original_text": "1,5 szklanki mąki pszennej tortowej lub uniwersalnej - 240 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa",
+                "mąka pszenna uniwersalna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 314,
+        "original_text": "około 3/4 szklanki cukru pudru - 160 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 314,
+        "original_text": "około 3/4 szanki oleju - 160 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "olej"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 314,
+        "original_text": "0,5 szklanki wody - 125 ml",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 314,
+        "original_text": "3 łyżki ciemnego kakao - około 25 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "kakao ciemne"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 314,
+        "original_text": "5 dużych lub 6 małych jajek - do 300 g po rozbiciu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 314,
+        "original_text": "około 0,5 szklanki cukru - 130 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 314,
+        "original_text": "po łyżeczce proszku do pieczenia i sody oczyszczonej",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ],
+            [
+                "soda oczyszczona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 314,
+        "original_text": "300 g prawdziwego masła 82 % - bardzo miękkie",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło 82%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 314,
+        "original_text": "200 g pełnotłustego mleka w proszku - niecałe 2 szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mleko w proszku pełnotłuste"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 314,
+        "original_text": "250 ml mleka - 1 szklanka",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mleko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 314,
+        "original_text": "100 g cukru pudru - około pół szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 314,
+        "original_text": "100 g gorzkiej czekolady - 1 tabliczka",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "czekolada gorzka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 314,
+        "original_text": "30 g prawdziwego masła 82 %",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło 82%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 315,
+        "original_text": "kasztany jadalne",
+        "quantity": "500 g",
+        "normalized_text": [
+            [
+                "kasztan jadalny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 316,
+        "original_text": "świeże truskawki",
+        "quantity": "500 g",
+        "normalized_text": [
+            [
+                "truskawka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 316,
+        "original_text": "proszek budyniowy np. waniliowy bez cukru",
+        "quantity": "20 g - 2 łyżki z saszetki",
+        "normalized_text": [
+            [
+                "proszek budyniowy",
+                "proszek budyniowy waniliowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 316,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "150 g - niecała szklanka",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 316,
+        "original_text": "cukier drobny",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 316,
+        "original_text": "zimne masło",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 317,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "260 g",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 317,
+        "original_text": "większe, kwaśne jabłka np. antonówka",
+        "quantity": "2 sztuki - 250 g po uprażeniu",
+        "normalized_text": [
+            [
+                "jabłko kwaśne",
+                "jabłko antonówka"
+            ]
+        ]
+    }
+]

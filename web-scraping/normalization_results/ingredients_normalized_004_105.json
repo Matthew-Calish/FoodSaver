@@ -1,0 +1,520 @@
+[
+    {
+        "recipe_id": 21,
+        "original_text": "roztopione i przestudzone masło",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 21,
+        "original_text": "cukier drobny",
+        "quantity": "130 g",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 21,
+        "original_text": "małe jajka",
+        "quantity": "4 sztuki - do 210 g łącznie po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 21,
+        "original_text": "skórka otarta z limonki lub z cytryny",
+        "quantity": "z 1 sztuki",
+        "normalized_text": [
+            [
+                "skórka z limonki",
+                "skórka z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 21,
+        "original_text": "proszek do pieczenia i soda oczyszczona",
+        "quantity": "po 1 płaskiej łyżeczce",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ],
+            [
+                "soda oczyszczona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 22,
+        "original_text": "makaron orzo (w kształcie ryżu)",
+        "quantity": "220 g (waga przed ugotowaniem)",
+        "normalized_text": [
+            [
+                "makaron orzo"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 22,
+        "original_text": "masło klarowane",
+        "quantity": "40 g",
+        "normalized_text": [
+            [
+                "masło klarowane"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 22,
+        "original_text": "cebula",
+        "quantity": "130 g",
+        "normalized_text": [
+            [
+                "cebula"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 22,
+        "original_text": "czosnek",
+        "quantity": "6 ząbków",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 22,
+        "original_text": "szpinak świeży baby",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "szpinak baby"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 22,
+        "original_text": "ciecierzyca z puszki",
+        "quantity": "240 g po odsączeniu (1 duża puszka)",
+        "normalized_text": [
+            [
+                "ciecierzyca w puszce"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 22,
+        "original_text": "czerwona papryka",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "papryka czerwona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 22,
+        "original_text": "śmietanka 30 %",
+        "quantity": "150 ml",
+        "normalized_text": [
+            [
+                "śmietanka 30%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 22,
+        "original_text": "woda lub bulion warzywny",
+        "quantity": "100 ml",
+        "normalized_text": [
+            [
+                "woda",
+                "bulion warzywny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 22,
+        "original_text": "świeżo wyciśnięty sok z limonki",
+        "quantity": "2-3 łyżki",
+        "normalized_text": [
+            [
+                "sok z limonki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 22,
+        "original_text": "sól i słodka papryka",
+        "quantity": "po 1 płaskiej łyżeczce",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "papryka słodka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 22,
+        "original_text": "oregano lub zioła włoskie",
+        "quantity": "1 łyżeczka",
+        "normalized_text": [
+            [
+                "oregano",
+                "zioła włoskie"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 22,
+        "original_text": "pieprz",
+        "quantity": "pół płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 23,
+        "original_text": "kapusta czerwona - świeża \"główka\"",
+        "quantity": "500 g",
+        "normalized_text": [
+            [
+                "kapusta czerwona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 23,
+        "original_text": "buraki pieczone/gotowane lub surowe",
+        "quantity": "500 g",
+        "normalized_text": [
+            [
+                "burak pieczony",
+                "burak gotowany",
+                "burak surowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 23,
+        "original_text": "marchew świeża",
+        "quantity": "300 g",
+        "normalized_text": [
+            [
+                "marchew"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 23,
+        "original_text": "oliwa",
+        "quantity": "5 łyżek",
+        "normalized_text": [
+            [
+                "oliwa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 23,
+        "original_text": "orzechy włoskie",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "orzech włoski"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 23,
+        "original_text": "czosnek",
+        "quantity": "5 ząbków",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 23,
+        "original_text": "owoc granatu",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "owoc granatu"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 23,
+        "original_text": "natka pietruszki",
+        "quantity": "1 pęczek",
+        "normalized_text": [
+            [
+                "natka pietruszki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 23,
+        "original_text": "świeża cytryna",
+        "quantity": "sok z 1 sztuki",
+        "normalized_text": [
+            [
+                "cytryna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 23,
+        "original_text": "sól",
+        "quantity": "1 łyżeczka",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 23,
+        "original_text": "pieprz",
+        "quantity": "pół płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 23,
+        "original_text": "pestki dyni lub słonecznika",
+        "quantity": "ok 100 g",
+        "normalized_text": [
+            [
+                "pestki dyni",
+                "pestki słonecznika"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 23,
+        "original_text": "brokuł surowy",
+        "quantity": "ok 100 g",
+        "normalized_text": [
+            [
+                "brokuł"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 23,
+        "original_text": "awokado",
+        "quantity": "1 sztuka",
+        "normalized_text": [
+            [
+                "awokado"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 23,
+        "original_text": "świeży imbir",
+        "quantity": "ok 20 g siekanego",
+        "normalized_text": [
+            [
+                "imbir"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 23,
+        "original_text": "kurkuma",
+        "quantity": "spora szczypta",
+        "normalized_text": [
+            [
+                "kurkuma"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 24,
+        "original_text": "płatki owsiane np. górskie",
+        "quantity": "40 g - 4 łyżki",
+        "normalized_text": [
+            [
+                "płatki owsiane",
+                "płatki owsiane górskie"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 24,
+        "original_text": "woda",
+        "quantity": "200 ml",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 24,
+        "original_text": "mleko lub napój roślinny",
+        "quantity": "100 ml",
+        "normalized_text": [
+            [
+                "mleko",
+                "napój roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 24,
+        "original_text": "masło orzechowe - naturalne",
+        "quantity": "30 g",
+        "normalized_text": [
+            [
+                "masło orzechowe naturalne"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 24,
+        "original_text": "syrop klonowy lub miód",
+        "quantity": "10 g",
+        "normalized_text": [
+            [
+                "syrop klonowy",
+                "miód"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 24,
+        "original_text": "dojrzały banan",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "banan"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 24,
+        "original_text": "sól",
+        "quantity": "spora szczypta",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 24,
+        "original_text": "masło orzechowe",
+        "quantity": "na wierzch owsianki",
+        "normalized_text": [
+            [
+                "masło orzechowe"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 24,
+        "original_text": "orzechy ziemne prażone solone",
+        "quantity": "do posypania porcji",
+        "normalized_text": [
+            [
+                "orzech ziemny prażony solony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 25,
+        "original_text": "jajka ugotowane na twardo - przekrojone na pół",
+        "quantity": "6 sztuk",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 25,
+        "original_text": "majonez",
+        "quantity": "140 g",
+        "normalized_text": [
+            [
+                "majonez"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 25,
+        "original_text": "śmietana 10-18 %",
+        "quantity": "60 g",
+        "normalized_text": [
+            [
+                "śmietana 10-18%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 25,
+        "original_text": "ogórki konserwowe",
+        "quantity": "80 g",
+        "normalized_text": [
+            [
+                "ogórek konserwowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 25,
+        "original_text": "grzyby marynowane np. pieczarki",
+        "quantity": "40 g",
+        "normalized_text": [
+            [
+                "grzyb marynowany",
+                "pieczarka marynowana"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 25,
+        "original_text": "cebula szalotka lub cebula czerwona",
+        "quantity": "35 g",
+        "normalized_text": [
+            [
+                "szalotka",
+                "cebula czerwona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 25,
+        "original_text": "musztarda np. francuska",
+        "quantity": "1 łyżka",
+        "normalized_text": [
+            [
+                "musztarda",
+                "musztarda francuska"
+            ]
+        ]
+    }
+]

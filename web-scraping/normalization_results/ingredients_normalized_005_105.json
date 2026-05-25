@@ -1,0 +1,514 @@
+[
+    {
+        "recipe_id": 25,
+        "original_text": "świeżo mielony pieprz",
+        "quantity": "1/3 płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 25,
+        "original_text": "szczypiorek siekany",
+        "quantity": "2 łyżki",
+        "normalized_text": [
+            [
+                "szczypiorek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 26,
+        "original_text": "dowolny chleb tostowy",
+        "quantity": "6 kromek",
+        "normalized_text": [
+            [
+                "chleb tostowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 26,
+        "original_text": "duże jajka ugotowane na twardo",
+        "quantity": "4 sztuki",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 26,
+        "original_text": "majonez",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "majonez"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 26,
+        "original_text": "sól i pieprz",
+        "quantity": "pod sporej szczypcie",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 26,
+        "original_text": "dowolny chleb tostowy",
+        "quantity": "6 kromek",
+        "normalized_text": [
+            [
+                "chleb tostowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 26,
+        "original_text": "serek puszysty typu almette",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "serek puszysty almette"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 26,
+        "original_text": "łosoś wędzony w plastrach",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "łosoś wędzony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 26,
+        "original_text": "dowolny chleb tostowy",
+        "quantity": "6 kromek",
+        "normalized_text": [
+            [
+                "chleb tostowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 26,
+        "original_text": "szynka konserwowa w plasterkach",
+        "quantity": "120 g",
+        "normalized_text": [
+            [
+                "szynka konserwowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 26,
+        "original_text": "majonez",
+        "quantity": "30 g",
+        "normalized_text": [
+            [
+                "majonez"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 26,
+        "original_text": "chrzan tarty ze słoika",
+        "quantity": "10 g",
+        "normalized_text": [
+            [
+                "chrzan tarty w słoiku"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 26,
+        "original_text": "dowolna musztarda",
+        "quantity": "10 g",
+        "normalized_text": [
+            [
+                "musztarda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 26,
+        "original_text": "szczypiorek siekany",
+        "quantity": "duża garść",
+        "normalized_text": [
+            [
+                "szczypiorek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 26,
+        "original_text": "dowolny chleb tostowy",
+        "quantity": "6 kromek",
+        "normalized_text": [
+            [
+                "chleb tostowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 26,
+        "original_text": "serek puszysty typu almette",
+        "quantity": "400 g",
+        "normalized_text": [
+            [
+                "serek puszysty almette"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 26,
+        "original_text": "łosoś wędzony w plastrach",
+        "quantity": "30 g",
+        "normalized_text": [
+            [
+                "łosoś wędzony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 26,
+        "original_text": "koperek siekany",
+        "quantity": "1 pęczek",
+        "normalized_text": [
+            [
+                "koperek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 26,
+        "original_text": "rzodkiew",
+        "quantity": "4 sztuki",
+        "normalized_text": [
+            [
+                "rzodkiew"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 26,
+        "original_text": "ogórek świeży szklarniowy",
+        "quantity": "1 sztuka",
+        "normalized_text": [
+            [
+                "ogórek szklarniowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 27,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "300 g",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 27,
+        "original_text": "krem pistacjowy - słodzony",
+        "quantity": "250 g",
+        "normalized_text": [
+            [
+                "krem pistacjowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 27,
+        "original_text": "duże jajka",
+        "quantity": "4 sztuki - min. 260 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 27,
+        "original_text": "cukier drobny",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 27,
+        "original_text": "olej roślinny",
+        "quantity": "130 ml",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 27,
+        "original_text": "skórka otarta z limonki",
+        "quantity": "z minimum 1 sztuki",
+        "normalized_text": [
+            [
+                "skórka z limonki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 27,
+        "original_text": "proszek do pieczenia i soda oczyszczona",
+        "quantity": "po 1 płaskiej łyżeczce",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ],
+            [
+                "soda oczyszczona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 27,
+        "original_text": "sól - nie pomijaj",
+        "quantity": "1/4 płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 27,
+        "original_text": "krem pistacjowy - jako polewa",
+        "quantity": "dowolna ilość",
+        "normalized_text": [
+            [
+                "krem pistacjowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 27,
+        "original_text": "siekane, solone pistacje - do posypania",
+        "quantity": "dowolna ilość",
+        "normalized_text": [
+            [
+                "pistacje solone"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 27,
+        "original_text": "jadalne, suszone płatki róż - do posypania",
+        "quantity": "dowolna ilość",
+        "normalized_text": [
+            [
+                "płatki róż suszone"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 28,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "170 g - około 1 szklanka",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 28,
+        "original_text": "średniej wielkości jajka",
+        "quantity": "4 sztuki",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 28,
+        "original_text": "cukier - najlepiej drobny",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "cukier",
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 28,
+        "original_text": "śmietanka kremówka 30 %",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 30%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 28,
+        "original_text": "budynie śmietankowe lub waniliowe bez cukru",
+        "quantity": "2 saszetki - do 90 g łącznie",
+        "normalized_text": [
+            [
+                "budyń śmietankowy",
+                "budyń waniliowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 28,
+        "original_text": "proszek do pieczenia",
+        "quantity": "2 płaskie łyżeczki",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 29,
+        "original_text": "woda",
+        "quantity": "1250 ml - 5 szklanek",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 29,
+        "original_text": "ziemniaki",
+        "quantity": "500 g",
+        "normalized_text": [
+            [
+                "ziemniak"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 29,
+        "original_text": "marchew",
+        "quantity": "1 większa - 160 g",
+        "normalized_text": [
+            [
+                "marchew"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 29,
+        "original_text": "por",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "por"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 29,
+        "original_text": "korzeń selera",
+        "quantity": "kawałek 180 g",
+        "normalized_text": [
+            [
+                "seler korzeń"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 29,
+        "original_text": "korzeń pietruszki",
+        "quantity": "1 średni - 120 g",
+        "normalized_text": [
+            [
+                "pietruszka korzeń"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 29,
+        "original_text": "boczek surowy wędzony - np. w grubych plastrach",
+        "quantity": "250 g",
+        "normalized_text": [
+            [
+                "boczek surowy wędzony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 29,
+        "original_text": "śmietanka kremówka 36 % - wyjęta wcześniej z lodówki",
+        "quantity": "100 ml",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 36%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 29,
+        "original_text": "musztarda - najlepiej wymieszane 3 różne",
+        "quantity": "150 g lub mniej",
+        "normalized_text": [
+            [
+                "musztarda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 29,
+        "original_text": "sól i pieprz",
+        "quantity": "po 1 płaskiej łyżeczce",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 29,
+        "original_text": "majeranek",
+        "quantity": "1 pełna łyżka",
+        "normalized_text": [
+            [
+                "majeranek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 29,
+        "original_text": "jajka ugotowane na twardo kurze lub przepiórcze",
+        "quantity": "dowolna ilość",
+        "normalized_text": [
+            [
+                "jajko kurze",
+                "jajko przepiórcze"
+            ]
+        ]
+    }
+]

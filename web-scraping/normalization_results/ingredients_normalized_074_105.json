@@ -1,0 +1,539 @@
+[
+    {
+        "recipe_id": 416,
+        "original_text": "średniej wielkości jajka",
+        "quantity": "4 sztuki",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 416,
+        "original_text": "ser mozzarella - można pominąć",
+        "quantity": "20 g",
+        "normalized_text": [
+            [
+                "ser mozzarella"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 416,
+        "original_text": "masło klarowane - do smażenia",
+        "quantity": "10 g",
+        "normalized_text": [
+            [
+                "masło klarowane"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 416,
+        "original_text": "sól i pieprz",
+        "quantity": "po 1/4 płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 417,
+        "original_text": "300 g mąki pszennej tortowej - niecałe dwie szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 417,
+        "original_text": "100 g prawdziwego masła - pół klasycznej kostki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 417,
+        "original_text": "200 g płynnego, jasnego miodu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "miód jasny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 417,
+        "original_text": "50 g kandyzowanego imbiru",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "imbir kandyzowany"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 417,
+        "original_text": "2 łyżki przyprawy do piernika - 20 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "przyprawa do piernika"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 417,
+        "original_text": "po łyżeczce kakao i imbiru w proszku",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "kakao"
+            ],
+            [
+                "imbir w proszku"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 417,
+        "original_text": "1 płaska łyżeczka sody oczyszczonej",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "soda oczyszczona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 419,
+        "original_text": "1 kg kapusty kiszonej - waga po odciśnięciu soku",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "kapusta kiszona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 419,
+        "original_text": "2 szklanki zwykłej wody - 500 ml",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "woda zwykła"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 419,
+        "original_text": "50 g suszonych grzybów leśnych",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "grzyb leśny suszony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 419,
+        "original_text": "1 duża lub 2 średnie cebule - około 250 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cebula"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 419,
+        "original_text": "1 spora marchewka - około 140 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "marchewka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 419,
+        "original_text": "6 łyżek oleju roślinnego do smażenia - lub więcej",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 419,
+        "original_text": "80 g żurawiny suszonej - cała lub pokrojona",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "żurawina suszona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 419,
+        "original_text": "zioła i przyprawy: 2 listki laurowe; 4 ziarna ziela angielskiego; łyżeczka cukru; płaska łyżeczka pieprzu; po pół łyżeczki oregano i tymianku",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "liść laurowy"
+            ],
+            [
+                "ziele angielskie"
+            ],
+            [
+                "cukier"
+            ],
+            [
+                "pieprz"
+            ],
+            [
+                "oregano"
+            ],
+            [
+                "tymianek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 420,
+        "original_text": "orzechy włoskie - drobno zmielone",
+        "quantity": "160 g",
+        "normalized_text": [
+            [
+                "orzech włoski"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 420,
+        "original_text": "bułka tarta - dobrej jakości",
+        "quantity": "160 g",
+        "normalized_text": [
+            [
+                "bułka tarta"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 420,
+        "original_text": "masło lub kostka roślinna do pieczenia",
+        "quantity": "175 g",
+        "normalized_text": [
+            [
+                "masło",
+                "kostka do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 420,
+        "original_text": "cukier drobny",
+        "quantity": "130 g",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 420,
+        "original_text": "duże jajka",
+        "quantity": "5 sztuk - około 270 g",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 420,
+        "original_text": "skórka otarta z pomarańczy",
+        "quantity": "z 1 sztuki",
+        "normalized_text": [
+            [
+                "skórka pomarańczowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 420,
+        "original_text": "proszek do pieczenia",
+        "quantity": "2 łyżeczki - 10 g",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 420,
+        "original_text": "masło",
+        "quantity": "25 g",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 420,
+        "original_text": "czekolada gorzka 64%",
+        "quantity": "80 g",
+        "normalized_text": [
+            [
+                "czekolada gorzka 64%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 421,
+        "original_text": "1,5 kg świeżych ogórków gruntowych",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ogórek gruntowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 421,
+        "original_text": "2 płaskie łyżki soli kamiennej lub zwykłej - około 30 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sól kamienna",
+                "sól zwykła"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 421,
+        "original_text": "300 ml przecieru pomidorowego np. passata z butelki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "przecier pomidorowy",
+                "passata"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 421,
+        "original_text": "100 ml octu jabłkowego lub dowolnego winnego",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ocet jabłkowy",
+                "ocet winny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 421,
+        "original_text": "50 ml oleju roślinnego - 5 łyżek stołowych",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 421,
+        "original_text": "50 g cukru - około 3 łyżki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 421,
+        "original_text": "3 ząbki czosnku - około 15 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 422,
+        "original_text": "świeże truskawki",
+        "quantity": "300 g",
+        "normalized_text": [
+            [
+                "truskawka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 422,
+        "original_text": "sałata roszponka lub inna",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "sałata roszponka",
+                "sałata"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 422,
+        "original_text": "ser feta",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "ser feta"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 422,
+        "original_text": "orzeszki piniowe lub inne",
+        "quantity": "80 g",
+        "normalized_text": [
+            [
+                "orzeszki piniowe",
+                "orzech"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 422,
+        "original_text": "czerwona cebula",
+        "quantity": "20 g",
+        "normalized_text": [
+            [
+                "cebula czerwona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 422,
+        "original_text": "oliwa, sok z cytryny i syrop klonowy",
+        "quantity": "po 2 łyżki",
+        "normalized_text": [
+            [
+                "oliwa"
+            ],
+            [
+                "sok z cytryny"
+            ],
+            [
+                "syrop klonowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 422,
+        "original_text": "świeżo mielony pieprz",
+        "quantity": "1/3 płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 423,
+        "original_text": "drobniejszy makaron np. małe rurki, muszelki",
+        "quantity": "200 g - waga przed ugotowaniem",
+        "normalized_text": [
+            [
+                "makaron",
+                "makaron rurki",
+                "makaron muszelki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 423,
+        "original_text": "kurczak wędzony lub szynka albo kurczak smażony",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "kurczak wędzony",
+                "szynka",
+                "kurczak smażony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 423,
+        "original_text": "ser żółty",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "ser żółty"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 423,
+        "original_text": "kukurydza konserwowa",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "kukurydza konserwowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 423,
+        "original_text": "ogórek konserwowy",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "ogórek konserwowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 423,
+        "original_text": "papryka czerwona świeża",
+        "quantity": "170 g - 1 mniejsza",
+        "normalized_text": [
+            [
+                "papryka czerwona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 423,
+        "original_text": "ananas z puszki",
+        "quantity": "100 g - około 3 krążki",
+        "normalized_text": [
+            [
+                "ananas w puszce"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 423,
+        "original_text": "majonez",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "majonez"
+            ]
+        ]
+    }
+]

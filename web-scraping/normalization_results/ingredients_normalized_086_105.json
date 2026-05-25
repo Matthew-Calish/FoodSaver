@@ -1,0 +1,541 @@
+[
+    {
+        "recipe_id": 480,
+        "original_text": "sok z cytryny",
+        "quantity": "2-3 łyżki",
+        "normalized_text": [
+            [
+                "sok z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 480,
+        "original_text": "sól",
+        "quantity": "pół płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 480,
+        "original_text": "pieprz",
+        "quantity": "1/3 płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 481,
+        "original_text": "kasza pęczak",
+        "quantity": "200 g suchej - ok. 470 g po ugotowaniu",
+        "normalized_text": [
+            [
+                "kasza pęczak"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 481,
+        "original_text": "zielone szparagi",
+        "quantity": "1 pęczek",
+        "normalized_text": [
+            [
+                "szparag zielony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 481,
+        "original_text": "pomidory suszone z oleju",
+        "quantity": "50 g lub więcej",
+        "normalized_text": [
+            [
+                "pomidor suszony w oleju"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 481,
+        "original_text": "ser feta",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "ser feta"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 481,
+        "original_text": "olej ze słoika z suszonych pomidorów",
+        "quantity": "40 ml",
+        "normalized_text": [
+            [
+                "olej z pomidorów suszonych"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 481,
+        "original_text": "natka pietruszki i szczypiorek",
+        "quantity": "po garści siekanych",
+        "normalized_text": [
+            [
+                "natka pietruszki"
+            ],
+            [
+                "szczypiorek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 481,
+        "original_text": "świeżo mielony pieprz",
+        "quantity": "pół płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 482,
+        "original_text": "1 szklanka mąki pszennej np. tortowej - 160 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna",
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 482,
+        "original_text": "niecałe 1,5 szklanki wody, napoju roślinnego lub soku - 350 ml",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "woda"
+            ],
+            [
+                "napój roślinny"
+            ],
+            [
+                "sok"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 482,
+        "original_text": "2 małe jajka - 100 g po rozbiciu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 482,
+        "original_text": "3 łyżki oleju roślinnego - 30 ml",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 483,
+        "original_text": "buraki czerwone",
+        "quantity": "2 sztuki - 400 g",
+        "normalized_text": [
+            [
+                "burak czerwony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 483,
+        "original_text": "woda",
+        "quantity": "750 ml - 3 szklanki",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 483,
+        "original_text": "ocet spirytusowy",
+        "quantity": "100 ml",
+        "normalized_text": [
+            [
+                "ocet spirytusowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 483,
+        "original_text": "cukier",
+        "quantity": "1 łyżka",
+        "normalized_text": [
+            [
+                "cukier"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 483,
+        "original_text": "sól",
+        "quantity": "1 łyżeczka",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 483,
+        "original_text": "listki laurowe - można pominać",
+        "quantity": "2-3 sztuki",
+        "normalized_text": [
+            [
+                "liść laurowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 483,
+        "original_text": "jajka ugotowane na twardo",
+        "quantity": "5 sztuk",
+        "normalized_text": [
+            [
+                "jajko ugotowane na twardo"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 483,
+        "original_text": "majonez",
+        "quantity": "45 g",
+        "normalized_text": [
+            [
+                "majonez"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 483,
+        "original_text": "musztarda miodowa lub inna",
+        "quantity": "30 g",
+        "normalized_text": [
+            [
+                "musztarda miodowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 483,
+        "original_text": "śmietana 12% już gęsty jogurt",
+        "quantity": "30 g",
+        "normalized_text": [
+            [
+                "śmietana 12%"
+            ],
+            [
+                "jogurt gęsty"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 483,
+        "original_text": "świeżo mielony pieprz",
+        "quantity": "do oprószenia",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 484,
+        "original_text": "600 ml napoju owsianego alpro",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "napój owsiany"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 484,
+        "original_text": "240 g mąki pszennej tortowej - około 1,5 szklanki mąki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 484,
+        "original_text": "4 łyżki oleju roślinnego - około 40 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 485,
+        "original_text": "bataty - słodkie ziemniaki",
+        "quantity": "2 duże - do 1 kg łącznie",
+        "normalized_text": [
+            [
+                "batat",
+                "ziemniak słodki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 485,
+        "original_text": "marchew",
+        "quantity": "2 sztuki - 300 g łącznie",
+        "normalized_text": [
+            [
+                "marchew"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 485,
+        "original_text": "cebula",
+        "quantity": "1 sztuka - około 170 g",
+        "normalized_text": [
+            [
+                "cebula"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 485,
+        "original_text": "czosnek",
+        "quantity": "4 spore ząbki",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 485,
+        "original_text": "olej roślinny do smażenia",
+        "quantity": "25 ml",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 485,
+        "original_text": "mleczko kokosowe - gęste",
+        "quantity": "230 g",
+        "normalized_text": [
+            [
+                "mleczko kokosowe"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 485,
+        "original_text": "woda",
+        "quantity": "600 ml",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 485,
+        "original_text": "sól",
+        "quantity": "1 płaska łyżeczka",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 485,
+        "original_text": "pieprz, imbir oraz chili w płatkach",
+        "quantity": "po pół płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "pieprz"
+            ],
+            [
+                "imbir"
+            ],
+            [
+                "chili w płatkach"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 485,
+        "original_text": "kumin, gałka muszkatołowa oraz kurkuma",
+        "quantity": "po 1/4 łyżeczki",
+        "normalized_text": [
+            [
+                "kumin"
+            ],
+            [
+                "gałka muszkatołowa"
+            ],
+            [
+                "kurkuma"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 486,
+        "original_text": "360 g mąki pszennej tortowej - nieco ponad 2 szklanki mąki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 486,
+        "original_text": "4 większe jajka - około 250 g po rozbiciu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 486,
+        "original_text": "pół szklanki oleju roślinnego - około 120 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 486,
+        "original_text": "pół szklanki jogurtu naturalnego - około 150 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jogurt naturalny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 486,
+        "original_text": "pół szklanki cukru drobnego - około 130 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 486,
+        "original_text": "300-500 g owoców - np. truskawki, maliny, morele..",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "owoc"
+            ],
+            [
+                "truskawka"
+            ],
+            [
+                "malina"
+            ],
+            [
+                "morela"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 486,
+        "original_text": "2 płaskie łyżeczki proszku do pieczenia",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 486,
+        "original_text": "1 płaska łyżeczka sody",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "soda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 487,
+        "original_text": "500 ml śmietanki kremówki 30 % lub 36 % - cały kartonik",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 30%"
+            ],
+            [
+                "śmietanka kremówka 36%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 487,
+        "original_text": "40 g cukru pudru - około 4 łyżki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 487,
+        "original_text": "80 g rodzynek - najlepiej sułtańskich",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "rodzynka",
+                "rodzynka sułtańska"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 487,
+        "original_text": "do 70 ml dowolnego rumu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "rum"
+            ]
+        ]
+    }
+]

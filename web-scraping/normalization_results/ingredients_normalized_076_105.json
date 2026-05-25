@@ -1,0 +1,532 @@
+[
+    {
+        "recipe_id": 427,
+        "original_text": "śmietanka kremówka 36 % - mocno schłodzona",
+        "quantity": "200 ml",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 36%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 427,
+        "original_text": "cukier puder",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 427,
+        "original_text": "dżem np. z czarnej porzeczki",
+        "quantity": "300 g",
+        "normalized_text": [
+            [
+                "dżem",
+                "dżem z czarnej porzeczki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 427,
+        "original_text": "cukierki michałki klasyczne - do dekoracji",
+        "quantity": "80 g",
+        "normalized_text": [
+            [
+                "cukierki michałki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 428,
+        "original_text": "1 szklanka mąki pszennej tortowej - 160 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 428,
+        "original_text": "pół szklanki lekko ciepłej wody - do 125 ml",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 428,
+        "original_text": "1 łyżeczka cukru - około 5 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 428,
+        "original_text": "1 płaska łyżeczka drożdży suszonych instant - około 3,5 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "drożdże suszone instant"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 428,
+        "original_text": "po szczypcie sody oczyszczonej i soli",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "soda oczyszczona"
+            ],
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 428,
+        "original_text": "do smażenia: około 1 szklanki oleju roślinnego",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 428,
+        "original_text": "do obtoczenia: cukier puder + cynamon",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ],
+            [
+                "cynamon"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 429,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "220 g - niecałe 1,5 szklanki",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 429,
+        "original_text": "duże jajka",
+        "quantity": "7 sztuk - 440 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 429,
+        "original_text": "cukier drobny lub zwykły",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "cukier drobny",
+                "cukier zwykły"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 429,
+        "original_text": "olej rzepakowy rafinowany",
+        "quantity": "100 ml",
+        "normalized_text": [
+            [
+                "olej rzepakowy rafinowany"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 429,
+        "original_text": "kakao klasyczne",
+        "quantity": "2 łyżki do 20 g",
+        "normalized_text": [
+            [
+                "kakao"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 429,
+        "original_text": "wiórki kokosowe",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "wiórki kokosowe"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 429,
+        "original_text": "mak niebieski - nie mielony",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "mak niebieski"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 429,
+        "original_text": "proszek do pieczenia",
+        "quantity": "2 płaskie łyżeczki",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 429,
+        "original_text": "mleko - dowolna tłustość",
+        "quantity": "1 litr",
+        "normalized_text": [
+            [
+                "mleko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 429,
+        "original_text": "budyń waniliowy bez cukru",
+        "quantity": "3 saszetki - każda po 40 g",
+        "normalized_text": [
+            [
+                "budyń waniliowy bez cukru"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 429,
+        "original_text": "masło 82 % tłuszczu",
+        "quantity": "300 g",
+        "normalized_text": [
+            [
+                "masło 82%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 429,
+        "original_text": "cukier drobny lub zwykły",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "cukier drobny",
+                "cukier zwykły"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 429,
+        "original_text": "czekolada deserowa",
+        "quantity": "60 g",
+        "normalized_text": [
+            [
+                "czekolada deserowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 429,
+        "original_text": "śmietanka kremówka 30 %",
+        "quantity": "50 ml",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 30%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 429,
+        "original_text": "kwaśny dżem np. z czarnej porzeczki",
+        "quantity": "300 g",
+        "normalized_text": [
+            [
+                "dżem kwaśny",
+                "dżem z czarnej porzeczki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 429,
+        "original_text": "mak i wiórki kokosowe",
+        "quantity": "po dwie łyżki",
+        "normalized_text": [
+            [
+                "mak"
+            ],
+            [
+                "wiórki kokosowe"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 430,
+        "original_text": "bulion warzywny",
+        "quantity": "1 litr",
+        "normalized_text": [
+            [
+                "bulion warzywny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 430,
+        "original_text": "zakwas żytni do żurku",
+        "quantity": "500 ml",
+        "normalized_text": [
+            [
+                "zakwas żytni do żurku"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 430,
+        "original_text": "kiełbasa zwykła podsuszana",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "kiełbasa zwykła podsuszana"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 430,
+        "original_text": "kiełbasa biała surowa lub parzona",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "kiełbasa biała surowa",
+                "kiełbasa biała parzona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 430,
+        "original_text": "boczek surowy wędzony",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "boczek surowy wędzony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 430,
+        "original_text": "śmietanka kremówka 30 %",
+        "quantity": "3 łyżki",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 30%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 430,
+        "original_text": "majeranek",
+        "quantity": "1 łyżeczka lub więcej",
+        "normalized_text": [
+            [
+                "majeranek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 430,
+        "original_text": "ziele angielskie i listek laurowy",
+        "quantity": "1 ziarno i 1 listek",
+        "normalized_text": [
+            [
+                "ziele angielskie"
+            ],
+            [
+                "liść laurowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 430,
+        "original_text": "czosnek i sól",
+        "quantity": "po 1/4 łyżeczki",
+        "normalized_text": [
+            [
+                "czosnek"
+            ],
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 430,
+        "original_text": "jajka na twardo",
+        "quantity": "4-6 sztuk",
+        "normalized_text": [
+            [
+                "jajko na twardo"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 430,
+        "original_text": "żytnie pieczywo",
+        "quantity": "kilka kromek",
+        "normalized_text": [
+            [
+                "pieczywo żytnie"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 430,
+        "original_text": "natka pietruszki lub oregano",
+        "quantity": "do dekoracji",
+        "normalized_text": [
+            [
+                "natka pietruszki",
+                "oregano"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 431,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "240 g",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 431,
+        "original_text": "budyń czekoladowy bez cukru",
+        "quantity": "1 saszetka - ok. 40 g",
+        "normalized_text": [
+            [
+                "budyń czekoladowy bez cukru"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 431,
+        "original_text": "duże jajka",
+        "quantity": "4 sztuki - łącznie 240 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 431,
+        "original_text": "cukier drobny",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 431,
+        "original_text": "mleko zwykłe lub roślinne",
+        "quantity": "100 ml",
+        "normalized_text": [
+            [
+                "mleko zwykłe",
+                "mleko roślinne"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 431,
+        "original_text": "olej roślinny",
+        "quantity": "150 ml",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 431,
+        "original_text": "kawa mielona - w treści zamienniki",
+        "quantity": "10 g",
+        "normalized_text": [
+            [
+                "kawa mielona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 431,
+        "original_text": "proszek do pieczenia i soda oczyszczona",
+        "quantity": "po 1 płaskiej łyżeczce",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ],
+            [
+                "soda oczyszczona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 431,
+        "original_text": "kardamon i sól",
+        "quantity": "po 1/3 łyżeczki",
+        "normalized_text": [
+            [
+                "kardamon"
+            ],
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 431,
+        "original_text": "czekolada gorzka, np. 64%",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "czekolada gorzka",
+                "czekolada gorzka 64%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 431,
+        "original_text": "śmietanka kremówka 30 lub 36%",
+        "quantity": "60 ml",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 30%",
+                "śmietanka kremówka 36%"
+            ]
+        ]
+    }
+]

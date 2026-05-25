@@ -1,0 +1,520 @@
+[
+    {
+        "recipe_id": 41,
+        "original_text": "bułka tarta",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "bułka tarta"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 41,
+        "original_text": "szczypiorek i koperek - siekane",
+        "quantity": "po 4 łyżki",
+        "normalized_text": [
+            [
+                "szczypiorek"
+            ],
+            [
+                "koperek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 41,
+        "original_text": "sól",
+        "quantity": "1 płaska łyżeczka",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 41,
+        "original_text": "pieprz",
+        "quantity": "pół łyżeczki",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 42,
+        "original_text": "buraki pieczone",
+        "quantity": "400 g - 2 sztuki",
+        "normalized_text": [
+            [
+                "burak pieczony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 42,
+        "original_text": "duża pomarańcza",
+        "quantity": "1 sztuka",
+        "normalized_text": [
+            [
+                "pomarańcza"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 42,
+        "original_text": "orzechy włoskie",
+        "quantity": "80 g",
+        "normalized_text": [
+            [
+                "orzech włoski"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 42,
+        "original_text": "ser feta",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "ser feta"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 42,
+        "original_text": "sałata roszponka + rukola",
+        "quantity": "około 100 g",
+        "normalized_text": [
+            [
+                "sałata roszponka"
+            ],
+            [
+                "rukola"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 42,
+        "original_text": "oliwa z oliwek",
+        "quantity": "2 łyżki",
+        "normalized_text": [
+            [
+                "oliwa z oliwek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 42,
+        "original_text": "świeżo wyciśnięty sok z cytryny",
+        "quantity": "3 łyżki",
+        "normalized_text": [
+            [
+                "sok z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 42,
+        "original_text": "musztarda miodowa",
+        "quantity": "1 łyżeczka",
+        "normalized_text": [
+            [
+                "musztarda miodowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 42,
+        "original_text": "pieprz",
+        "quantity": "1/4 łyżeczki",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 43,
+        "original_text": "buraki",
+        "quantity": "1 kg",
+        "normalized_text": [
+            [
+                "burak"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 43,
+        "original_text": "woda lub bulion warzywny",
+        "quantity": "1,5 litra",
+        "normalized_text": [
+            [
+                "woda",
+                "bulion warzywny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 43,
+        "original_text": "marchew",
+        "quantity": "1 średnia",
+        "normalized_text": [
+            [
+                "marchew"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 43,
+        "original_text": "korzeń pietruszki",
+        "quantity": "1 mały",
+        "normalized_text": [
+            [
+                "pietruszka korzeń"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 43,
+        "original_text": "kawałek pora -",
+        "quantity": "około 10 cm",
+        "normalized_text": [
+            [
+                "por"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 43,
+        "original_text": "zakwas z buraków",
+        "quantity": "jedna szklanka",
+        "normalized_text": [
+            [
+                "zakwas z buraków"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 43,
+        "original_text": "woda z moczonych grzybów*",
+        "quantity": "pół szklanki",
+        "normalized_text": [
+            [
+                "woda z moczonych grzybów"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 43,
+        "original_text": "ziele angielskie i czarny pieprz",
+        "quantity": "po 5 ziaren lub więcej",
+        "normalized_text": [
+            [
+                "ziele angielskie"
+            ],
+            [
+                "pieprz czarny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 43,
+        "original_text": "listek laurowy",
+        "quantity": "1 sztuka",
+        "normalized_text": [
+            [
+                "liść laurowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 43,
+        "original_text": "cukier",
+        "quantity": "1 płaska łyżeczka",
+        "normalized_text": [
+            [
+                "cukier"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 43,
+        "original_text": "sól",
+        "quantity": "szczypta lub więcej",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 44,
+        "original_text": "2 szklanki mąki pszennej tortowej - 320 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 44,
+        "original_text": "200 g masła - 1 klasyczna kostka",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 44,
+        "original_text": "100 g cukru pudru - około pół szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 44,
+        "original_text": "1 saszetka budyniu waniliowego bez cukru - około 40 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "budyń waniliowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 44,
+        "original_text": "1 duże jajko - około 64 g po rozbiciu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 44,
+        "original_text": "150 g dżemu truskawkowego lub marmolady",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "dżem truskawkowy",
+                "marmolada"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 44,
+        "original_text": "ewentualne dodatki: cukier puder do oprószenia ciastek",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 45,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "80 g - pół szklanki",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 45,
+        "original_text": "duże jajka",
+        "quantity": "3 sztuki",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 45,
+        "original_text": "cukier drobny",
+        "quantity": "80 g",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 45,
+        "original_text": "marmolada lub gęsty dżem",
+        "quantity": "120 g",
+        "normalized_text": [
+            [
+                "marmolada",
+                "dżem gęsty"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 45,
+        "original_text": "mak niebieski - nie mielony",
+        "quantity": "15 g",
+        "normalized_text": [
+            [
+                "mak niebieski"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 46,
+        "original_text": "ser feta",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "ser feta"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 46,
+        "original_text": "twaróg półtłusty",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "twaróg półtłusty"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 46,
+        "original_text": "jogurt gęsty np. grecki",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "jogurt gęsty",
+                "jogurt grecki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 46,
+        "original_text": "oliwa z oliwek",
+        "quantity": "3 łyżki",
+        "normalized_text": [
+            [
+                "oliwa z oliwek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 46,
+        "original_text": "sok z cytryny",
+        "quantity": "2 łyżki",
+        "normalized_text": [
+            [
+                "sok z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 46,
+        "original_text": "czosnek - można pominąć",
+        "quantity": "1 ząbek",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 46,
+        "original_text": "pieprz",
+        "quantity": "1/4 płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 46,
+        "original_text": "awokado",
+        "quantity": "1 sztuka",
+        "normalized_text": [
+            [
+                "awokado"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 46,
+        "original_text": "mini pomidorki",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "pomidor mini"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 46,
+        "original_text": "oliwki np. kalamata",
+        "quantity": "30 g",
+        "normalized_text": [
+            [
+                "oliwka",
+                "oliwka kalamata"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 46,
+        "original_text": "szczypiorek i bazylia",
+        "quantity": "po łyżce",
+        "normalized_text": [
+            [
+                "szczypiorek"
+            ],
+            [
+                "bazylia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 46,
+        "original_text": "oliwa z oliwek",
+        "quantity": "2 łyżki",
+        "normalized_text": [
+            [
+                "oliwa z oliwek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 46,
+        "original_text": "ulubione chili",
+        "quantity": "spora szczypta",
+        "normalized_text": [
+            [
+                "chili"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 47,
+        "original_text": "żółte śliwki - odmiana renkloda ulena",
+        "quantity": "500 g",
+        "normalized_text": [
+            [
+                "śliwka żółta",
+                "renkloda ulena"
+            ]
+        ]
+    }
+]

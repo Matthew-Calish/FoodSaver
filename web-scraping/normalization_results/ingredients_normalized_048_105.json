@@ -1,0 +1,525 @@
+[
+    {
+        "recipe_id": 270,
+        "original_text": "musztarda miodowa lub inna",
+        "quantity": "80 g",
+        "normalized_text": [
+            [
+                "musztarda miodowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 270,
+        "original_text": "śmietana kwaśna 18 %",
+        "quantity": "40 g",
+        "normalized_text": [
+            [
+                "śmietana kwaśna 18%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 270,
+        "original_text": "mąka pszenna np. uniwersalna",
+        "quantity": "15-20 g",
+        "normalized_text": [
+            [
+                "mąka pszenna",
+                "mąka pszenna uniwersalna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 270,
+        "original_text": "świeże zioła do podania - np. koperek",
+        "quantity": "2-3 łyżki",
+        "normalized_text": [
+            [
+                "zioła",
+                "koperek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 270,
+        "original_text": "sól",
+        "quantity": "1/3 płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 270,
+        "original_text": "pieprz",
+        "quantity": "1/4 płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 271,
+        "original_text": "duże główki czosnku",
+        "quantity": "2 sztuki - 145 g ząbków",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 271,
+        "original_text": "sezam jasny",
+        "quantity": "30 g",
+        "normalized_text": [
+            [
+                "sezam jasny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 271,
+        "original_text": "delikatna oliwa",
+        "quantity": "50 ml",
+        "normalized_text": [
+            [
+                "oliwa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 271,
+        "original_text": "serek kremowy typu philadelphia",
+        "quantity": "250 g",
+        "normalized_text": [
+            [
+                "serek kremowy",
+                "serek philadelphia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 271,
+        "original_text": "świeża natka pietruszki",
+        "quantity": "3 łyżki siekanej",
+        "normalized_text": [
+            [
+                "natka pietruszki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 271,
+        "original_text": "sól i pieprz",
+        "quantity": "po 1/3 płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 271,
+        "original_text": "płatki chilli",
+        "quantity": "spora szczypta",
+        "normalized_text": [
+            [
+                "płatki chilli"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 272,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "320 g - 2 szklanki",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 272,
+        "original_text": "masło 82% tłuszczu",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "masło 82%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 272,
+        "original_text": "kakao",
+        "quantity": "60 g - około 5 łyżek",
+        "normalized_text": [
+            [
+                "kakao"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 272,
+        "original_text": "cukier drobny",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 272,
+        "original_text": "mleko",
+        "quantity": "250 ml - 1 szklanka",
+        "normalized_text": [
+            [
+                "mleko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 272,
+        "original_text": "małe jajka",
+        "quantity": "4 sztuki - 200 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 272,
+        "original_text": "powidła śliwkowe",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "powidła śliwkowe"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 272,
+        "original_text": "soda oczyszczona",
+        "quantity": "2 płaskie łyżeczki",
+        "normalized_text": [
+            [
+                "soda oczyszczona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 272,
+        "original_text": "masło 82% tłuszczu",
+        "quantity": "30 g",
+        "normalized_text": [
+            [
+                "masło 82%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 272,
+        "original_text": "czekolada deserowa",
+        "quantity": "80 g",
+        "normalized_text": [
+            [
+                "czekolada deserowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 272,
+        "original_text": "czekoladowa posypka",
+        "quantity": "10 g",
+        "normalized_text": [
+            [
+                "posypka czekoladowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 273,
+        "original_text": "mała dynia makaronowa",
+        "quantity": "do 1200 g",
+        "normalized_text": [
+            [
+                "dynia makaronowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 273,
+        "original_text": "feta",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "feta"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 273,
+        "original_text": "oliwa lub olej do smażenia",
+        "quantity": "2 łyżki",
+        "normalized_text": [
+            [
+                "oliwa",
+                "olej"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 273,
+        "original_text": "natka",
+        "quantity": "mała garść",
+        "normalized_text": [
+            [
+                "natka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 273,
+        "original_text": "sól i pieprz",
+        "quantity": "po 1/4 płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 273,
+        "original_text": "papryczka chili - można pominąć",
+        "quantity": "spora szczypta",
+        "normalized_text": [
+            [
+                "papryczka chili"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 274,
+        "original_text": "ciasto francuskie xxl",
+        "quantity": "1 płat - 375 g",
+        "normalized_text": [
+            [
+                "ciasto francuskie"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 274,
+        "original_text": "jabłko kruche",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "jabłko kruche"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 274,
+        "original_text": "żurawina suszona",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "żurawina suszona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 274,
+        "original_text": "cynamon",
+        "quantity": "1 łyżeczka",
+        "normalized_text": [
+            [
+                "cynamon"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 274,
+        "original_text": "cukier trzcinowy",
+        "quantity": "2 płaskie łyżki",
+        "normalized_text": [
+            [
+                "cukier trzcinowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 275,
+        "original_text": "300 g mąki pszennej tortowej - niecałe dwie szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 275,
+        "original_text": "150 g twarogu śmietankowego lub mielonego*",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "twaróg śmietankowy",
+                "twaróg mielony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 275,
+        "original_text": "3 małe lub średniej wielkości jajka - około 150 g po robiciu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 275,
+        "original_text": "1 szklanka lekko ciepłego mleka - 250 ml",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mleko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 275,
+        "original_text": "30 g cukru pudru - polski cukier - około 3 płaskie łyżki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 275,
+        "original_text": "2 łyżki oleju roślinnego do smażenia",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 275,
+        "original_text": "1 łyżeczka proszku do pieczenia",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 275,
+        "original_text": "do podania: cukier puder, owoce, dżemy, bita śmietana..",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ],
+            [
+                "owoc"
+            ],
+            [
+                "dżem"
+            ],
+            [
+                "bita śmietana"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 276,
+        "original_text": "podłużne lub okrągłe biszkopty - na spód",
+        "quantity": "80 g",
+        "normalized_text": [
+            [
+                "biszkopt podłużny",
+                "biszkopt okrągły"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 276,
+        "original_text": "wysokiej jakości ser twarogowy mielony",
+        "quantity": "1 kg - duży kubełek",
+        "normalized_text": [
+            [
+                "ser twarogowy mielony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 276,
+        "original_text": "cukier drobny lub zwykły",
+        "quantity": "120 g - lub więcej",
+        "normalized_text": [
+            [
+                "cukier drobny",
+                "cukier zwykły"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 276,
+        "original_text": "cukier wanilinowy",
+        "quantity": "saszetka XXL - 43 g",
+        "normalized_text": [
+            [
+                "cukier wanilinowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 276,
+        "original_text": "średniej wielkości jajka",
+        "quantity": "5 sztuk - 280 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 276,
+        "original_text": "masło - roztopione i przestudzone",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 276,
+        "original_text": "budyń śmietankowy lub waniliowy bez cukru",
+        "quantity": "1 saszetka - 40 g",
+        "normalized_text": [
+            [
+                "budyń śmietankowy",
+                "budyń waniliowy"
+            ]
+        ]
+    }
+]
