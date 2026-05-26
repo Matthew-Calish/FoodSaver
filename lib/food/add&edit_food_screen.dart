@@ -5,8 +5,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_typeahead/flutter_typeahead.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:intl/intl.dart';
-import '../common/categories.dart';
-import '../database/food_item.dart';
+import '../common/foodPresets.dart';
+import '../db_model/food_item.dart';
 import 'food_viewmodel.dart';
 import 'package:provider/provider.dart';
 import '../common/widgets.dart';
@@ -22,12 +22,11 @@ class _AddEditFoodScreen extends State<AddEditFoodScreen> {
   final _formKey = GlobalKey<FormState>();
 
   final GlobalKey _categoryKey = GlobalKey();
-  final FocusNode _categoryFocusNode = FocusNode();
+  final FocusNode _nameFocusNode = FocusNode();
 
   // Kontrolery tekstu
-  final _nameController = TextEditingController();
   final _descriptionController = TextEditingController();
-  final _categoryController = TextEditingController();
+  final _nameController = TextEditingController();
 
   DateTime _purchaseDate = DateTime.now();
   DateTime? _expirationDate;
@@ -45,9 +44,8 @@ class _AddEditFoodScreen extends State<AddEditFoodScreen> {
 
     if(currentFood != null){
       _idHelper = currentFood.id;
-      _nameController.text = currentFood.name;
       _descriptionController.text = currentFood.description ?? '';
-      _categoryController.text = currentFood.category[0].toUpperCase() + currentFood.category.substring(1);
+      _nameController.text = currentFood.name[0].toUpperCase() + currentFood.name.substring(1);
       _purchaseDate = currentFood.dateAdded;
       _expirationDate = currentFood.expirationDate;
 
@@ -81,22 +79,9 @@ class _AddEditFoodScreen extends State<AddEditFoodScreen> {
                   children: [
                     _imagePicker(viewModel),
 
-                    const SizedBox(height: 24),
-
-                    TextFormField(
-                      controller: _nameController,
-                      maxLines: 1,
-                      validator: (value) =>
-                          value!.isEmpty ? 'Podaj nazwę produktu' : null,
-                      decoration: InputDecoration(
-                        labelText: 'Nazwa produktu',
-                        prefixIcon: Icon(Icons.fastfood_outlined),
-                      ),
-                    ),
-
                     const SizedBox(height: 20),
 
-                    _categorySelector(viewModel),
+                    _nameSelector(viewModel),
 
                     const SizedBox(height: 20),
 
@@ -130,24 +115,24 @@ class _AddEditFoodScreen extends State<AddEditFoodScreen> {
 
 
 
-  Widget _categorySelector(FoodViewModel viewModel) {
+  Widget _nameSelector(FoodViewModel viewModel) {
     return TypeAheadField<String>(
       direction: VerticalDirection.up,
       constraints: const BoxConstraints(maxHeight: 240),
-      controller: _categoryController,
+      controller: _nameController,
       offset: Offset(0, 10),
 
       builder: (context, controller, focusNode) {
         return TextFormField(
           controller: controller,
           focusNode: focusNode,
-          validator: (value) => value!.isEmpty ? 'Wybierz kategorię' : null,
+          validator: (value) => value!.isEmpty ? 'Wpisz nazwę produktu' : null,
           decoration: InputDecoration(
-            labelText: 'Kategoria',
-            prefixIcon: const Icon(Icons.category_outlined),
+            labelText: 'Nazwa produktu',
+            prefixIcon: const Icon(Icons.fastfood_outlined),
           ),
           onChanged: (value) {
-            viewModel.checkAndSetCategory(value);
+            viewModel.checkAndSetName(value);
           },
           onEditingComplete: () {
             FocusManager.instance.primaryFocus?.unfocus();
@@ -181,7 +166,7 @@ class _AddEditFoodScreen extends State<AddEditFoodScreen> {
       },
 
       suggestionsCallback: (pattern) {
-        return viewModel.availableCategories
+        return viewModel.availableFoodPresets
             .map((e) => e.name)
             .where((c) => c.toLowerCase().contains(pattern.toLowerCase()))
             .take(10)
@@ -190,8 +175,8 @@ class _AddEditFoodScreen extends State<AddEditFoodScreen> {
 
       onSelected: (String suggestion) {
 
-        viewModel.checkAndSetCategory(suggestion);
-        _categoryController.text = suggestion.replaceFirst(suggestion[0], suggestion[0].toUpperCase());
+        viewModel.checkAndSetName(suggestion);
+        _nameController.text = suggestion.replaceFirst(suggestion[0], suggestion[0].toUpperCase());
         FocusManager.instance.primaryFocus?.unfocus();
       },
 
@@ -388,9 +373,8 @@ class _AddEditFoodScreen extends State<AddEditFoodScreen> {
           if (_formKey.currentState!.validate() && _expirationDate != null) {
             viewModel.addOrUpdateFood(
               id: _idHelper,
-              name: _nameController.text,
+              name: _nameController.text.toLowerCase(),
               description: _descriptionController.text,
-              category: _categoryController.text.toLowerCase(),
               dateAdded: _purchaseDate,
               expirationDate: _expirationDate!,
             );
@@ -445,10 +429,9 @@ class _AddEditFoodScreen extends State<AddEditFoodScreen> {
 
   @override
   void dispose() {
-    _nameController.dispose();
     _descriptionController.dispose();
-    _categoryController.dispose();
-    _categoryFocusNode.dispose();
+    _nameController.dispose();
+    _nameFocusNode.dispose();
 
     super.dispose();
   }

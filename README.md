@@ -182,5 +182,5 @@ Praca była organizowana na tablicy Kanban w GitHub Projects z podziałem na trz
 #### Tydzień 3/4
 ![tablica kanban 3](https://i.imgur.com/fCUHfkc.png)
 
-#### Tydzień 5
+### Tydzień 5
 ![tablica kanban 4](https://i.imgur.com/Av09ATC.png)

@@ -3,7 +3,7 @@ import 'package:provider/provider.dart';
 import '../common/widgets.dart';
 import 'food_viewmodel.dart';
 import 'food_item_card.dart';
-import 'package:foodsaver/database/food_item.dart';
+import 'package:foodsaver/db_model/food_item.dart';
 import 'add&edit_food_screen.dart';
 
 class FoodScreen extends StatelessWidget {

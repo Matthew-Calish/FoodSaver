@@ -42,7 +42,6 @@ class DataBase {
     ${FoodFields.id} ${FoodFields.typeId},
     ${FoodFields.name} ${FoodFields.typeText},
     ${FoodFields.description} ${FoodFields.typeTextNullable},
-    ${FoodFields.category} ${FoodFields.typeText},
     ${FoodFields.imagePath} ${FoodFields.typeTextNullable},
     ${FoodFields.dateAdded} ${FoodFields.typeText},
     ${FoodFields.dateExpiration} ${FoodFields.typeText}

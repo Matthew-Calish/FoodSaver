@@ -13,7 +13,7 @@ class SelectedRecipeScreen extends StatelessWidget{
 
     return Scaffold(
       body: Center(
-        child: Text(selectedRecipe?.name ?? 'Brak wybranego przepisu'),
+        child: Text(selectedRecipe?.title ?? 'Brak wybranego przepisu'),
       )
     );
 

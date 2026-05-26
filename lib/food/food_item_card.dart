@@ -2,7 +2,7 @@ import 'dart:io';
 import 'dart:ui';
 
 import 'package:flutter/material.dart';
-import 'package:foodsaver/database/food_item.dart';
+import 'package:foodsaver/db_model/food_item.dart';
 import 'dart:math' as math;
 
 import 'food_viewmodel.dart';
@@ -37,7 +37,7 @@ class FoodItemCard extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
-                  foodItem.name,
+                  foodItem.name[0].toUpperCase() + foodItem.name.substring(1),
                   style: const TextStyle(
                     fontSize: 25,
                     height: 1.2,
@@ -134,8 +134,8 @@ class FoodItemCard extends StatelessWidget {
   Widget _imageAndActionButtons() {
     final state = (
       hasImage: foodItem.imagePath != null,
-      hasKnownCategory: viewModel.availableCategories.any(
-        (c) => c.name == foodItem.category,
+      hasKnownCategory: viewModel.availableFoodPresets.any(
+        (c) => c.name == foodItem.name,
       ),
     );
 
@@ -149,8 +149,8 @@ class FoodItemCard extends StatelessWidget {
             fit: BoxFit.cover,
           ),
           (hasImage: false, hasKnownCategory: true) => Image.asset(
-            viewModel.availableCategories
-                .firstWhere((c) => c.name == foodItem.category)
+            viewModel.availableFoodPresets
+                .firstWhere((c) => c.name == foodItem.name)
                 .assetPath,
             height: 130,
             fit: BoxFit.cover,

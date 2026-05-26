@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:foodsaver/recipes/scraping/recipe.dart';
-import 'recipes_viewmodel.dart';
+import 'package:foodsaver/db_model/recipe.dart';
+import 'package:foodsaver/recipes/recipes_viewmodel.dart';
 
 class RecipeCard extends StatelessWidget {
   final RecipesViewModel viewModel;
@@ -11,8 +11,8 @@ class RecipeCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
 
-    final totalIngredients = recipe.totalCount;
-    final matchedIngredients = recipe.matchedCount;
+    final totalIngredients = recipe.ingredients.length;
+    final matchedIngredients = recipe.matchedIngredients.length;
 
 
     final bool hasAllIngredients = matchedIngredients == totalIngredients && totalIngredients > 0;
@@ -70,7 +70,7 @@ class RecipeCard extends StatelessWidget {
                 const SizedBox(height: 6),
 
                 Text(
-                  recipe.description,
+                  recipe.desc,
                   style: TextStyle(
                     fontWeight: FontWeight.w600,
                     fontSize: 14,

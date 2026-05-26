@@ -3,8 +3,8 @@ import 'package:foodsaver/recipes/recipe_card.dart';
 import 'package:provider/provider.dart';
 import '../common/widgets.dart';
 import '../food/food_viewmodel.dart';
-import 'filter_options.dart';
-import 'recipes_viewmodel.dart';
+import 'package:foodsaver/recipes/filter_options.dart';
+import 'package:foodsaver/recipes/recipes_viewmodel.dart';
 
 
 
@@ -158,7 +158,7 @@ class RecipesScreen extends StatelessWidget {
 
     return GestureDetector(
       onTap: () {
-        viewModel.selectedFilterOption = option;
+        viewModel.filterRecipes(option);
       },
       child: AnimatedContainer(
         duration: const Duration(milliseconds: 200),
