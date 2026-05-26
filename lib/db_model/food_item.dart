@@ -1,9 +1,5 @@
 import 'dart:math';
-import 'dart:ui';
-
-import 'package:flutter/material.dart';
-
-import 'package:foodsaver/database/food_fields.dart';
+import 'food_fields.dart';
 
 class FoodItem {
   final int? id;

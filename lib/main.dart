@@ -1,10 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:provider/provider.dart';
+import 'db_model/database.dart';
+import 'db_model/repository.dart';
 import 'food/food_viewmodel.dart';
 import 'recipes/recipes_viewmodel.dart';
 import 'themes/main_theme.dart';
-import 'firebase_options.dart';
+import 'firebase/firebase_options.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'root_screen.dart';
 
@@ -16,14 +18,19 @@ void main() async {
     options: DefaultFirebaseOptions.currentPlatform,
   );
 
+  final dataBase = DataBase();
+  await dataBase.initializeDB();
+
+  final repository = Repository(dataBase);
+
   runApp(
     MultiProvider(
       providers: [
         ChangeNotifierProvider(
-          create: (context) => FoodViewModel(),
+          create: (context) => FoodViewModel(repository),
         ),
         ChangeNotifierProvider(
-          create: (_) => RecipesViewModel(),
+          create: (_) => RecipesViewModel(repository),
         )
       ],
       child: const MyApp(),

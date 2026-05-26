@@ -5,19 +5,17 @@ import 'package:flutter/material.dart';
 import 'package:foodsaver/recipes/selected_recipe_screen.dart';
 import '../common/navigation.dart';
 import 'package:http/http.dart' as http;
-import '../food/food_viewmodel.dart';
+import '../db_model/repository.dart';
 import 'package:foodsaver/recipes/filter_options.dart';
-import '../database/recipe.dart';
+import '../db_model/recipe.dart';
 
 class RecipesViewModel extends ChangeNotifier {
 
-  RecipesViewModel() {
+  final Repository _repository;
+
+  RecipesViewModel(this._repository) {
     fetchRecipesFirebase();
   }
-
-
-  FoodViewModel? _foodViewModel;
-  List<String>? _lastIngredients;
 
   List<Recipe> _recipes = [];
 
@@ -169,7 +167,7 @@ class RecipesViewModel extends ChangeNotifier {
           url: doc.get('url'),
           imageUrl: doc.get('imageUrl'),
           desc: doc.get('desc'),
-          prepTime: doc.get('prep_time'),
+          prepTime: doc.get('prepTime'),
           kcal_100g: doc.get('kcal_100g'),
           preparation: doc.get('preparation'),
         );

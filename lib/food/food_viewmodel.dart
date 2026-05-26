@@ -1,29 +1,33 @@
+import 'dart:developer' as Logger;
 import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:flutter/material.dart';
-import 'package:foodsaver/database/database.dart';
-import 'package:foodsaver/database/food_item.dart';
+import 'package:foodsaver/db_model/database.dart';
+import 'package:foodsaver/db_model/food_item.dart';
 import 'package:foodsaver/common/foodPresets.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:path_provider/path_provider.dart';
 
 import '../common/navigation.dart';
+import '../db_model/repository.dart';
 import 'add&edit_food_screen.dart';
 
 class FoodViewModel extends ChangeNotifier {
-  FoodViewModel() {
-    _initAndLoadFoods();
+
+  final Repository _repository;
+
+  FoodViewModel(this._repository){
+    loadFoods();
   }
 
-  final DataBase _db = DataBase();
-
   List<FoodItem> _foods = [];
-  bool _isLoading = true;
-  String? _errorMessage;
-
   List<FoodItem> get foods => _foods;
+
+  bool _isLoading = true;
   bool get isLoading => _isLoading;
+
+  String? _errorMessage;
   String? get errorMessage => _errorMessage;
 
   FoodItem? _currentFood;
@@ -32,34 +36,31 @@ class FoodViewModel extends ChangeNotifier {
     _currentFood = item;
     _currentImageFile = item.imagePath != null ? File(item.imagePath!) : null;
 
-    if(availableCategories.any((c) => c.name == item.name)){
-      _currentCategoryAssetPath = availableCategories.firstWhere((c) => c.name == item.name).assetPath;
+    if(availableFoodPresets.any((c) => c.name == item.name)){
+      _currentFoodPresetAssetPath = availableFoodPresets.firstWhere((c) => c.name == item.name).assetPath;
     }
 
     notifyListeners();
   }
 
   File? _currentImageFile;
-  String? _currentCategoryAssetPath;
-
+  String? _currentFoodPresetAssetPath;
 
   File? get currentImageFile => _currentImageFile;
-  String? get currentCategoryAssetPath => _currentCategoryAssetPath;
+  String? get currentCategoryAssetPath => _currentFoodPresetAssetPath;
 
+  List<FoodPreset> get availableFoodPresets => foodPresets;
 
-
-  List<FoodPreset> get availableCategories => foodPresets;
-
-  Future<void> _initAndLoadFoods() async {
+  Future<void> loadFoods() async {
     _isLoading = true;
     notifyListeners();
 
     try {
-      await _db.initializeDB();
-      // await _seedFoodIfNeeded();
-      _foods = await _db.retrieveFood();
+      _foods = await _repository.getFoods();
+      Logger.log("Start loading foods");
     } catch (e) {
       _errorMessage = e.toString();
+      Logger.log(e.toString());
     } finally {
       _isLoading = false;
       notifyListeners();
@@ -67,16 +68,14 @@ class FoodViewModel extends ChangeNotifier {
   }
 
   Future<void> deleteFood(int id) async {
-    await _db.deleteFood(id);
-    _foods = await _db.retrieveFood();
-    notifyListeners();
+    await _repository.deleteFood(id);
+    await loadFoods();
   }
 
   Future<void> addOrUpdateFood({
     int? id,
     required String name,
     String? description,
-    required String category,
     required DateTime dateAdded,
     required DateTime expirationDate,
   }) async {
@@ -90,16 +89,14 @@ class FoodViewModel extends ChangeNotifier {
     FoodItem newFood = FoodItem(
       id: id,
       description: description,
-      name: category,
+      name: name,
       imagePath: localImagePath,
       dateAdded: dateAdded,
       expirationDate: expirationDate,
     );
 
-    await _db.insertFood(newFood);
-    _foods = await _db.retrieveFood();
-
-    notifyListeners();
+    await _repository.addOrUpdateFood(newFood);
+    await loadFoods();
   }
 
   Future<void> takePicture() async {
@@ -123,13 +120,13 @@ class FoodViewModel extends ChangeNotifier {
     return savedImagePath;
   }
 
-  void checkAndSetCategory(String value) {
+  void checkAndSetName(String value) {
 
-    final matches = availableCategories.where((c) => c.name.toLowerCase() == value.trim().toLowerCase());
+    final matches = availableFoodPresets.where((c) => c.name.toLowerCase() == value.trim().toLowerCase());
 
     final foundCategory = matches.isNotEmpty ? matches.first : null;
 
-    _currentCategoryAssetPath = foundCategory?.assetPath;
+    _currentFoodPresetAssetPath = foundCategory?.assetPath;
     notifyListeners();
 
   }
@@ -159,12 +156,11 @@ class FoodViewModel extends ChangeNotifier {
   void _addEditScreenDispose(){
     _currentFood = null;
     _currentImageFile = null;
-    _currentCategoryAssetPath = null;
+    _currentFoodPresetAssetPath = null;
   }
 
   @override
   void dispose() {
-    _db.closeDB();
     super.dispose();
   }
 }
