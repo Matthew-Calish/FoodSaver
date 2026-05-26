@@ -164,18 +164,13 @@ class RecipesViewModel extends ChangeNotifier {
         Recipe recipe = Recipe(
           recipeId: doc.id,
           title: doc.get('title'),
-          matchedCount: 5,
-          totalCount: 10,
-          missingCount: 5,
           ingredients: List<String>.from(doc.get('ingredients') ?? []),
-          matchedIngredientsFlat: [
-            'makaron'
-          ],
-          sourceUrl: doc.get('url'),
-          imageUrl: doc.get('image_url'),
-          description: doc.get('desc'),
+          matchedIngredients: [],
+          url: doc.get('url'),
+          imageUrl: doc.get('imageUrl'),
+          desc: doc.get('desc'),
           prepTime: doc.get('prep_time'),
-          kcal100g: doc.get('kcal_100g'),
+          kcal_100g: doc.get('kcal_100g'),
           preparation: doc.get('preparation'),
         );
 

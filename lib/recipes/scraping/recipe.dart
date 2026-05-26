@@ -4,50 +4,44 @@
 class Recipe {
   final String recipeId;
   final String title;
-  final int matchedCount;
-  final int totalCount;
-  final int missingCount;
   final List<String> ingredients;
-  final List<String> matchedIngredientsFlat;
-  final String sourceUrl;
+  final List<String> matchedIngredients;
+  final String url;
   final String imageUrl;
-  final String description;
+  final String desc;
   final String prepTime;
-  final String kcal100g;
+  final String kcal_100g;
   final String preparation;
 
   Recipe({
     required this.recipeId,
     required this.title,
-    required this.matchedCount,
-    required this.totalCount,
-    required this.missingCount,
     required this.ingredients,
-    required this.matchedIngredientsFlat,
-    required this.sourceUrl,
+    required this.url,
     required this.imageUrl,
-    required this.description,
+    required this.desc,
     required this.prepTime,
-    required this.kcal100g,
+    required this.kcal_100g,
     required this.preparation,
+    required this.matchedIngredients,
   });
 
-  factory Recipe.fromJson(Map<String, dynamic> json) {
-    return Recipe(
-      recipeId: json['recipe_id'] ?? 0,
-      title: json['title'] ?? 'Brak nazwy',
-      matchedCount: json['matched_count'] ?? 0,
-      totalCount: json['total_count'] ?? 0,
-      missingCount: json['missing_count'] ?? 0,
-      ingredients: json['ingredients'] != null ? List<String>.from(json['ingredients']) : [],
-      matchedIngredientsFlat: json['matched_ingredients_flat'] != null ? List<String>.from(json['matched_ingredients_flat']) : [],
-      sourceUrl: json['source_url'] ?? '',
-      imageUrl: json['image_url'] ?? '',
-      description: json['description'] ?? '',
-      prepTime: json['prep_time'] ?? '',
-      kcal100g: json['kcal_100g'] ?? '',
-      preparation: json['preparation'] ?? '',
-    );
-  }
+  // factory Recipe.fromJson(Map<String, dynamic> json) {
+  //   return Recipe(
+  //     recipeId: json['recipe_id'] ?? 0,
+  //     title: json['title'] ?? 'Brak nazwy',
+  //     matchedCount: json['matched_count'] ?? 0,
+  //     totalCount: json['total_count'] ?? 0,
+  //     missingCount: json['missing_count'] ?? 0,
+  //     ingredients: json['ingredients'] != null ? List<String>.from(json['ingredients']) : [],
+  //     matchedIngredientsFlat: json['matched_ingredients_flat'] != null ? List<String>.from(json['matched_ingredients_flat']) : [],
+  //     sourceUrl: json['source_url'] ?? '',
+  //     imageUrl: json['image_url'] ?? '',
+  //     description: json['description'] ?? '',
+  //     prepTime: json['prep_time'] ?? '',
+  //     kcal100g: json['kcal_100g'] ?? '',
+  //     preparation: json['preparation'] ?? '',
+  //   );
+  // }
 
 }
