@@ -22,6 +22,7 @@ def get_db_connection():
     return conn
 
 def names_to_ids(ingredient_names):
+    print(f"Request: {ingredient_names}")
     if not ingredient_names:
         return []
 
@@ -70,7 +71,6 @@ def names_to_ids(ingredient_names):
 def search_recipes_by_ids(ingredient_ids):
     if not ingredient_ids:
         return {"message": "Please provide valid ingredients found in the database.", "recipes": []}
-
     conn = get_db_connection()
     
     try:
