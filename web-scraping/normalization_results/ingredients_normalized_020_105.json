@@ -1,0 +1,520 @@
+[
+    {
+        "recipe_id": 106,
+        "original_text": "sól - do zasypania startej cukinii",
+        "quantity": "1 łyżeczka",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 106,
+        "original_text": "mąka pszenna uniwersalna",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "mąka pszenna uniwersalna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 106,
+        "original_text": "pieprz",
+        "quantity": "1/3 płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 106,
+        "original_text": "olej do smażenia placków",
+        "quantity": "20 ml",
+        "normalized_text": [
+            [
+                "olej"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 107,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "320 g - 2 szklanki",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 107,
+        "original_text": "twaróg półtłusty - tradycyjny",
+        "quantity": "250 g",
+        "normalized_text": [
+            [
+                "twaróg półtłusty"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 107,
+        "original_text": "duże jajka",
+        "quantity": "4 sztuki - 230 g po rozbiuciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 107,
+        "original_text": "olej roślinny np. rzepakowy",
+        "quantity": "70 ml",
+        "normalized_text": [
+            [
+                "olej roślinny",
+                "olej rzepakowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 107,
+        "original_text": "cukier",
+        "quantity": "130 g",
+        "normalized_text": [
+            [
+                "cukier"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 107,
+        "original_text": "cukier wanilinowy",
+        "quantity": "40 g - duża saszetka",
+        "normalized_text": [
+            [
+                "cukier wanilinowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 107,
+        "original_text": "proszek do pieczenia",
+        "quantity": "2 łyżeczki",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 107,
+        "original_text": "świeże, jędrne śliwki",
+        "quantity": "800 g - waga przed usunięciem pestek",
+        "normalized_text": [
+            [
+                "śliwka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 107,
+        "original_text": "płatki migdałów",
+        "quantity": "40 g",
+        "normalized_text": [
+            [
+                "płatki migdałów"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 108,
+        "original_text": "8 żółtek sporych jajek - łącznie około 130 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "żółtko jajka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 108,
+        "original_text": "200 g cukru pudru - niecała szklanka",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 108,
+        "original_text": "500 ml mleka skondensowanego niesłodzonego - cały kartonik",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mleko skondensowane niesłodzone"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 108,
+        "original_text": "350 ml spirytusu 95%",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "spirytus 95%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 108,
+        "original_text": "nasionka wydłubane z jednej laski wanilii - można pominąć",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "nasiona wanilii"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 109,
+        "original_text": "domowy bulion drobiowy",
+        "quantity": "1 litr",
+        "normalized_text": [
+            [
+                "bulion drobiowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 109,
+        "original_text": "mleko/napój sojowy lub z grochu",
+        "quantity": "250 ml - 1 szklanka",
+        "normalized_text": [
+            [
+                "mleko",
+                "napój sojowy",
+                "napój z grochu"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 109,
+        "original_text": "pasta sezamowa - tahini",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "pasta sezamowa",
+                "tahini"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 109,
+        "original_text": "zmielone pistacje - pasta bez dodatków",
+        "quantity": "40 g",
+        "normalized_text": [
+            [
+                "pasta z pistacji"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 109,
+        "original_text": "sos sojowy",
+        "quantity": "4 łyżki",
+        "normalized_text": [
+            [
+                "sos sojowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 109,
+        "original_text": "ocet ryżowy",
+        "quantity": "1 łyżka",
+        "normalized_text": [
+            [
+                "ocet ryżowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 109,
+        "original_text": "lao gan ma - chrupiące chili w oleju",
+        "quantity": "20 g - pełna łyżka",
+        "normalized_text": [
+            [
+                "lao gan ma",
+                "chrupiące chili w oleju"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 109,
+        "original_text": "tofu naturalne",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "tofu naturalne"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 109,
+        "original_text": "sezam jasny lub ciemny",
+        "quantity": "1 łyżeczka",
+        "normalized_text": [
+            [
+                "sezam jasny",
+                "sezam ciemny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 109,
+        "original_text": "olej do smażenia",
+        "quantity": "1 łyżka",
+        "normalized_text": [
+            [
+                "olej"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 109,
+        "original_text": "sos sojowy",
+        "quantity": "1 łyżka",
+        "normalized_text": [
+            [
+                "sos sojowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 109,
+        "original_text": "makaron ramen",
+        "quantity": "3 x 75 g - waga przed ugotowaniem",
+        "normalized_text": [
+            [
+                "makaron ramen"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 109,
+        "original_text": "jajka na półtwardo",
+        "quantity": "3 sztuki",
+        "normalized_text": [
+            [
+                "jajko na półtwardo"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 109,
+        "original_text": "szczypiorek - zielona cebulka",
+        "quantity": "garść",
+        "normalized_text": [
+            [
+                "szczypiorek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 109,
+        "original_text": "kapusta pak choi",
+        "quantity": "1 sztuka",
+        "normalized_text": [
+            [
+                "kapusta pak choi"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 109,
+        "original_text": "siekane pistacje prażone",
+        "quantity": "60 g",
+        "normalized_text": [
+            [
+                "pistacje prażone"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 109,
+        "original_text": "olej z chili",
+        "quantity": "3 łyżeczki",
+        "normalized_text": [
+            [
+                "olej z chili"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 110,
+        "original_text": "600 g mielonej jagnięciny lub wołowiny",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jagnięcina mielona",
+                "wołowina mielona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 110,
+        "original_text": "100 g mrożonego groszku",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "groszek mrożony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 110,
+        "original_text": "100 g marchewki - może być mrożona",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "marchewka",
+                "marchewka mrożona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 110,
+        "original_text": "100 g kukurydzy konserwowej",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "kukurydza konserwowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 110,
+        "original_text": "150 g młodych łodyg selera naciowego - 2 sztuki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "seler naciowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 110,
+        "original_text": "200 g cebuli - 2 mniejsze sztuki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cebula"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 110,
+        "original_text": "2 łyżki koncentratu pomidorowego - do 50 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "koncentrat pomidorowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 110,
+        "original_text": "2 ząbki czosnku - około 10 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 110,
+        "original_text": "2 łyżki oliwy lub innego oleju do smażenia",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "oliwa",
+                "olej"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 110,
+        "original_text": "1 łyżka mąki pszennej - do 15 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 110,
+        "original_text": "1 łyżka sosu worcestershire - można pominąć",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sos worcestershire"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 110,
+        "original_text": "przyprawy: po pół łyżeczki soli, tymianku, rozmarynu; 1/3 łyżeczki pieprzu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "tymianek"
+            ],
+            [
+                "rozmaryn"
+            ],
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 110,
+        "original_text": "około 1200 g ziemniaków - waga przed obraniem",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ziemniak"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 110,
+        "original_text": "100 g masła - pół klasycznej kostki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 110,
+        "original_text": "50 ml mleka - około 1/5 szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mleko"
+            ]
+        ]
+    }
+]

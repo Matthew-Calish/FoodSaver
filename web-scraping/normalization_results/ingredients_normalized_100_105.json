@@ -1,0 +1,538 @@
+[
+    {
+        "recipe_id": 566,
+        "original_text": "sok z pomarańczy",
+        "quantity": "150 ml",
+        "normalized_text": [
+            [
+                "sok pomarańczowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 566,
+        "original_text": "woda gazowana lub lemoniada",
+        "quantity": "200 ml",
+        "normalized_text": [
+            [
+                "woda gazowana",
+                "lemoniada"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 566,
+        "original_text": "brandy, koniak lub rum - można pominąć",
+        "quantity": "50 ml",
+        "normalized_text": [
+            [
+                "brandy",
+                "koniak",
+                "rum"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 566,
+        "original_text": "kostki lodu",
+        "quantity": "garść",
+        "normalized_text": [
+            [
+                "lód"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 567,
+        "original_text": "pieczona dynia - pulpa",
+        "quantity": "250 g",
+        "normalized_text": [
+            [
+                "dynia pieczona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 567,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "240 g - 1,5 szklanki",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 567,
+        "original_text": "olej roślinny",
+        "quantity": "200 ml",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 567,
+        "original_text": "cukier drobny",
+        "quantity": "190 g - około 3/4 szklanki",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 567,
+        "original_text": "duże jajka",
+        "quantity": "3 sztuki",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 567,
+        "original_text": "kisiel pomarańczowy bez cukru",
+        "quantity": "saszetka - do 40 g",
+        "normalized_text": [
+            [
+                "kisiel pomarańczowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 567,
+        "original_text": "soda i proszek do pieczenia",
+        "quantity": "po płaskiej łyżeczce",
+        "normalized_text": [
+            [
+                "soda oczyszczowa"
+            ],
+            [
+                "proszek do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 567,
+        "original_text": "śmietanka 30 %",
+        "quantity": "50 ml",
+        "normalized_text": [
+            [
+                "śmietanka 30%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 567,
+        "original_text": "biała czekolada",
+        "quantity": "80 g",
+        "normalized_text": [
+            [
+                "czekolada biała"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 567,
+        "original_text": "sok z cytryny",
+        "quantity": "1 łyżka",
+        "normalized_text": [
+            [
+                "sok cytrynowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 568,
+        "original_text": "ciasteczka lotus biscoff",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "ciasteczko lotus biscoff"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 568,
+        "original_text": "roztopione masło",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 568,
+        "original_text": "twaróg mielony lub serek typu philadelphia",
+        "quantity": "600 g",
+        "normalized_text": [
+            [
+                "twaróg mielony",
+                "serek philadelphia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 568,
+        "original_text": "krem lotus biscoff",
+        "quantity": "250 g",
+        "normalized_text": [
+            [
+                "krem lotus biscoff"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 568,
+        "original_text": "duże jajka",
+        "quantity": "3 sztuki - około 180 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 568,
+        "original_text": "ciasteczka lotus biscoff",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "ciasteczko lotus biscoff"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 568,
+        "original_text": "krem lotus biscoff",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "krem lotus biscoff"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 569,
+        "original_text": "mąka pszenna uniwersalna",
+        "quantity": "320 g - 2 szklanki",
+        "normalized_text": [
+            [
+                "mąka pszenna uniwersalna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 569,
+        "original_text": "kandyzowana skórka pomarańczowa",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "skórka pomarańczowa kandyzowana"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 569,
+        "original_text": "masło",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 569,
+        "original_text": "płynny miód",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "miód płynny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 569,
+        "original_text": "śmietana kwaśna 18 %",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "śmietana kwaśna 18%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 569,
+        "original_text": "cukier puder",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 569,
+        "original_text": "przyprawa do piernika",
+        "quantity": "25 g",
+        "normalized_text": [
+            [
+                "przyprawa do piernika"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 569,
+        "original_text": "soda oczyszczona",
+        "quantity": "1 łyżeczka",
+        "normalized_text": [
+            [
+                "soda oczyszczona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 570,
+        "original_text": "600 g mielonej wołowiny - np. łopatka wołowa",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "wołowina mielona",
+                "łopatka wołowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 570,
+        "original_text": "4 ząbki czosnku - około 20 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 570,
+        "original_text": "przyprawy: 2 łyżeczki oregano, płaska łyżeczka pieprzu, łyżeczka chili w proszku lub mała papryczka chili",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "oregano"
+            ],
+            [
+                "pieprz"
+            ],
+            [
+                "chili w proszku",
+                "papryczka chili"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 570,
+        "original_text": "1 większa cebula - około 200-230 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cebula"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 570,
+        "original_text": "1 puszka pomidorów o wadze 400 g - całe, siekane lub rozdrobnione",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pomidor w puszce"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 570,
+        "original_text": "1 puszka czerwonej fasoli o wadze 400 g - po odsączeniu zalewy zostaje około 200 g fasoli",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "fasola czerwona w puszce"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 570,
+        "original_text": "5 łyżek oliwy - około 50 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "oliwa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 570,
+        "original_text": "przyprawy: po pół łyżeczki soli i cukru; ewentualnie pół łyżeczki kuminu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "cukier"
+            ],
+            [
+                "kumin"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 571,
+        "original_text": "5 filetów śledziowych ze słonej zalewy - około 350 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "filet śledziowy ze słonej zalewy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 571,
+        "original_text": "3 czerwone cebule - 300 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cebula czerwona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 571,
+        "original_text": "garść suszonych śliwek - 50 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "śliwka suszona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 571,
+        "original_text": "4 łyżki koncentratu pomidorowego",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "koncentrat pomidorowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 571,
+        "original_text": "5 łyżek oleju roślinnego - lub więcej",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 571,
+        "original_text": "łyżka octu winnego czerwonego",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ocet winny czerwony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 571,
+        "original_text": "przyprawy i zioła: łyżeczka cukru, 2 liście laurowe, pół łyżeczki gorczycy, 4 ziarna ziela angielskiego, szczypta pieprzu i majeranku",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier"
+            ],
+            [
+                "liść laurowy"
+            ],
+            [
+                "gorczyca"
+            ],
+            [
+                "ziele angielskie"
+            ],
+            [
+                "pieprz"
+            ],
+            [
+                "majeranek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 572,
+        "original_text": "ugotowane i przepuszczone przez praskę ziemniaki",
+        "quantity": "500 g",
+        "normalized_text": [
+            [
+                "ziemniak"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 572,
+        "original_text": "skrobia ziemniaczana",
+        "quantity": "250 g",
+        "normalized_text": [
+            [
+                "skrobia ziemniaczana"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 572,
+        "original_text": "zwykła woda",
+        "quantity": "100-125 ml",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 572,
+        "original_text": "sól",
+        "quantity": "1/3 łyżeczki",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 572,
+        "original_text": "sos sojowy",
+        "quantity": "3 łyżki",
+        "normalized_text": [
+            [
+                "sos sojowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 572,
+        "original_text": "chrupiące chili w oleju sojowym - lao gan ma",
+        "quantity": "1 łyżka",
+        "normalized_text": [
+            [
+                "chili w oleju sojowym"
+            ]
+        ]
+    }
+]

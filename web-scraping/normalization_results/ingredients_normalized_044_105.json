@@ -1,0 +1,522 @@
+[
+    {
+        "recipe_id": 244,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "240 g - 1,5 szklanki",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 244,
+        "original_text": "budyń waniliowy bez cukru",
+        "quantity": "1 saszetka - 40 g",
+        "normalized_text": [
+            [
+                "budyń waniliowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 244,
+        "original_text": "duże jajka",
+        "quantity": "4 sztuki - około 230 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 244,
+        "original_text": "cukier drobny",
+        "quantity": "150 g - około pół szklanki",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 244,
+        "original_text": "olej roślinny np. rzepakowy",
+        "quantity": "130 ml - nieco ponad pół szklanki",
+        "normalized_text": [
+            [
+                "olej roślinny",
+                "olej rzepakowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 244,
+        "original_text": "śmietanka kremówka 30 %",
+        "quantity": "130 ml - nieco ponad pół szklanki",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 30%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 244,
+        "original_text": "czarna herbata liściasta lub z torebki",
+        "quantity": "10 g - około 2 łyżki",
+        "normalized_text": [
+            [
+                "herbata czarna liściasta",
+                "herbata czarna w torebce"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 244,
+        "original_text": "skórka otarta z cytryny",
+        "quantity": "z 1 sztuki",
+        "normalized_text": [
+            [
+                "skórka z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 244,
+        "original_text": "proszek do pieczenia i soda oczyszczona",
+        "quantity": "po 1 łyżeczce",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ],
+            [
+                "soda oczyszczona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 244,
+        "original_text": "cukier puder",
+        "quantity": "140 g",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 244,
+        "original_text": "sok z cytryny - zagotowany",
+        "quantity": "4 łyżki",
+        "normalized_text": [
+            [
+                "sok z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 245,
+        "original_text": "miód naturalny - najlepiej płynny",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "miód naturalny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 245,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "400 g - 2,5 szklanki",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 245,
+        "original_text": "masło lub kostka roślinna do pieczenia",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "masło",
+                "kostka do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 245,
+        "original_text": "jajka średniej wielkości",
+        "quantity": "2 sztuki - 110 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 245,
+        "original_text": "przyprawa do piernika",
+        "quantity": "30 g - 3 płaskie łyżki",
+        "normalized_text": [
+            [
+                "przyprawa do piernika"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 245,
+        "original_text": "soda oczyszczona i proszek do pieczenia",
+        "quantity": "po płaskiej łyżeczce",
+        "normalized_text": [
+            [
+                "soda oczyszczona"
+            ],
+            [
+                "proszek do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 245,
+        "original_text": "kakao",
+        "quantity": "1 łyżeczka",
+        "normalized_text": [
+            [
+                "kakao"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 246,
+        "original_text": "500 g wiśni - waga przed usunięciem pestek",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "wiśnia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 246,
+        "original_text": "4 małe jajka lub 3 duże - 200 g po rozbiciu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 246,
+        "original_text": "250 ml mleka - 1 szklanka",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mleko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 246,
+        "original_text": "100 g cukru drobnego - około 5 czubatych łyżek",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 246,
+        "original_text": "100 g mąki pszennej - trochę ponad pół szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 246,
+        "original_text": "małe opakowanie cukru wanilinowego - 16 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier wanilinowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 246,
+        "original_text": "5-10 g masła - do posmarowania formy",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 248,
+        "original_text": "duża bułka do burgerów",
+        "quantity": "1 sztuka - 110 g",
+        "normalized_text": [
+            [
+                "bułka do burgerów"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 248,
+        "original_text": "średniej wielkości jajka",
+        "quantity": "2 sztuki",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 248,
+        "original_text": "pieprz i płatki chili - do jajek",
+        "quantity": "po sporej szczypcie",
+        "normalized_text": [
+            [
+                "pieprz"
+            ],
+            [
+                "płatki chili"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 248,
+        "original_text": "ulubiona szynka w plasterkach",
+        "quantity": "40 g",
+        "normalized_text": [
+            [
+                "szynka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 248,
+        "original_text": "ulubiony ser w plasterkach",
+        "quantity": "40 g",
+        "normalized_text": [
+            [
+                "ser"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 248,
+        "original_text": "plastry pomidora",
+        "quantity": "40 g",
+        "normalized_text": [
+            [
+                "pomidor"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 248,
+        "original_text": "czerwona cebula w krążkach",
+        "quantity": "20 g",
+        "normalized_text": [
+            [
+                "cebula czerwona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 248,
+        "original_text": "ogórek kiszony lub konserwowy",
+        "quantity": "20 g",
+        "normalized_text": [
+            [
+                "ogórek kiszony",
+                "ogórek konserwowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 248,
+        "original_text": "sałata np. rzymska lub karbowana",
+        "quantity": "2 listki",
+        "normalized_text": [
+            [
+                "sałata",
+                "sałata rzymska",
+                "sałata karbowana"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 249,
+        "original_text": "biała kiełbasa - u mnie parzona",
+        "quantity": "600 g - 8 małych sztuk",
+        "normalized_text": [
+            [
+                "biała kiełbasa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 249,
+        "original_text": "śmietanka kremówka 30 %",
+        "quantity": "125 ml - pół szklanki",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 30%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 249,
+        "original_text": "majonez",
+        "quantity": "80 g",
+        "normalized_text": [
+            [
+                "majonez"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 249,
+        "original_text": "chrzan tarty",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "chrzan tarty"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 249,
+        "original_text": "cebula",
+        "quantity": "200 g - 1 większa",
+        "normalized_text": [
+            [
+                "cebula"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 249,
+        "original_text": "olej roślinny do smażenia",
+        "quantity": "2 łyżki",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 249,
+        "original_text": "majeranek",
+        "quantity": "1 łyżka",
+        "normalized_text": [
+            [
+                "majeranek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 249,
+        "original_text": "sól i pieprz",
+        "quantity": "po 1/3 płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 249,
+        "original_text": "natka pietruszki",
+        "quantity": "do dekoracji",
+        "normalized_text": [
+            [
+                "natka pietruszki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 250,
+        "original_text": "300 ml soku pomidorowego - schłodzony",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sok pomidorowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 250,
+        "original_text": "100 ml wódki - dowolna",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "wódka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 250,
+        "original_text": "20 ml soku z cytryny lub z limonki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sok z cytryny",
+                "sok z limonki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 250,
+        "original_text": "garść kostek lodu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "kostki lodu"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 250,
+        "original_text": "2 dozowania sosu tabasco",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sos tabasco"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 250,
+        "original_text": "1 dozowanie sosu worcestershire",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sos worcestershire"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 250,
+        "original_text": "spora szczypta soli selerowej lub zwykłej",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sól selerowa",
+                "sól zwykła"
+            ]
+        ]
+    }
+]

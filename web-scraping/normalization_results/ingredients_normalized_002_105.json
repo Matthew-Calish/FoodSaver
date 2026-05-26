@@ -1,0 +1,520 @@
+[
+    {
+        "recipe_id": 10,
+        "original_text": "kisiel \"słodka chwila\" np. smak truskawkowy",
+        "quantity": "30 g - 1 saszetka",
+        "normalized_text": [
+            [
+                "kisiel",
+                "kisiel truskawkowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 10,
+        "original_text": "mąka pszenna (np. pół na pół z krupczatką)",
+        "quantity": "120 g",
+        "normalized_text": [
+            [
+                "mąka pszenna",
+                "mąka krupczatka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 10,
+        "original_text": "cukier drobny",
+        "quantity": "90 g",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 10,
+        "original_text": "masło",
+        "quantity": "90 g",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 10,
+        "original_text": "płatki migdałów",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "płatki migdałów"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 11,
+        "original_text": "ciasteczka typu digestive np. owsiane",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "ciasteczko digestive",
+                "ciasteczko owsiane"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 11,
+        "original_text": "masło",
+        "quantity": "80 g",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 11,
+        "original_text": "kakao",
+        "quantity": "1 łyżka - do 10 g",
+        "normalized_text": [
+            [
+                "kakao"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 11,
+        "original_text": "serek philadelphia",
+        "quantity": "600 g",
+        "normalized_text": [
+            [
+                "serek philadelphia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 11,
+        "original_text": "serek mascarpone",
+        "quantity": "250 g",
+        "normalized_text": [
+            [
+                "serek mascarpone"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 11,
+        "original_text": "śmietanka kremówka 36%",
+        "quantity": "300 ml",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 36%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 11,
+        "original_text": "cukier puder",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 11,
+        "original_text": "pasta lub esencja waniliowa",
+        "quantity": "10 g",
+        "normalized_text": [
+            [
+                "pasta waniliowa",
+                "esencja waniliowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 11,
+        "original_text": "żelatyna uniwersalna",
+        "quantity": "15 g",
+        "normalized_text": [
+            [
+                "żelatyna uniwersalna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 11,
+        "original_text": "wrzątek - woda",
+        "quantity": "50 ml",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 11,
+        "original_text": "biszkopty podłużne - języczki",
+        "quantity": "100 g - pół opakowania",
+        "normalized_text": [
+            [
+                "biszkopt podłużny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 11,
+        "original_text": "zaparzona, przestudzona kawa*",
+        "quantity": "100 ml lub więcej",
+        "normalized_text": [
+            [
+                "kawa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 11,
+        "original_text": "likier amaretto lub wino marsala - można pominąć",
+        "quantity": "20 ml",
+        "normalized_text": [
+            [
+                "likier amaretto",
+                "wino marsala"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 11,
+        "original_text": "kakao - do posypania sernika",
+        "quantity": "do 10 g",
+        "normalized_text": [
+            [
+                "kakao"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 12,
+        "original_text": "duża wędzona makrela",
+        "quantity": "około 430 g - waga przed obraniem",
+        "normalized_text": [
+            [
+                "makrela wędzona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 12,
+        "original_text": "bardzo miękkie masło",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 12,
+        "original_text": "koncentrat pomidorowy",
+        "quantity": "30 g - 1 łyżka",
+        "normalized_text": [
+            [
+                "koncentrat pomidorowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 12,
+        "original_text": "musztarda delikatesowa",
+        "quantity": "10 g - 1 łyżeczka",
+        "normalized_text": [
+            [
+                "musztarda delikatesowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 12,
+        "original_text": "świeżo wyciśnięty sok z cytryny",
+        "quantity": "1 łyżeczka",
+        "normalized_text": [
+            [
+                "sok z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 13,
+        "original_text": "mąka pszenna szymanowska",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "mąka pszenna szymanowska"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 13,
+        "original_text": "mleko - np. 1.5 % tłuszczu",
+        "quantity": "200 ml",
+        "normalized_text": [
+            [
+                "mleko 1.5%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 13,
+        "original_text": "drożdże naturalne",
+        "quantity": "30 g",
+        "normalized_text": [
+            [
+                "drożdże naturalne"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 13,
+        "original_text": "skyr naturalny (w kubełku)",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "skyr naturalny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 13,
+        "original_text": "spore jajka",
+        "quantity": "3 sztuki - 165 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 13,
+        "original_text": "erytrol",
+        "quantity": "40 g",
+        "normalized_text": [
+            [
+                "erytrol"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 13,
+        "original_text": "masło klarowane - do smażenia",
+        "quantity": "20 g",
+        "normalized_text": [
+            [
+                "masło klarowane"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 14,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "220 g",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 14,
+        "original_text": "budyń czekoladowy bez cukru",
+        "quantity": "1 saszetka - 40 g",
+        "normalized_text": [
+            [
+                "budyń czekoladowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 14,
+        "original_text": "czekolada gorzka np. 60 % (starta na tarce)",
+        "quantity": "90 g",
+        "normalized_text": [
+            [
+                "czekolada gorzka",
+                "czekolada 60%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 14,
+        "original_text": "spore jajka",
+        "quantity": "4 sztuki - 220 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 14,
+        "original_text": "cukier drobny",
+        "quantity": "180 g",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 14,
+        "original_text": "olej roślinny np. rzepakowy",
+        "quantity": "180 ml",
+        "normalized_text": [
+            [
+                "olej roślinny",
+                "olej rzepakowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 14,
+        "original_text": "kandyzowana skórka pomarańczy - można pominąć",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "skórka pomarańczy kandyzowana"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 14,
+        "original_text": "proszek do pieczenia i soda oczyszczona",
+        "quantity": "po 1 płaskiej łyżeczce",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ],
+            [
+                "soda oczyszczona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 14,
+        "original_text": "sól i kardamon lub imbir lub chili",
+        "quantity": "po pół łyżeczki",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "kardamon",
+                "imbir",
+                "chili"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 14,
+        "original_text": "śmietanka kremówka 36%",
+        "quantity": "100 ml",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 36%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 14,
+        "original_text": "czekolada deserowa",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "czekolada deserowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 15,
+        "original_text": "mąka pszenna np. szymanowska typ. 480",
+        "quantity": "20 g",
+        "normalized_text": [
+            [
+                "mąka pszenna",
+                "mąka pszenna szymanowska typ 480"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 15,
+        "original_text": "lekko ciepła woda",
+        "quantity": "50 ml",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 15,
+        "original_text": "drożdże świeże",
+        "quantity": "10 g",
+        "normalized_text": [
+            [
+                "drożdże świeże"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 15,
+        "original_text": "cukier",
+        "quantity": "szczypta",
+        "normalized_text": [
+            [
+                "cukier"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 15,
+        "original_text": "mąka pszenna np. szymanowska typ. 480",
+        "quantity": "280 g",
+        "normalized_text": [
+            [
+                "mąka pszenna",
+                "mąka pszenna szymanowska typ 480"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 15,
+        "original_text": "ugotowane ziemniaki",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "ziemniaki ugotowane"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 15,
+        "original_text": "lekko ciepła woda",
+        "quantity": "120 ml",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 15,
+        "original_text": "oliwa lub olej",
+        "quantity": "15 ml",
+        "normalized_text": [
+            [
+                "oliwa",
+                "olej"
+            ]
+        ]
+    }
+]

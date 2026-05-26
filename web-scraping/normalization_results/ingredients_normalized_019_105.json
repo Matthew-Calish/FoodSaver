@@ -1,0 +1,527 @@
+[
+    {
+        "recipe_id": 102,
+        "original_text": "lekki bulion drobiowy lub woda",
+        "quantity": "1200 ml",
+        "normalized_text": [
+            [
+                "bulion drobiowy",
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 102,
+        "original_text": "duża cebula",
+        "quantity": "około 220 g",
+        "normalized_text": [
+            [
+                "cebula"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 102,
+        "original_text": "biała i jasnozielona część pora",
+        "quantity": "220 g",
+        "normalized_text": [
+            [
+                "por (część biała i jasnozielona)"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 102,
+        "original_text": "czosnek",
+        "quantity": "4 ząbki",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 102,
+        "original_text": "masło klarowane",
+        "quantity": "40 g",
+        "normalized_text": [
+            [
+                "masło klarowane"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 102,
+        "original_text": "śmietanka kremówka 30 % lub mascarpone",
+        "quantity": "150 ml",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 30%",
+                "mascarpone"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 102,
+        "original_text": "sól",
+        "quantity": "1 łyżeczka",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 102,
+        "original_text": "pieprz",
+        "quantity": "1/3 łyżeczki",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 102,
+        "original_text": "gałka muszkatołowa",
+        "quantity": "1/4 płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "gałka muszkatołowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 102,
+        "original_text": "ser camembert lub brie",
+        "quantity": "80-100 g",
+        "normalized_text": [
+            [
+                "ser camembert",
+                "ser brie"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 102,
+        "original_text": "ser pleśniowy typu gorgonzola",
+        "quantity": "80 g",
+        "normalized_text": [
+            [
+                "ser pleśniowy gorgonzola"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 102,
+        "original_text": "płatki chili",
+        "quantity": "1/3 łyżeczki",
+        "normalized_text": [
+            [
+                "płatki chili"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 102,
+        "original_text": "groszek ptysiowy lub grzanki + szczypiorek",
+        "quantity": "dowolna ilość",
+        "normalized_text": [
+            [
+                "groszek ptysiowy",
+                "grzanka"
+            ],
+            [
+                "szczypiorek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 102,
+        "original_text": "smażone plastry boczku i pieczarki + szczypiorek",
+        "quantity": "dowolna ilość",
+        "normalized_text": [
+            [
+                "boczek smażony",
+                "pieczarka"
+            ],
+            [
+                "szczypiorek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 102,
+        "original_text": "mascarpone + wędzona papryka",
+        "quantity": "dowolna ilość",
+        "normalized_text": [
+            [
+                "mascarpone"
+            ],
+            [
+                "papryka wędzona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 103,
+        "original_text": "grubsze kromki ulubionego pieczywa",
+        "quantity": "2 sztuki - 100 g",
+        "normalized_text": [
+            [
+                "pieczywo"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 103,
+        "original_text": "oliwa do grzanek",
+        "quantity": "1 łyżka",
+        "normalized_text": [
+            [
+                "oliwa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 103,
+        "original_text": "pesto domowe lub ze sklepu",
+        "quantity": "20 g",
+        "normalized_text": [
+            [
+                "pesto"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 103,
+        "original_text": "mozzarella z zalewy np. w kulkach",
+        "quantity": "80 g",
+        "normalized_text": [
+            [
+                "mozzarella z zalewy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 103,
+        "original_text": "pomidor",
+        "quantity": "120 g",
+        "normalized_text": [
+            [
+                "pomidor"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 103,
+        "original_text": "sałata np. rzymska",
+        "quantity": "2-3 listki",
+        "normalized_text": [
+            [
+                "sałata",
+                "sałata rzymska"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 103,
+        "original_text": "limonka",
+        "quantity": "kilka kropel do podania",
+        "normalized_text": [
+            [
+                "limonka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 103,
+        "original_text": "listki bazylii do dekoracji",
+        "quantity": "kilka sztuk",
+        "normalized_text": [
+            [
+                "bazylia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 104,
+        "original_text": "średnia pierś z kurczaka - 2 filety",
+        "quantity": "500 g",
+        "normalized_text": [
+            [
+                "pierś z kurczaka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 104,
+        "original_text": "oliwa lub olej do smażenia",
+        "quantity": "1 łyżka",
+        "normalized_text": [
+            [
+                "oliwa",
+                "olej"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 104,
+        "original_text": "przyprawa gyros",
+        "quantity": "1 płaska łyżka",
+        "normalized_text": [
+            [
+                "przyprawa gyros"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 104,
+        "original_text": "sałata lodowa lub rzymska",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "sałata lodowa",
+                "sałata rzymska"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 104,
+        "original_text": "domowe grzanki - można pominąć",
+        "quantity": "130 g",
+        "normalized_text": [
+            [
+                "grzanka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 104,
+        "original_text": "boczek wędzony w plastrach",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "boczek wędzony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 104,
+        "original_text": "dowolne pomidory",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "pomidor"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 104,
+        "original_text": "ser żółty klasyczny lub cheddar (350 kcal w 100 g)",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "ser żółty",
+                "cheddar"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 104,
+        "original_text": "ogórki konserwowe",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "ogórek konserwowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 104,
+        "original_text": "cebula prażona",
+        "quantity": "10 g",
+        "normalized_text": [
+            [
+                "cebula prażona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 104,
+        "original_text": "szczypiorek",
+        "quantity": "2 łyżki",
+        "normalized_text": [
+            [
+                "szczypiorek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 104,
+        "original_text": "majonez",
+        "quantity": "80 g",
+        "normalized_text": [
+            [
+                "majonez"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 104,
+        "original_text": "jogurt naturalny",
+        "quantity": "40 g",
+        "normalized_text": [
+            [
+                "jogurt naturalny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 104,
+        "original_text": "ketchup",
+        "quantity": "30 g",
+        "normalized_text": [
+            [
+                "ketchup"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 105,
+        "original_text": "150 g ciasteczek typu digestive (owsiane, pełnoziarniste)",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ciasteczko digestive",
+                "ciasteczko owsiane",
+                "ciasteczko pełnoziarniste"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 105,
+        "original_text": "100 g dobrej jakości chałwy waniliowej",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "chałwa waniliowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 105,
+        "original_text": "1kg półtłustego lub tłustego twarogu lub wysokiej jakości sera twarogowego mielonego",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "twaróg półtłusty",
+                "twaróg tłusty",
+                "twaróg mielony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 105,
+        "original_text": "350 g dobrej jakości chałwy waniliowej - lub mniej",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "chałwa waniliowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 105,
+        "original_text": "200 g śmietany kwaśnej 12 % lub 18 %",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "śmietana kwaśna 12%",
+                "śmietana kwaśna 18%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 105,
+        "original_text": "100 g cukru - niecałe pół szklanki - lub mniej",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 105,
+        "original_text": "4 duże jajka - około 250 g po rozbiciu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 105,
+        "original_text": "1 budyń waniliowy lub śmietankowy bez cukru - około 40 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "budyń waniliowy",
+                "budyń śmietankowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 105,
+        "original_text": "100 g czekolady deserowej lub gorzkiej",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "czekolada deserowa",
+                "czekolada gorzka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 105,
+        "original_text": "70 ml śmietanki kremówki 30 %",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 30%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 106,
+        "original_text": "średniej wielkości cukinia",
+        "quantity": "300 g - waga przed starciem i odciśnięciem",
+        "normalized_text": [
+            [
+                "cukinia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 106,
+        "original_text": "średniej wielkości marchew",
+        "quantity": "140 g",
+        "normalized_text": [
+            [
+                "marchew"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 106,
+        "original_text": "spore jajka",
+        "quantity": "2 sztuki - 120 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    }
+]

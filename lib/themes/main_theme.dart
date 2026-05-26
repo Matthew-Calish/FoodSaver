@@ -18,6 +18,7 @@ class AppTheme {
       bottomNavigationBarTheme: mainBottomNavigationBarTheme,
       iconTheme: IconThemeData(color: colorScheme.primary),
       snackBarTheme: mainSnackBarTheme,
+      cardTheme: mainCardTheme
 
     );
   }
@@ -53,14 +54,14 @@ class AppTheme {
       filled: true,
       fillColor: colorScheme.surface,
       border: OutlineInputBorder(
-        borderRadius: BorderRadius.circular(12),
+        borderRadius: BorderRadius.circular(30),
       ),
       enabledBorder: OutlineInputBorder(
-        borderRadius: BorderRadius.circular(12),
+        borderRadius: BorderRadius.circular(30),
         borderSide: BorderSide(color: Colors.grey[300]!),
       ),
       focusedBorder: OutlineInputBorder(
-        borderRadius: BorderRadius.circular(12),
+        borderRadius: BorderRadius.circular(30),
         borderSide: BorderSide(color: colorScheme.primary, width: 2),
       ),
 
@@ -105,6 +106,16 @@ class AppTheme {
         if (states.contains(MaterialState.focused)) return colorScheme.primary;
         return Colors.grey;
       }),
+    );
+  }
+
+  static CardThemeData get mainCardTheme {
+    return CardThemeData(
+      clipBehavior: Clip.antiAlias,
+      elevation: 4,
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(20),
+      ),
     );
   }
 

@@ -1,0 +1,530 @@
+[
+    {
+        "recipe_id": 527,
+        "original_text": "mąka pszenna tortowa lub uniwersalna",
+        "quantity": "320 g - 2 szklanki",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa",
+                "mąka pszenna uniwersalna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 527,
+        "original_text": "duże jajka",
+        "quantity": "4 sztuki - 250 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 527,
+        "original_text": "cukier drobny",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 527,
+        "original_text": "cukier wanilinowy",
+        "quantity": "16 g - mała saszetka",
+        "normalized_text": [
+            [
+                "cukier wanilinowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 527,
+        "original_text": "gęsty jogurt lub skyr",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "jogurt gęsty",
+                "skyr"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 527,
+        "original_text": "olej roślinny np. rzepakowy",
+        "quantity": "140 ml - ponad pół szklanki",
+        "normalized_text": [
+            [
+                "olej roślinny",
+                "olej rzepakowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 527,
+        "original_text": "jabłka np. szara reneta",
+        "quantity": "1 kg - około 3 sztuki",
+        "normalized_text": [
+            [
+                "jabłko",
+                "jabłko szara reneta"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 527,
+        "original_text": "kakao",
+        "quantity": "20 g - 2 łyżki",
+        "normalized_text": [
+            [
+                "kakao"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 527,
+        "original_text": "cynamon",
+        "quantity": "1 płaska łyżeczka",
+        "normalized_text": [
+            [
+                "cynamon"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 527,
+        "original_text": "proszek do pieczenia",
+        "quantity": "2 płaskie łyżeczki",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 527,
+        "original_text": "soda oczyszczona",
+        "quantity": "1 płaska łyżeczka",
+        "normalized_text": [
+            [
+                "soda oczyszczona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 528,
+        "original_text": "duży płat/filet z karpia",
+        "quantity": "1 sztuka - 550 g",
+        "normalized_text": [
+            [
+                "karp filet"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 528,
+        "original_text": "świeżo wyciśnięty sok z cytryny",
+        "quantity": "2 łyżeczki",
+        "normalized_text": [
+            [
+                "sok z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 528,
+        "original_text": "sól i pieprz",
+        "quantity": "po pół łyżeczki",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 528,
+        "original_text": "pieczarki",
+        "quantity": "250 g",
+        "normalized_text": [
+            [
+                "pieczarka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 528,
+        "original_text": "cebula",
+        "quantity": "180 g",
+        "normalized_text": [
+            [
+                "cebula"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 528,
+        "original_text": "olej do smażenia",
+        "quantity": "3 łyżki",
+        "normalized_text": [
+            [
+                "olej do smażenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 528,
+        "original_text": "sól i pieprz",
+        "quantity": "po 1/3 łyżeczki",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 529,
+        "original_text": "4 duże jajka lub 5 małych - około 245 g po rozbiciu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 529,
+        "original_text": "250 g prawdziwego masła 82 %",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło 82%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 529,
+        "original_text": "250 g cukru białego lub trzcinowego",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier biały",
+                "cukier trzcinowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 529,
+        "original_text": "200 g dobrej jakości czekolady gorzkiej 60-70 %",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "czekolada gorzka 60-70%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 529,
+        "original_text": "100 g dobrej jakości czekolady mlecznej",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "czekolada mleczna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 529,
+        "original_text": "150 g mąki pszennej tortowej - niecała szklanka",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 529,
+        "original_text": "2 łyżki przyprawy do piernika - około 20 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "przyprawa do piernika"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 529,
+        "original_text": "100 g czekoladowych dropsów lub ulubionej czekolady siekanej",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "czekoladowe dropsy",
+                "czekolada siekana"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 529,
+        "original_text": "łącznie 150 g bakalii - orzechy pekan lub włoskie; żurawina; suszone śliwki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "orzech pekan",
+                "orzech włoski",
+                "żurawina",
+                "śliwka suszona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 530,
+        "original_text": "filety śledziowe a'la matjas ze słonej zalewy",
+        "quantity": "500 g",
+        "normalized_text": [
+            [
+                "filet śledziowy a'la matjas"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 530,
+        "original_text": "cebula cukrowa",
+        "quantity": "200 g - 2 mniejsze",
+        "normalized_text": [
+            [
+                "cebula cukrowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 530,
+        "original_text": "jabłko np. szara reneta",
+        "quantity": "1 sztuka - do 250 g",
+        "normalized_text": [
+            [
+                "jabłko",
+                "jabłko szara reneta"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 530,
+        "original_text": "czosnek",
+        "quantity": "2 spore ząbki",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 530,
+        "original_text": "rodzynki np. golden",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "rodzynka",
+                "rodzynka golden"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 530,
+        "original_text": "ogórki kiszone",
+        "quantity": "2 sztuki - 110 g",
+        "normalized_text": [
+            [
+                "ogórek kiszony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 530,
+        "original_text": "świeży koperek",
+        "quantity": "garść siekanego",
+        "normalized_text": [
+            [
+                "koperek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 530,
+        "original_text": "olej np. rzepakowy",
+        "quantity": "50 ml",
+        "normalized_text": [
+            [
+                "olej",
+                "olej rzepakowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 530,
+        "original_text": "ocet jabłkowy lub winnny",
+        "quantity": "1-2 łyżki",
+        "normalized_text": [
+            [
+                "ocet jabłkowy",
+                "ocet winny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 530,
+        "original_text": "majeranek i tymianek",
+        "quantity": "po łyżeczce",
+        "normalized_text": [
+            [
+                "majeranek"
+            ],
+            [
+                "tymianek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 530,
+        "original_text": "pieprz czarny i rozmaryn",
+        "quantity": "po 1/4 łyżeczki",
+        "normalized_text": [
+            [
+                "pieprz czarny"
+            ],
+            [
+                "rozmaryn"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 531,
+        "original_text": "120 g mąki pszennej tortowej - około 3/4 szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 531,
+        "original_text": "70 g skrobi/mąki ziemniaczanej - około 1/4 szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "skrobia ziemniaczana",
+                "mąka ziemniaczana"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 531,
+        "original_text": "130 g drobnego cukru - około pół szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 531,
+        "original_text": "4 średniej wielkości jajka - około 245 g po rozbiciu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 531,
+        "original_text": "1 płaska łyżeczka proszku do pieczenia",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 531,
+        "original_text": "125 ml zimnej wody - pół szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 531,
+        "original_text": "2 łyżki świeżo wyciśniętego soku z cytryny - 20 ml",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sok z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 531,
+        "original_text": "1 płaska łyżka cukru pudru - około 10 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 531,
+        "original_text": "4 budynie śmietankowe lub waniliowe bez cukru - 4 x 40 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "budyń śmietankowy",
+                "budyń waniliowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 531,
+        "original_text": "1300 ml soku kubuś (marchew, jabłko banan) - trochę ponad 5 szklanek",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sok kubuś"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 531,
+        "original_text": "500 ml śmietanki kremówki 36 % - cały kartonik",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 36%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 531,
+        "original_text": "1 galaretka cytrynowa lub inny smak",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "galaretka cytrynowa",
+                "galaretka smakowa"
+            ]
+        ]
+    }
+]

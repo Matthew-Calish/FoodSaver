@@ -1,0 +1,544 @@
+[
+    {
+        "recipe_id": 317,
+        "original_text": "esencja waniliowa",
+        "quantity": "1 łyżeczka",
+        "normalized_text": [
+            [
+                "esencja waniliowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 317,
+        "original_text": "jogurt naturalny",
+        "quantity": "160 g - pół szklanki",
+        "normalized_text": [
+            [
+                "jogurt naturalny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 317,
+        "original_text": "olej roślinny",
+        "quantity": "120 ml - niecałe pół szklanki",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 317,
+        "original_text": "bardzo duże jajka",
+        "quantity": "2 sztuki - 120 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 317,
+        "original_text": "cukier drobny",
+        "quantity": "130 g",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 317,
+        "original_text": "soda oczyszczona i proszek do pieczenia",
+        "quantity": "po 1 płaskiej łyżeczce",
+        "normalized_text": [
+            [
+                "soda oczyszczona"
+            ],
+            [
+                "proszek do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 317,
+        "original_text": "cynamon mielony",
+        "quantity": "1 łyżeczka",
+        "normalized_text": [
+            [
+                "cynamon mielony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 318,
+        "original_text": "300 g plastrów łososia wędzonego na zimno",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "łosoś wędzony na zimno"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 318,
+        "original_text": "300 g naturalnego, puszystego serka typu almette",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "serek typu almette"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 318,
+        "original_text": "pół dojrzałego awokado - około 70 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "awokado"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 318,
+        "original_text": "kawałek czerwonej papryki - około 70 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "papryka czerwona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 318,
+        "original_text": "kawałek świeżego ogórka - około 70 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ogórek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 318,
+        "original_text": "2 łyżki siekanego szczypiorku",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "szczypiorek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 318,
+        "original_text": "2 łyżki prażonego sezamu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sezam prażony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 319,
+        "original_text": "gęsta pulpa z pieczonej dyni hokkaido",
+        "quantity": "350 g",
+        "normalized_text": [
+            [
+                "dynia hokkaido pieczona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 319,
+        "original_text": "skrobia (mąka) ziemniaczana",
+        "quantity": "120 g",
+        "normalized_text": [
+            [
+                "skrobia ziemniaczana",
+                "mąka ziemniaczana"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 319,
+        "original_text": "duże jajko",
+        "quantity": "1 sztuka - 60 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 319,
+        "original_text": "tarty drobno parmezan",
+        "quantity": "20 g",
+        "normalized_text": [
+            [
+                "parmezan"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 319,
+        "original_text": "sól",
+        "quantity": "1/4 łyżeczki",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 319,
+        "original_text": "tarty drobno parmezan lub inny ser",
+        "quantity": "dowolna ilość",
+        "normalized_text": [
+            [
+                "parmezan",
+                "ser"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 319,
+        "original_text": "gorące masło",
+        "quantity": "dowolna ilość",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 319,
+        "original_text": "natka pietruszki, bazylia lub szałwia",
+        "quantity": "do dekoracji",
+        "normalized_text": [
+            [
+                "natka pietruszki"
+            ],
+            [
+                "bazylia"
+            ],
+            [
+                "szałwia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 320,
+        "original_text": "1 podwójna pierś z kurczaka - do 600 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pierś z kurczaka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 320,
+        "original_text": "125 ml maślanki - około pół szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "maślanka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 320,
+        "original_text": "przyprawy: po 1/3 łyżeczki soli, pieprzu i czosnku",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ],
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 320,
+        "original_text": "100 g mąki pszennej - trochę ponad pół szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 320,
+        "original_text": "przyprawy: po pół łyżeczki: soli, pieprzu, słodkiej papryki, proszku pieczenia; 1/4 łyżeczki płatków chili",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ],
+            [
+                "papryka słodka"
+            ],
+            [
+                "proszek do pieczenia"
+            ],
+            [
+                "płatki chili"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 320,
+        "original_text": "3 łyżki wody - około 30 ml",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 320,
+        "original_text": "3 łyżki sosu sojowego - około 30 ml",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sos sojowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 320,
+        "original_text": "2 łyżki cukru trzcinowego - do 30 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier trzcinowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 320,
+        "original_text": "1 łyżka pasty gochujang - do 20 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pasta gochujang"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 320,
+        "original_text": "1 łyżka płynnego miodu - do 20 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "miód płynny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 320,
+        "original_text": "1 łyżka tartego czosnku - około 3 ząbki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 320,
+        "original_text": "1 łyżka tartego imbiru - około 15 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "imbir"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 320,
+        "original_text": "około 150 ml oleju roślinnego do smażenia",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 320,
+        "original_text": "prażony sezam; dymka ze szczypiorem; ryż; chili w płatkach; olej sezamowy",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sezam prażony"
+            ],
+            [
+                "dymka"
+            ],
+            [
+                "ryż"
+            ],
+            [
+                "chili w płatkach"
+            ],
+            [
+                "olej sezamowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 321,
+        "original_text": "wysokiej jakości surowy łosoś bez skóry",
+        "quantity": "300 g",
+        "normalized_text": [
+            [
+                "łosoś surowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 321,
+        "original_text": "sos sojowy",
+        "quantity": "3 łyżki",
+        "normalized_text": [
+            [
+                "sos sojowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 321,
+        "original_text": "ocet ryżowy",
+        "quantity": "1 łyżka",
+        "normalized_text": [
+            [
+                "ocet ryżowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 321,
+        "original_text": "olej sezamowy",
+        "quantity": "1 łyżka",
+        "normalized_text": [
+            [
+                "olej sezamowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 321,
+        "original_text": "sos sriracha",
+        "quantity": "1 łyżeczka",
+        "normalized_text": [
+            [
+                "sos sriracha"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 321,
+        "original_text": "czosnek",
+        "quantity": "3 ząbki",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 321,
+        "original_text": "siekany szczypiorek",
+        "quantity": "2 łyżki",
+        "normalized_text": [
+            [
+                "szczypiorek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 321,
+        "original_text": "sezam - najlepiej wcześniej uprażony",
+        "quantity": "1 łyżeczka",
+        "normalized_text": [
+            [
+                "sezam",
+                "sezam prażony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 321,
+        "original_text": "kawałek świeżego imbiru - można pominąć",
+        "quantity": "2 cm",
+        "normalized_text": [
+            [
+                "imbir"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 321,
+        "original_text": "ryż biały",
+        "quantity": "150 g - waga przed ugotowaniem",
+        "normalized_text": [
+            [
+                "ryż biały"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 321,
+        "original_text": "świeże, dojrzałe mango",
+        "quantity": "1 duży owoc",
+        "normalized_text": [
+            [
+                "mango"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 321,
+        "original_text": "dojrzałe awokado",
+        "quantity": "1 sztuka",
+        "normalized_text": [
+            [
+                "awokado"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 321,
+        "original_text": "mini pomidorki",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "pomidor mini"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 321,
+        "original_text": "czerwona kapusta świeża",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "kapusta czerwona"
+            ]
+        ]
+    }
+]

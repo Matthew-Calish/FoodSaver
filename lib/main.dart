@@ -3,9 +3,9 @@ import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:provider/provider.dart';
 import 'food/food_viewmodel.dart';
 import 'recipes/recipes_viewmodel.dart';
-import 'themes/mainTheme.dart';
+import 'themes/main_theme.dart';
 
-import 'rootScreen.dart';
+import 'root_screen.dart';
 
 void main() {
   runApp(
@@ -14,9 +14,13 @@ void main() {
         ChangeNotifierProvider(
           create: (context) => FoodViewModel(),
         ),
-        ChangeNotifierProvider(
-          create: (context) => RecipesViewModel(),
-        ),
+        ChangeNotifierProxyProvider<FoodViewModel, RecipesViewModel>(
+          create: (_) => RecipesViewModel(),
+          update: (_, foodVm, recipiesVm) {
+            recipiesVm!.updateFoodViewModel(foodVm);
+            return recipiesVm;
+          }
+        )
       ],
       child: const MyApp(),
     ),

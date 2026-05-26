@@ -1,4 +1,4 @@
-# Foodsaver
+<img width="1663" height="1137" alt="image" src="https://github.com/user-attachments/assets/8f3ebfec-8059-4c69-bd56-ee64f81c6fa8" /># Foodsaver
 
 Foodsaver to nowoczesna aplikacja mobilna stworzona w duchu idei Zero Waste. Pomaga użytkownikom efektywnie zarządzać domowymi zapasami żywności, kontrolować daty ważności produktów oraz odkrywać nowe przepisy kulinarne na podstawie tego, co aktualnie znajduje się w ich lodówce.
 
@@ -20,6 +20,9 @@ Foodsaver to nowoczesna aplikacja mobilna stworzona w duchu idei Zero Waste. Pom
 
 # Diagram przypadków użycia
 [Diagram](https://drive.google.com/file/d/1JdHCj8W3XwfKXEae4G97gfSRQZvGuAv9/view?usp=drive_link)
+
+# Koncepcja wizualna aplikacji
+[Figma](https://www.figma.com/design/jXnzTljSGhO3NrrnNabjv5/FoodSaver?node-id=0-1&t=vtYVs7qHf3augcY6-1)
 
 # Wymagania funkcjonalne i niefunkcjonalne
 ### Wymagania funkcjonalne
@@ -63,6 +66,89 @@ Foodsaver to nowoczesna aplikacja mobilna stworzona w duchu idei Zero Waste. Pom
 
     Aplikacja śledzi i wyświetla statystyki uratowanej żywności: liczbę produktów wykorzystanych przed upływem terminu, szacowaną wartość finansową.
 
+### Opis klas i metod
+
+#### Klasa MyApp
+Główny widżet aplikacji. Konfiguruje MaterialApp, ustawia główny motyw, polską lokalizację oraz definiuje RootScreen jako ekran startowy.
+
+#### Klasa RootScreen
+Główny ekran z BottomNavigationBar.
+
+#### Klasa FoodViewModel
+Zarządza stanem i logiką biznesową dla produktów spożywczych.
+
+- _initAndLoadFoods(): Inicjalizuje bazę danych i ładuje listę produktów.
+
+- addOrUpdateFood() / deleteFood(): Dodaje, aktualizuje lub usuwa produkt z bazy.
+
+- takePicture() / saveImageLocally(): Odpowiada za zrobienie zdjęcia aparatem i zapisanie go w pamięci urządzenia.
+
+- checkAndSetCategory(): Dopasowuje wpisaną przez użytkownika kategorię do predefiniowanej listy.
+
+- getProgressColor(): Zwraca odpowiedni kolor (zielony, żółty, czerwony) na podstawie liczby dni pozostałych do końca terminu ważności.
+
+- goToAddEditFoodScreen(): Obsługuje płynną nawigację z animacją do ekranu dodawania/edycji.
+
+#### Klasa FoodScreen
+Ekran wyświetlający listę produktów.
+
+- _buildContent(): Logika warunkowa wyświetlająca wskaźnik ładowania, komunikaty o błędach, pusty stan lub docelową listę produktów (używając FoodItemCard).
+
+- _buildTopMenu(): Wyświetla pasek z przyciskami do filtrowania i sortowania 
+
+#### Klasa AddEditFoodScreen
+Ekran służący do dodawania nowego lub edycji istniejącego produktu.
+
+- _categorySelector(): Pole tekstowe z autouzupełnianiem kategorii 
+
+- _dateSelectorsRow() / _selectDate(): Interfejs i logika do otwierania kalendarza i wyboru daty zakupu oraz terminu ważności.
+
+- _imagePicker(): Widżet wyświetlający wybrane zdjęcie, domyślną grafikę kategorii lub przycisk do otwarcia aparatu.
+
+- _saveButton(): Waliduje formularz i wywołuje zapis danych w FoodViewModel.
+
+#### Klasa FoodItemCard
+Widżet reprezentujący pojedynczy produkt na liście. Wzbogacony o wskaźnik paska postępu terminu ważności.
+
+- _actionButtons(): Przyciski akcji (edycja, usuwanie) na karcie.
+
+- _expirationStamp(): Znacznik wyświetlany, gdy produkt jest po terminie ważności.
+
+#### Klasa DataBase
+Klasa wykorzystująca wzorzec Singleton, służąca do zarządzania lokalną bazą danych SQLite.
+
+- initializeDB(): Inicjalizacja bazy
+
+- closeDB(): Zamyka połączenie z bazą danych
+
+- _createDatabase(): Wykonuje zapytanie SQL tworzące tabelę na podstawie schematu zdefiniowanego w FoodFields.
+
+- insertFood(): Dodaje nowy produkt do bazy danych. 
+
+- retrieveFood(): Pobiera wszystkie rekordy z bazy i mapuje je na listę obiektów FoodItem.
+
+- deleteFood(): Usuwa produkt z tabeli na podstawie jego unikalnego id.
+
+- updateFood(): Aktualizuje dane wskazanego produktu w bazie danych.
+
+#### Klasa FoodFields
+Klasa pełniąca funkcję słownika ze stałymi 
+
+
+#### Klasa FoodItem
+Główny model danych reprezentujący pojedynczy produkt spożywczy w aplikacji.
+
+- daysLeft (getter): Oblicza i zwraca różnicę w dniach między dzisiejszą datą a datą przydatności do spożycia.
+
+- isExpired (getter): Zwraca wartość true, jeśli daysLeft jest mniejsze od zera (produkt jest po terminie).
+
+- formattedExpirationDate (getter): Formatuje datę ważności do czytelnego tekstu w formacie DD.MM.YYYY.
+
+- remainingLifePercentage (getter): Oblicza ułamek (od 0.0 do 1.0) określający, jaki procent "życia" produktu pozostał od daty dodania do daty ważności, co jest wykorzystywane do renderowania paska postępu.
+
+- fromMap() / toMap(): Metody serializacji i deserializacji. Konwertują surowe dane pobrane z bazy SQLite (Map) na obiekt FoodItem oraz odwrotnie – z obiektu na Map podczas zapisu.
+
+
 ### Wymagania niefunkcjonalne
 1. Trwałość danych
 
@@ -93,4 +179,8 @@ Praca była organizowana na tablicy Kanban w GitHub Projects z podziałem na trz
 
 ![tablica kanban 2](https://i.imgur.com/YZVHdUD.png)
 
+#### Tydzień 3/4
+![tablica kanban 3](https://i.imgur.com/fCUHfkc.png)
 
+### Tydzień 5
+![tablica kanban 4](https://i.imgur.com/Av09ATC.png)

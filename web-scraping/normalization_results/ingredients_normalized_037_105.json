@@ -1,0 +1,531 @@
+[
+    {
+        "recipe_id": 202,
+        "original_text": "przyprawy i zioła: 1 listek laurowy; 1 płaska łyżeczka soli; pół płaskiej łyżeczki pieprzu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "liść laurowy"
+            ],
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 202,
+        "original_text": "do podania: pieczywo; natka pietruszki; kwaśna śmietana",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pieczywo"
+            ],
+            [
+                "natka pietruszki"
+            ],
+            [
+                "śmietana kwaśna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 203,
+        "original_text": "pulpa z pieczonej dyni hokkaido - gęsta",
+        "quantity": "600 g",
+        "normalized_text": [
+            [
+                "dynia hokkaido pieczona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 203,
+        "original_text": "dojrzały, duży banan",
+        "quantity": "140 g po zdjęciu skórki",
+        "normalized_text": [
+            [
+                "banan"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 203,
+        "original_text": "masło orzechowe - arachidowe bez dodatków",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "masło orzechowe arachidowe"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 203,
+        "original_text": "kakao - gorzkie, prawdziwe",
+        "quantity": "40 g",
+        "normalized_text": [
+            [
+                "kakao gorzkie"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 203,
+        "original_text": "czekolada gorzka 64%",
+        "quantity": "90 g",
+        "normalized_text": [
+            [
+                "czekolada gorzka 64%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 203,
+        "original_text": "erytrol lub cukier drobny",
+        "quantity": "50 g lub więcej",
+        "normalized_text": [
+            [
+                "erytrol",
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 203,
+        "original_text": "soda oczyszczona",
+        "quantity": "pół łyżeczki",
+        "normalized_text": [
+            [
+                "soda oczyszczona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 203,
+        "original_text": "orzechy pekan lub włoskie",
+        "quantity": "30 g",
+        "normalized_text": [
+            [
+                "orzech pekan",
+                "orzech włoski"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 203,
+        "original_text": "sól",
+        "quantity": "spora szczypta",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 204,
+        "original_text": "świeże kolby kukurydzy cukrowej (lub kukurydza z puszki)",
+        "quantity": "3 kolby lub 480 g kukurydzy konserwowej",
+        "normalized_text": [
+            [
+                "kukurydza cukrowa",
+                "kukurydza w puszce"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 204,
+        "original_text": "boczek surowy wędzony - w kawałku lub w plasterkach",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "boczek surowy wędzony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 204,
+        "original_text": "ziemniaki",
+        "quantity": "2-3 sztuki - 450 g",
+        "normalized_text": [
+            [
+                "ziemniak"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 204,
+        "original_text": "cebula",
+        "quantity": "1 średnia -150 g",
+        "normalized_text": [
+            [
+                "cebula"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 204,
+        "original_text": "marchew",
+        "quantity": "1 większa - 115 g",
+        "normalized_text": [
+            [
+                "marchew"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 204,
+        "original_text": "łodygi selera naciowego",
+        "quantity": "2-3 łodygi - 110 g",
+        "normalized_text": [
+            [
+                "seler naciowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 204,
+        "original_text": "domowy bulion drobiowy",
+        "quantity": "2 szklanki - 500 ml",
+        "normalized_text": [
+            [
+                "bulion drobiowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 204,
+        "original_text": "mleko",
+        "quantity": "1 szklanka - 250 ml",
+        "normalized_text": [
+            [
+                "mleko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 204,
+        "original_text": "śmietanka kremówka 30 %",
+        "quantity": "pół szklanki - 125 ml",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 30%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 204,
+        "original_text": "sól i pieprz",
+        "quantity": "po pół płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 204,
+        "original_text": "ostra papryka",
+        "quantity": "spora szczypta lub więcej",
+        "normalized_text": [
+            [
+                "papryka ostra"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 204,
+        "original_text": "szczypiorek świeży - do podania",
+        "quantity": "garść",
+        "normalized_text": [
+            [
+                "szczypiorek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 205,
+        "original_text": "jajka ugotowane na twardo",
+        "quantity": "4 sztuki",
+        "normalized_text": [
+            [
+                "jajko na twardo"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 205,
+        "original_text": "dojrzałe awokado",
+        "quantity": "1 sztuka",
+        "normalized_text": [
+            [
+                "awokado"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 205,
+        "original_text": "majonez",
+        "quantity": "30 g",
+        "normalized_text": [
+            [
+                "majonez"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 205,
+        "original_text": "oliwa",
+        "quantity": "2 łyżki",
+        "normalized_text": [
+            [
+                "oliwa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 205,
+        "original_text": "pomidorki koktajlowe",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "pomidor koktajlowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 205,
+        "original_text": "świeżo wyciśnięty sok z limonki",
+        "quantity": "2 łyżki lub więcej",
+        "normalized_text": [
+            [
+                "sok z limonki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 205,
+        "original_text": "świeża kolendra lub natka pietruszki",
+        "quantity": "garść",
+        "normalized_text": [
+            [
+                "kolendra",
+                "natka pietruszki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 205,
+        "original_text": "świeżo mielony pieprz i sól",
+        "quantity": "po 1/4 płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "pieprz"
+            ],
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 206,
+        "original_text": "2 szklanki mąki pszennej tortowej - 320 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 206,
+        "original_text": "150 g masła - 3/4 klasycznej kostki o wadze 200 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 206,
+        "original_text": "80 g cukru pudru - 4 czubate łyżki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 206,
+        "original_text": "1 średniej wielkości jajko - do 55 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 206,
+        "original_text": "do 1/3 łyżeczki aromatu - np. waniliowy",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "aromat",
+                "aromat waniliowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 207,
+        "original_text": "mąka pszenna wrocławska typ. 500",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "mąka pszenna wrocławska typ 500"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 207,
+        "original_text": "mąka pszenna krupczatka",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "mąka pszenna krupczatka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 207,
+        "original_text": "zimne masło lub kostka roślinna do pieczenia",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "masło",
+                "kostka roślinna do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 207,
+        "original_text": "żółtka małych jajek",
+        "quantity": "6 żółtek",
+        "normalized_text": [
+            [
+                "żółtko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 207,
+        "original_text": "cukier puder",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 207,
+        "original_text": "proszek do pieczenia",
+        "quantity": "1 łyżeczka",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 207,
+        "original_text": "kwaśne jabłka np. szara reneta",
+        "quantity": "1500 g całych",
+        "normalized_text": [
+            [
+                "jabłko kwaśne",
+                "jabłko szara reneta"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 207,
+        "original_text": "esencja lub pasta waniliowa",
+        "quantity": "łyżeczka",
+        "normalized_text": [
+            [
+                "esencja waniliowa",
+                "pasta waniliowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 207,
+        "original_text": "białka małych jajek",
+        "quantity": "6 białek - 180 g",
+        "normalized_text": [
+            [
+                "białko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 207,
+        "original_text": "cukier drobny",
+        "quantity": "220 g",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 207,
+        "original_text": "budyń śmietankowy lub waniliowy bez cukru",
+        "quantity": "2 saszetki - 2 x 40 g",
+        "normalized_text": [
+            [
+                "budyń śmietankowy",
+                "budyń waniliowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 207,
+        "original_text": "olej roślinny np. rzepakowy",
+        "quantity": "50 ml",
+        "normalized_text": [
+            [
+                "olej roślinny",
+                "olej rzepakowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 208,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "240 g - 1,5 szklanki",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 208,
+        "original_text": "młody szpinak - najlepiej baby",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "szpinak",
+                "szpinak baby"
+            ]
+        ]
+    }
+]

@@ -1,0 +1,523 @@
+[
+    {
+        "recipe_id": 441,
+        "original_text": "1 łyżka gotowej mieszanki przypraw gyros",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mieszanka przypraw gyros"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 441,
+        "original_text": "4 łyżki dobrego majonezu - około 80 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "majonez"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 441,
+        "original_text": "2 łyżki śmietany 18 % - około 40 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "śmietana 18%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 441,
+        "original_text": "1 ząbek czosnku - około 5 g - można pominąć",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 441,
+        "original_text": "2 -3 łyżki ulubionego ketchupu - łagodny lub ostry",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ketchup",
+                "ketchup łagodny",
+                "ketchup ostry"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 441,
+        "original_text": "40 g czerwonej cebuli - lub trochę więcej",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cebula czerwona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 441,
+        "original_text": "puszka kukurydzy konserwowej - 400 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "kukurydza konserwowa w puszce"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 441,
+        "original_text": "4 średnie ogórki konserwowe - 200 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ogórek konserwowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 441,
+        "original_text": "1 duża czerwona papryka - około 300 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "papryka czerwona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 442,
+        "original_text": "starty miąższ z dyni np. muscat de provence",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "miąższ z dyni",
+                "miąższ z dyni muscat de provence"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 442,
+        "original_text": "cebula - drobno posiekana",
+        "quantity": "180 g - 1 średnia",
+        "normalized_text": [
+            [
+                "cebula"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 442,
+        "original_text": "czosnek - przeciśnięty przez praskę",
+        "quantity": "3 ząbki",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 442,
+        "original_text": "śmietanka kremówka 30 %",
+        "quantity": "200 ml",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 30%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 442,
+        "original_text": "szpinak baby - można pominąć",
+        "quantity": "60 g - dwie garście",
+        "normalized_text": [
+            [
+                "szpinak baby"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 442,
+        "original_text": "tarty parmezan lub podobny ser",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "parmezan",
+                "ser"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 442,
+        "original_text": "oliwa z oliwek",
+        "quantity": "3 łyżki",
+        "normalized_text": [
+            [
+                "oliwa z oliwek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 442,
+        "original_text": "świeżo wyciśnięty sok z cytryny",
+        "quantity": "1-2 łyżki",
+        "normalized_text": [
+            [
+                "sok z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 442,
+        "original_text": "sól",
+        "quantity": "pół łyżeczki lub więcej",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 442,
+        "original_text": "świeżo mielony pieprz",
+        "quantity": "1/3 łyżeczki",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 442,
+        "original_text": "gałka muszkatołowa - można pominąć",
+        "quantity": "spora szczypta",
+        "normalized_text": [
+            [
+                "gałka muszkatołowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 442,
+        "original_text": "makaron np. pappardelle, czy fettuccine",
+        "quantity": "300 g - waga przed ugotowaniem",
+        "normalized_text": [
+            [
+                "makaron",
+                "makaron pappardelle",
+                "makaron fettuccine"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 442,
+        "original_text": "natka pietruszki",
+        "quantity": "do dekoracji",
+        "normalized_text": [
+            [
+                "natka pietruszki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 442,
+        "original_text": "parmezan tarty do podania",
+        "quantity": "dowolna ilość",
+        "normalized_text": [
+            [
+                "parmezan"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 443,
+        "original_text": "makaron pappardelle lub inny",
+        "quantity": "300 g - waga przed ugotowaniem",
+        "normalized_text": [
+            [
+                "makaron pappardelle",
+                "makaron"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 443,
+        "original_text": "pieczarki - najlepiej brązowe",
+        "quantity": "500 g",
+        "normalized_text": [
+            [
+                "pieczarka",
+                "pieczarka brązowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 443,
+        "original_text": "śmietanka kremówka 30 %",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 30%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 443,
+        "original_text": "cebula - polecam cukrową",
+        "quantity": "1 sztuka - 150 g",
+        "normalized_text": [
+            [
+                "cebula",
+                "cebula cukrowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 443,
+        "original_text": "czosnek",
+        "quantity": "3 ząbki",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 443,
+        "original_text": "sok z cytryny",
+        "quantity": "2 łyżki",
+        "normalized_text": [
+            [
+                "sok z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 443,
+        "original_text": "masło klarowane lub olej do smażenia",
+        "quantity": "30 g",
+        "normalized_text": [
+            [
+                "masło klarowane",
+                "olej"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 443,
+        "original_text": "natka pietruszki",
+        "quantity": "garść",
+        "normalized_text": [
+            [
+                "natka pietruszki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 443,
+        "original_text": "sól, pieprz i słodka papryka",
+        "quantity": "po pół płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ],
+            [
+                "papryka słodka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 443,
+        "original_text": "do podania: tarty parmezan",
+        "quantity": "30 g",
+        "normalized_text": [
+            [
+                "parmezan"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 444,
+        "original_text": "300 g mrożonych truskawek",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "truskawka mrożona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 444,
+        "original_text": "2 średnie banany - 200 g po obraniu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "banan"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 444,
+        "original_text": "2 łyżki mleka lub napoju roślinnego",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mleko",
+                "napój roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 444,
+        "original_text": "2 łyżki granoli - np. z owocami",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "granola",
+                "granola z owocami"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 444,
+        "original_text": "kilka świeżych owoców do dekoracji",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "owoc"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 445,
+        "original_text": "2 podwójne piersi z kurczaka - około 1200 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pierś z kurczaka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 445,
+        "original_text": "300 g sosu teriyaki - może być sklepowy",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sos teriyaki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 445,
+        "original_text": "2 łyżki oliwy lub innego oleju do smażenia",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "oliwa",
+                "olej"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 445,
+        "original_text": "2 łyżki prażonego sezamu - polecam jasny",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sezam prażony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 445,
+        "original_text": "garść siekanego szczypiorku",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "szczypiorek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 445,
+        "original_text": "ryż jaśminowy lub brązowy",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ryż jaśminowy",
+                "ryż brązowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 445,
+        "original_text": "gotowane brokuły",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "brokuł gotowany"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 446,
+        "original_text": "filety śledziowe a'la matjas z oleju",
+        "quantity": "300 g",
+        "normalized_text": [
+            [
+                "filet śledziowy a'la matjas w oleju"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 446,
+        "original_text": "czerwona cebula lub szalotka",
+        "quantity": "280 g - 2 średnie cebule",
+        "normalized_text": [
+            [
+                "cebula czerwona",
+                "szalotka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 446,
+        "original_text": "olej do smażenia",
+        "quantity": "5 łyżek",
+        "normalized_text": [
+            [
+                "olej"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 446,
+        "original_text": "orzechy włoskie",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "orzech włoski"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 446,
+        "original_text": "suszone śliwki bez pestek",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "śliwka suszona"
+            ]
+        ]
+    }
+]

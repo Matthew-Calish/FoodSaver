@@ -1,0 +1,541 @@
+[
+    {
+        "recipe_id": 76,
+        "original_text": "mielony udziec z indyka bez skóry",
+        "quantity": "500 g",
+        "normalized_text": [
+            [
+                "udziec z indyka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 76,
+        "original_text": "mała pszenna bułka np. kajzera",
+        "quantity": "1 sztuka",
+        "normalized_text": [
+            [
+                "bułka pszenna",
+                "kajzerka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 76,
+        "original_text": "średniej wielkości jajko",
+        "quantity": "1 sztuka - 55 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 76,
+        "original_text": "mąka pszenna np. uniwersalna",
+        "quantity": "około 20 g",
+        "normalized_text": [
+            [
+                "mąka pszenna",
+                "mąka pszenna uniwersalna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 76,
+        "original_text": "drobno siekany koperek",
+        "quantity": "mała garść",
+        "normalized_text": [
+            [
+                "koperek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 76,
+        "original_text": "świeży czosnek",
+        "quantity": "1 duży ząbek",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 76,
+        "original_text": "sól i pieprz",
+        "quantity": "po pół płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 76,
+        "original_text": "woda lub lekki bulion warzywny lub drobiowy",
+        "quantity": "1500 ml",
+        "normalized_text": [
+            [
+                "woda",
+                "bulion warzywny",
+                "bulion drobiowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 76,
+        "original_text": "ziemniaki",
+        "quantity": "350 g - ok. 3-4 sztuki",
+        "normalized_text": [
+            [
+                "ziemniak"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 76,
+        "original_text": "średnia marchew",
+        "quantity": "1 sztuka - 150 g",
+        "normalized_text": [
+            [
+                "marchew"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 76,
+        "original_text": "zielona część pora",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "por"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 76,
+        "original_text": "masło klarowane",
+        "quantity": "25 g",
+        "normalized_text": [
+            [
+                "masło klarowane"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 76,
+        "original_text": "śmietanka kremówka 30 %",
+        "quantity": "50 ml",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 30%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 76,
+        "original_text": "drobno siekany koperek",
+        "quantity": "spora garść",
+        "normalized_text": [
+            [
+                "koperek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 76,
+        "original_text": "świeżo wyciśnięty sok z cytryny",
+        "quantity": "2-3 łyżki",
+        "normalized_text": [
+            [
+                "sok z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 76,
+        "original_text": "oregano, sól i pieprz",
+        "quantity": "po pół łyżeczki lub więcej",
+        "normalized_text": [
+            [
+                "oregano"
+            ],
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 76,
+        "original_text": "kurkuma i gałka muszkatołowa",
+        "quantity": "po szczypcie",
+        "normalized_text": [
+            [
+                "kurkuma"
+            ],
+            [
+                "gałka muszkatołowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 77,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "220 g",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 77,
+        "original_text": "marchew starta na drobnych oczkach",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "marchew"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 77,
+        "original_text": "duże jajka",
+        "quantity": "4 sztuki - 240 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 77,
+        "original_text": "cukier zwykły lub drobny",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "cukier zwykły",
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 77,
+        "original_text": "olej roślinny",
+        "quantity": "150 ml",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 77,
+        "original_text": "kisiel \"słodka chwila\" np. smak morelowy",
+        "quantity": "30 g - 1 saszetka",
+        "normalized_text": [
+            [
+                "kisiel",
+                "kisiel smak morelowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 77,
+        "original_text": "proszek do pieczenia i soda oczyszczona",
+        "quantity": "po 1 płaskiej łyżeczce",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ],
+            [
+                "soda oczyszczona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 77,
+        "original_text": "sól",
+        "quantity": "spora szczypta",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 77,
+        "original_text": "biała czekolada",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "czekolada biała"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 77,
+        "original_text": "śmietanka kremówka 30 %",
+        "quantity": "70 g",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 30%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 78,
+        "original_text": "1 polędwiczka wieprzowa - około 450 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "polędwiczka wieprzowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 78,
+        "original_text": "300 g świeżych kurek",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "kurki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 78,
+        "original_text": "200 ml śmietanki 30 % - 4/5 szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "śmietanka 30%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 78,
+        "original_text": "1 średnia cebula - około 180 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cebula"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 78,
+        "original_text": "3 łyżki masła klarowanego - około 45 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło klarowane"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 78,
+        "original_text": "1 łyżka świeżo wyciśniętego soku z cytryny",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sok z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 78,
+        "original_text": "przyprawy i zioła: pół płaskiej łyżeczki soli; 1/3 płaskiej łyżeczki pieprzu; dwie gałązki tymianku; natka pietruszki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ],
+            [
+                "tymianek"
+            ],
+            [
+                "natka pietruszki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 78,
+        "original_text": "ewentualne dodatki: szafran lub kurkuma",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "szafran",
+                "kurkuma"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 79,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "160 g - 1 szklanka",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 79,
+        "original_text": "woda",
+        "quantity": "250 ml - 1 szklanka",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 79,
+        "original_text": "masło",
+        "quantity": "50 g - 1/4 kostki",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 79,
+        "original_text": "jajka",
+        "quantity": "3 średnie",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 79,
+        "original_text": "sól",
+        "quantity": "szczypta",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 79,
+        "original_text": "olej roślinny np. rzepakowy",
+        "quantity": "około 500 ml",
+        "normalized_text": [
+            [
+                "olej roślinny",
+                "olej rzepakowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 79,
+        "original_text": "sok z mandarynki lub cytryny",
+        "quantity": "3 łyżki",
+        "normalized_text": [
+            [
+                "sok z mandarynki",
+                "sok z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 79,
+        "original_text": "cukier puder",
+        "quantity": "80 g - 3 czubate łyżki",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 80,
+        "original_text": "1 kg mąki pszennej np. uniwersalnej lub tortowej - całe opakowanie",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna",
+                "mąka pszenna uniwersalna",
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 80,
+        "original_text": "niecałe 500 ml gorącej wody - około 2 szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 80,
+        "original_text": "1 małe jajko - do 50 g po rozbiciu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 80,
+        "original_text": "2 łyżki oleju roślinnego - można pominąć",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 80,
+        "original_text": "1 płaska łyżeczka soli",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 80,
+        "original_text": "500 g wołowiny zmielonej - np. łopatka lub rostbef",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "wołowina mielona",
+                "wołowina mielona łopatka",
+                "wołowina mielona rostbef"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 80,
+        "original_text": "500 g wieprzowiny mielonej - np. łopatka lub karkówka",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "wieprzowina mielona",
+                "wieprzowina mielona łopatka",
+                "wieprzowina mielona karkówka"
+            ]
+        ]
+    }
+]

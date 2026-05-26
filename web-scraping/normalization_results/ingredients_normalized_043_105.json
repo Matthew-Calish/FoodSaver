@@ -1,0 +1,532 @@
+[
+    {
+        "recipe_id": 239,
+        "original_text": "średniej wielkości jajka",
+        "quantity": "4 sztuki - około 230 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 239,
+        "original_text": "kakao",
+        "quantity": "40 g",
+        "normalized_text": [
+            [
+                "kakao"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 239,
+        "original_text": "erytrol - można pominąć",
+        "quantity": "20 g lub więcej",
+        "normalized_text": [
+            [
+                "erytrol"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 239,
+        "original_text": "dropsy z czekolady deserowej",
+        "quantity": "30 g",
+        "normalized_text": [
+            [
+                "dropsy z czekolady deserowej"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 239,
+        "original_text": "chipsy bananowe",
+        "quantity": "30 g",
+        "normalized_text": [
+            [
+                "chipsy bananowe"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 240,
+        "original_text": "600 g filetów rybnych bez skóry np. dorsz lub sandacz",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "filet rybny",
+                "dorsz",
+                "sandacz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 240,
+        "original_text": "800 ml wody - trochę ponad 3 szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 240,
+        "original_text": "1 puszka pomidorów krojonych - 400 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pomidor krojony w puszce"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 240,
+        "original_text": "100 g czerwonej cebuli - 1 mała",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cebula czerwona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 240,
+        "original_text": "100 g selera naciowego - 2 łodygi",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "seler naciowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 240,
+        "original_text": "10 cm środkowej części pora - około 80 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "por"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 240,
+        "original_text": "150 g marchewki - 1 duża sztuka",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "marchewka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 240,
+        "original_text": "4 ząbki czosnku - około 20 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 240,
+        "original_text": "2 łyżki koncentratu pomidorowego",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "koncentrat pomidorowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 240,
+        "original_text": "2 łyżki oliwy lub innego oleju do smażenia",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "oliwa",
+                "olej"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 240,
+        "original_text": "2 łyżki masła klarowanego",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło klarowane"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 240,
+        "original_text": "2-3 łyżki świeżo wyciśniętego soku z limonki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sok z limonki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 240,
+        "original_text": "natka pietruszki lub kolendra",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "natka pietruszki",
+                "kolendra"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 240,
+        "original_text": "przyprawy i zioła: 2 listki laurowe; pół łyżeczki soli; 1/3 płaskiej łyżeczki pieprzu; po szczypcie kminu i chili w płatkach",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "liść laurowy"
+            ],
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ],
+            [
+                "kmin"
+            ],
+            [
+                "chili w płatkach"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 241,
+        "original_text": "ser twarogowy mielony chudy lub półtłusty",
+        "quantity": "1 kg",
+        "normalized_text": [
+            [
+                "twaróg mielony chudy",
+                "twaróg mielony półtłusty"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 241,
+        "original_text": "duże jajka",
+        "quantity": "5 sztuk - 300 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 241,
+        "original_text": "odżywka białkowa naturalna",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "odżywka białkowa naturalna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 241,
+        "original_text": "erytrol",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "erytrol"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 241,
+        "original_text": "skrobia ziemniaczana",
+        "quantity": "40 g",
+        "normalized_text": [
+            [
+                "skrobia ziemniaczana"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 241,
+        "original_text": "borówka amerykańska",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "borówka amerykańska"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 241,
+        "original_text": "brzoskwinie z puszki",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "brzoskwinia w puszce"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 242,
+        "original_text": "karczek wieprzowy - karkowe",
+        "quantity": "800 g - 6 grubych plastrów",
+        "normalized_text": [
+            [
+                "karczek wieprzowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 242,
+        "original_text": "miód płynny",
+        "quantity": "1 łyżka",
+        "normalized_text": [
+            [
+                "miód płynny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 242,
+        "original_text": "sól i pieprz",
+        "quantity": "po 1 płaskiej łyżeczce",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 242,
+        "original_text": "majeranek i czosnek suszony",
+        "quantity": "po 1 płaskiej łyżce",
+        "normalized_text": [
+            [
+                "majeranek"
+            ],
+            [
+                "czosnek suszony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 242,
+        "original_text": "sos sojowy",
+        "quantity": "4 łyżki",
+        "normalized_text": [
+            [
+                "sos sojowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 242,
+        "original_text": "woda lub dowolny bulion",
+        "quantity": "100 ml",
+        "normalized_text": [
+            [
+                "woda",
+                "bulion"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 242,
+        "original_text": "suszonej śliwki lub morele",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "śliwka suszona",
+                "morela suszona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 242,
+        "original_text": "żurawina świeża lub mrożona",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "żurawina świeża",
+                "żurawina mrożona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 242,
+        "original_text": "gałązki rozmarynu lub tymianku",
+        "quantity": "2-3",
+        "normalized_text": [
+            [
+                "rozmaryn",
+                "tymianek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 243,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "120 g",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 243,
+        "original_text": "masło lub kostka roślinna do pieczenia",
+        "quantity": "80 g",
+        "normalized_text": [
+            [
+                "masło",
+                "kostka roślinna do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 243,
+        "original_text": "budyń śmietankowy bez cukru",
+        "quantity": "40 g - 1 saszetka",
+        "normalized_text": [
+            [
+                "budyń śmietankowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 243,
+        "original_text": "żółtka średnich jajek",
+        "quantity": "2 sztuki - 30 g",
+        "normalized_text": [
+            [
+                "żółtko jajka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 243,
+        "original_text": "cukier puder",
+        "quantity": "20 g",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 243,
+        "original_text": "proszek do pieczenia",
+        "quantity": "pół łyżeczki",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 243,
+        "original_text": "twaróg półtłusty lub mielony z wiaderka",
+        "quantity": "1 kg",
+        "normalized_text": [
+            [
+                "twaróg półtłusty",
+                "twaróg mielony z wiaderka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 243,
+        "original_text": "białka średnich jajek",
+        "quantity": "2 sztuki - 80 g",
+        "normalized_text": [
+            [
+                "białko jajka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 243,
+        "original_text": "średniej wielkości jajka",
+        "quantity": "2 sztuki - 110 g",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 243,
+        "original_text": "mleko skondensowane słodzone",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "mleko skondensowane słodzone"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 243,
+        "original_text": "cukier drobny",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 243,
+        "original_text": "budyń śmietankowy bez cukru",
+        "quantity": "40 g - 1 saszetka",
+        "normalized_text": [
+            [
+                "budyń śmietankowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 243,
+        "original_text": "jagody leśne lub borówki",
+        "quantity": "400 g lub więcej",
+        "normalized_text": [
+            [
+                "jagoda leśna",
+                "borówka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 243,
+        "original_text": "kisiel \"słodka chwila\" np. smak cytryna",
+        "quantity": "30 g - 1 saszetka",
+        "normalized_text": [
+            [
+                "kisiel cytrynowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 243,
+        "original_text": "woda",
+        "quantity": "100 ml",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    }
+]

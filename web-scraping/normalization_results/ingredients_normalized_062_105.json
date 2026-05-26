@@ -1,0 +1,527 @@
+[
+    {
+        "recipe_id": 351,
+        "original_text": "200 ml śmietanki kremówki 30 % - nie z lodówki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 30%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 351,
+        "original_text": "przyprawy: 1/4 płaskiej łyżeczki soli i spora szczypta pieprzu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 351,
+        "original_text": "200 g ulubionego makaronu - waga przed ugotowaniem",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "makaron"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 351,
+        "original_text": "garść świeżo siekanej natki pietruszki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "natka pietruszki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 352,
+        "original_text": "filet z łososia bez skóry",
+        "quantity": "550 g",
+        "normalized_text": [
+            [
+                "łosoś filet"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 352,
+        "original_text": "ziemniaki",
+        "quantity": "250 g",
+        "normalized_text": [
+            [
+                "ziemniak"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 352,
+        "original_text": "pomidorki mini",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "pomidorek mini"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 352,
+        "original_text": "brokuł",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "brokuł"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 352,
+        "original_text": "cukinia - najlepiej młoda",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "cukinia",
+                "cukinia młoda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 352,
+        "original_text": "masło",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 352,
+        "original_text": "czosnek swieży",
+        "quantity": "2 ząbki",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 352,
+        "original_text": "tymianek lub oregano",
+        "quantity": "1/3 łyżeczki",
+        "normalized_text": [
+            [
+                "tymianek",
+                "oregano"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 352,
+        "original_text": "sól i pieprz",
+        "quantity": "po 1/4 łyżeczki",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 352,
+        "original_text": "limonka do skropienia dania",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "limonka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 352,
+        "original_text": "sól i pieprz - w razie potrzeby",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 352,
+        "original_text": "świeże listki bazylii lub inne zioła",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "bazylia",
+                "zioło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 353,
+        "original_text": "4 niepełne szklanki mąki pszennej uniwersalnej - 650 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna uniwersalna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 353,
+        "original_text": "100 g prawdziwego masła - pół klasycznej kostki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 353,
+        "original_text": "150 g cukru drobnego",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 353,
+        "original_text": "4 żółtka sporych jajek - około 70 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "żółtko jaja"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 353,
+        "original_text": "250 ml mleka - 1 szklanka",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mleko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 353,
+        "original_text": "40 g świeżych drożdży lub 14 g drożdży instant",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "drożdże świeże",
+                "drożdże instant"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 353,
+        "original_text": "6 dojrzałych, świeżych moreli",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "morela"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 353,
+        "original_text": "80 g mąki pszennej uniwersalnej - pół szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna uniwersalna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 353,
+        "original_text": "50 g masła - 1/4 klasycznej kostki o wadze 200 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 353,
+        "original_text": "50 g cukru drobnego",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 353,
+        "original_text": "90 g cukru pudru - niecałe pół szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 353,
+        "original_text": "20 ml świeżo wyciśniętego soku z cytryny - 2 łyżki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sok z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 354,
+        "original_text": "pieczona dynia - pulpa",
+        "quantity": "500 g",
+        "normalized_text": [
+            [
+                "dynia pieczona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 354,
+        "original_text": "pomidor suszony z oleju",
+        "quantity": "70 g",
+        "normalized_text": [
+            [
+                "pomidor suszony w oleju"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 354,
+        "original_text": "olej np. ze słoika z suszonymi pomidorami",
+        "quantity": "3 łyżki",
+        "normalized_text": [
+            [
+                "olej"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 354,
+        "original_text": "czosnek",
+        "quantity": "1 ząbek",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 354,
+        "original_text": "sok z limonki lub ocet balsamiczny",
+        "quantity": "1 łyżka",
+        "normalized_text": [
+            [
+                "sok z limonki",
+                "ocet balsamiczny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 354,
+        "original_text": "sól",
+        "quantity": "1/3 płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 354,
+        "original_text": "pieprz i chili",
+        "quantity": "po sporej szczypcie",
+        "normalized_text": [
+            [
+                "pieprz"
+            ],
+            [
+                "chili"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 354,
+        "original_text": "świeża natka pietruszki",
+        "quantity": "2 łyżki",
+        "normalized_text": [
+            [
+                "natka pietruszki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 355,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "160 g - 1 szklanka",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 355,
+        "original_text": "bardzo duże jajka",
+        "quantity": "2 sztuki - 140 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 355,
+        "original_text": "czekolada deserowa",
+        "quantity": "100 g - 1 tabliczka",
+        "normalized_text": [
+            [
+                "czekolada deserowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 355,
+        "original_text": "masło",
+        "quantity": "120 g",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 355,
+        "original_text": "erytrol lub mniej cukru",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "erytrol",
+                "cukier"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 355,
+        "original_text": "proszek do pieczenia i soda oczyszczona",
+        "quantity": "po 1 płaskiej łyżeczce",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ],
+            [
+                "soda oczyszczona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 355,
+        "original_text": "wiśnie",
+        "quantity": "300 g",
+        "normalized_text": [
+            [
+                "wiśnia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 356,
+        "original_text": "6 jajek - wybieram największe sztuki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 356,
+        "original_text": "3 łyżki siekanego szczypiorku",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "szczypiorek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 356,
+        "original_text": "1 łyżeczka ulubionego majonezu - do 10 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "majonez"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 356,
+        "original_text": "3 łyżki bułki tartej",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "bułka tarta"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 356,
+        "original_text": "po sporej szczypcie soli i pieprzu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 356,
+        "original_text": "łyżka masła klarowanego - do smażenia",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło klarowane"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 356,
+        "original_text": "ewentualne dodatki: papryka lub pieczarki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "papryka",
+                "pieczarka"
+            ]
+        ]
+    }
+]

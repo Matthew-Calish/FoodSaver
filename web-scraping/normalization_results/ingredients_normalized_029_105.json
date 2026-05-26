@@ -1,0 +1,516 @@
+[
+    {
+        "recipe_id": 158,
+        "original_text": "150 g jogurtu greckiego - można dać też gęsty skyr",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jogurt grecki",
+                "skyr gęsty"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 158,
+        "original_text": "100 g ulubionego majonezu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "majonez"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 158,
+        "original_text": "2 łyżki papryki chipotle w sosie adobo",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "papryka chipotle w sosie adobo"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 158,
+        "original_text": "1 duży ząbek czosnku - około 7 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 158,
+        "original_text": "1 łyżka miodu lub syropu klonowego",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "miód",
+                "syrop klonowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 158,
+        "original_text": "1 łyżka świeżo wyciśniętego soku z limonki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sok z limonki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 158,
+        "original_text": "1 łyżka dobrej jakości oliwy",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "oliwa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 158,
+        "original_text": "po sporej szczypie soli i pieprzu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 159,
+        "original_text": "duża polędwiczka wieprzowa",
+        "quantity": "1 sztuka - 600 g",
+        "normalized_text": [
+            [
+                "polędwiczka wieprzowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 159,
+        "original_text": "suszone śliwki",
+        "quantity": "24 sztuki - 140 g",
+        "normalized_text": [
+            [
+                "śliwka suszona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 159,
+        "original_text": "ser camembert",
+        "quantity": "120 g - 1 opakowanie",
+        "normalized_text": [
+            [
+                "ser camembert"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 159,
+        "original_text": "musztarda sarepska",
+        "quantity": "40 g",
+        "normalized_text": [
+            [
+                "musztarda sarepska"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 159,
+        "original_text": "boczek surowy wędzony w plasterkach",
+        "quantity": "390 g - 24 plasterki",
+        "normalized_text": [
+            [
+                "boczek surowy wędzony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 160,
+        "original_text": "2 kg małych ogórków gruntowych - lub trochę więcej",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ogórek gruntowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 160,
+        "original_text": "2 kolby kukurydzy cukrowej",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "kukurydza cukrowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 160,
+        "original_text": "70 g soli - kamienna lub zwykła",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sól kamienna",
+                "sól zwykła"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 160,
+        "original_text": "8 sporych ząbków czosnku",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 160,
+        "original_text": "2 łyżeczki chili - u mnie w płatkach",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "chili w płatkach"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 160,
+        "original_text": "400 ml octu spirytusowego 10 % - 1 i 3/5 szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ocet spirytusowy 10%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 160,
+        "original_text": "300 ml wody - 1 i 1/5 szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 160,
+        "original_text": "300 g cukru - około 1 szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 160,
+        "original_text": "4 łyżki oleju roślinnego",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 160,
+        "original_text": "4 ziarna ziela angielskiego",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ziele angielskie"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 160,
+        "original_text": "2 listki laurowe",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "liść laurowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 160,
+        "original_text": "1 łyżeczka ziaren czarnego pieprzu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pieprz czarny ziarnisty"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 161,
+        "original_text": "duże bułki do burgerów",
+        "quantity": "2 sztuki",
+        "normalized_text": [
+            [
+                "bułka do burgerów"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 161,
+        "original_text": "ser halloumi",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "ser halloumi"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 161,
+        "original_text": "karmelizowana cebula",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "cebula karmelizowana"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 161,
+        "original_text": "pomidor duży - plastry",
+        "quantity": "80 g",
+        "normalized_text": [
+            [
+                "pomidor"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 161,
+        "original_text": "musztarda",
+        "quantity": "10 g",
+        "normalized_text": [
+            [
+                "musztarda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 161,
+        "original_text": "majonez",
+        "quantity": "15 g",
+        "normalized_text": [
+            [
+                "majonez"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 161,
+        "original_text": "sałata zwykła lub rzymska",
+        "quantity": "kilka listków",
+        "normalized_text": [
+            [
+                "sałata zwykła",
+                "sałata rzymska"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 162,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "120 g",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 162,
+        "original_text": "średniej wielkości jajka - wyjęte wcześniej z lodówki",
+        "quantity": "4 sztuki - 210 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 162,
+        "original_text": "olej roślinny",
+        "quantity": "70 ml",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 162,
+        "original_text": "cukier drobny",
+        "quantity": "120 g",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 162,
+        "original_text": "kakao",
+        "quantity": "20 g",
+        "normalized_text": [
+            [
+                "kakao"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 162,
+        "original_text": "proszek do pieczenia",
+        "quantity": "1 płaska łyżeczka",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 162,
+        "original_text": "śmietanka kremówka 36 %",
+        "quantity": "1000 ml",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 36%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 162,
+        "original_text": "cukier puder",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 162,
+        "original_text": "glukoza (lub 2 saszetki śmietan fix)",
+        "quantity": "2 czubate łyżki",
+        "normalized_text": [
+            [
+                "glukoza",
+                "śmietan-fix"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 162,
+        "original_text": "gotowe mini bezy - domowe lub sklepowe",
+        "quantity": "80 g",
+        "normalized_text": [
+            [
+                "beza mini",
+                "beza domowa",
+                "beza sklepowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 162,
+        "original_text": "dżem z czarnej porzeczki",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "dżem z czarnej porzeczki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 162,
+        "original_text": "czekolada gorzka lub deserowa - starta",
+        "quantity": "80 g",
+        "normalized_text": [
+            [
+                "czekolada gorzka",
+                "czekolada deserowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 163,
+        "original_text": "2 szklanki mąki pszennej np. tortowej - 320 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna",
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 163,
+        "original_text": "1 szklanka mleka (może być roślinne) - 250 ml",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mleko",
+                "mleko roślinne"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 163,
+        "original_text": "200 młodego i świeżego rabarbaru - około 2 łodygi",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "rabarbar"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 163,
+        "original_text": "40 g świeżych drożdży lub 14 g drożdży instant",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "drożdże świeże",
+                "drożdże instant"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 163,
+        "original_text": "2 duże jajka - około 120 g po rozbiciu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 163,
+        "original_text": "3 łyżki cukru - minimum 30 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier"
+            ]
+        ]
+    }
+]

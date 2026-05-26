@@ -1,0 +1,539 @@
+[
+    {
+        "recipe_id": 369,
+        "original_text": "przyprawy: po łyżce majeranku, słodkiej papryki i oregano; po pół płaskiej łyżeczki soli, pieprzu i chili",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "majeranek"
+            ],
+            [
+                "papryka słodka"
+            ],
+            [
+                "oregano"
+            ],
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ],
+            [
+                "chili"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 370,
+        "original_text": "260 g mąki pszennej tortowej - trochę ponad 1,5 szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 370,
+        "original_text": "200 g masła - 1 klasyczna kostka",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 370,
+        "original_text": "1 saszetka budyniu waniliowego bez cukru - około 40 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "budyń waniliowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 370,
+        "original_text": "50 g maku niebieskiego - 5 pełnych łyżek",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mak niebieski"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 370,
+        "original_text": "100 g cukru pudru - około pół szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 370,
+        "original_text": "2 małe jajka - do 100 g po rozbiciu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 370,
+        "original_text": "skórka otarta z jednej cytryny - do 25 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "skórka z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 371,
+        "original_text": "130 g kaszy jaglanej (waga przed ugotowaniem) - około pół szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "kasza jaglana"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 371,
+        "original_text": "380 ml mleka lub napoju roślinnego - około 1,5 szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mleko",
+                "napój roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 371,
+        "original_text": "300 g truskawek, malin lub jagód",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "truskawka",
+                "malina",
+                "jagoda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 371,
+        "original_text": "3 łyżki cukru lub miodu (u mnie erytrol) - około 30 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier",
+                "miód",
+                "erytrol"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 372,
+        "original_text": "śliwki świeże",
+        "quantity": "1 kg - waga przed usunięciem pestek",
+        "normalized_text": [
+            [
+                "śliwka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 372,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "500 g - pół opakowania",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 372,
+        "original_text": "olej roślinny np. rzepakowy",
+        "quantity": "250 ml - 1 szkalka",
+        "normalized_text": [
+            [
+                "olej roślinny",
+                "olej rzepakowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 372,
+        "original_text": "średniej wielkości jajka",
+        "quantity": "8 sztuk - 450 g łącznie po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 372,
+        "original_text": "cukier zwykły lub drobny",
+        "quantity": "180 g",
+        "normalized_text": [
+            [
+                "cukier zwykły",
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 372,
+        "original_text": "proszek do pieczenia",
+        "quantity": "3 płaskie łyżeczki",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 372,
+        "original_text": "aromat np. waniliowy",
+        "quantity": "pół łyżeczki",
+        "normalized_text": [
+            [
+                "aromat",
+                "aromat waniliowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 372,
+        "original_text": "kisiel \"słodka chwila\" np. smak morela",
+        "quantity": "30 g - 1 saszetka",
+        "normalized_text": [
+            [
+                "kisiel słodka chwila",
+                "kisiel morelowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 373,
+        "original_text": "500 g dojrzałych, ulubionych pomidorów",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pomidor"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 373,
+        "original_text": "30 g czerwonej cebuli - mały kawałek",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cebula czerwona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 373,
+        "original_text": "po dwie łyżki świeżo siekanej bazylii i natki pietruszki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "bazylia"
+            ],
+            [
+                "natka pietruszki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 373,
+        "original_text": "2 łyżeczki soku z cytryny lub z limonki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sok z cytryny",
+                "sok z limonki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 373,
+        "original_text": "2 łyżeczki octu winnego lub jabłkowego",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ocet winny",
+                "ocet jabłkowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 373,
+        "original_text": "10 g tartego parmezanu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "parmezan"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 373,
+        "original_text": "1 łyżka ulubionej oliwy",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "oliwa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 373,
+        "original_text": "spora szczypta świeżo mielonego pieprzu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 374,
+        "original_text": "kawałki dyni hokkaido ze skórą",
+        "quantity": "500 g",
+        "normalized_text": [
+            [
+                "dynia hokkaido"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 374,
+        "original_text": "papryka czerwona, żółta lub pomarańczowa",
+        "quantity": "180 g - 1 sztuka",
+        "normalized_text": [
+            [
+                "papryka czerwona",
+                "papryka żółta",
+                "papryka pomarańczowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 374,
+        "original_text": "marchew",
+        "quantity": "2 małe - 150 g",
+        "normalized_text": [
+            [
+                "marchew"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 374,
+        "original_text": "główka czosnku",
+        "quantity": "1 cała",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 374,
+        "original_text": "cebula",
+        "quantity": "1 mniejsza - 100 g",
+        "normalized_text": [
+            [
+                "cebula"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 374,
+        "original_text": "dowolny domowy bulion - u mnie wołowy",
+        "quantity": "500 ml",
+        "normalized_text": [
+            [
+                "bulion",
+                "bulion wołowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 374,
+        "original_text": "oliwa",
+        "quantity": "3 łyżki",
+        "normalized_text": [
+            [
+                "oliwa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 374,
+        "original_text": "sól",
+        "quantity": "pół płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 374,
+        "original_text": "pieprz",
+        "quantity": "1/3 płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 374,
+        "original_text": "tymianek lub rozmaryn",
+        "quantity": "1 gałązka",
+        "normalized_text": [
+            [
+                "tymianek",
+                "rozmaryn"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 375,
+        "original_text": "1 szklanka mąki pszennej np. tortowej - 160 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna",
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 375,
+        "original_text": "2 saszetki budyniu śmietankowego bez cukru - 2 x 40 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "budyń śmietankowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 375,
+        "original_text": "150 g cukru drobnego - około pół szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 375,
+        "original_text": "200 ml oleju roślinnego np. rzepakowego - 4/5 szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "olej roślinny",
+                "olej rzepakowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 375,
+        "original_text": "4 duże lub 5 małych jajek - do 250 g po rozbiciu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 375,
+        "original_text": "skórka otarta z dużej cytryny",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "skórka z cytryny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 375,
+        "original_text": "1 łyżeczka proszku do pieczenia - do 5 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 375,
+        "original_text": "1/3 łyżeczki aromatu cytrynowego - można pominąć",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "aromat cytrynowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 376,
+        "original_text": "80 g bagietki - krojona na 8 kromek",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "bagietka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 376,
+        "original_text": "120 g łososia wędzonego na zimno",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "łosoś wędzony na zimno"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 376,
+        "original_text": "80 g serka poszystego np. naturalnego",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "serek puszysty",
+                "serek naturalny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 376,
+        "original_text": "do 40 g świeżego ogórka np. szklarniowego",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ogórek",
+                "ogórek szklarniowy"
+            ]
+        ]
+    }
+]

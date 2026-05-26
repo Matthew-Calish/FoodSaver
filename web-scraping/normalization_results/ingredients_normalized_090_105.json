@@ -1,0 +1,522 @@
+[
+    {
+        "recipe_id": 507,
+        "original_text": "lukier domowy np. cytrynowy",
+        "quantity": "dowolna ilość",
+        "normalized_text": [
+            [
+                "lukier",
+                "lukier cytrynowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 507,
+        "original_text": "polewa czekoladowa",
+        "quantity": "dowolna ilość",
+        "normalized_text": [
+            [
+                "polewa czekoladowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 508,
+        "original_text": "herbatniki typu petit beurre - nie twarde",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "herbatnik petit beurre"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 508,
+        "original_text": "ryż lub pszenica preparowana - dmuchana",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "ryż",
+                "pszenica preparowana dmuchana"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 508,
+        "original_text": "masło",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 508,
+        "original_text": "kajmak z puszki - masa krówkowa",
+        "quantity": "300 g",
+        "normalized_text": [
+            [
+                "kajmak w puszce",
+                "masa krówkowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 508,
+        "original_text": "herbatniki typu petit beurre - nie twarde",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "herbatnik petit beurre"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 508,
+        "original_text": "śmietanka kremówka 30 %",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 30%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 508,
+        "original_text": "czekolada deserowa",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "czekolada deserowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 508,
+        "original_text": "czekolada mleczna",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "czekolada mleczna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 508,
+        "original_text": "kakao",
+        "quantity": "10 g",
+        "normalized_text": [
+            [
+                "kakao"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 508,
+        "original_text": "śmietanka kremówka 30 % - schłodzona",
+        "quantity": "300 g",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 30%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 508,
+        "original_text": "serek mascarpone - z lodówki",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "serek mascarpone"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 508,
+        "original_text": "cukier puder",
+        "quantity": "80 g",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 508,
+        "original_text": "mleko w proszku",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "mleko w proszku"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 509,
+        "original_text": "200 g ciasteczek typu digestive (owsiane, pełnoziarniste)",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ciasteczko digestive",
+                "ciasteczko owsiane",
+                "ciasteczko pełnoziarniste"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 509,
+        "original_text": "70 g prawdziwego, miękkiego masła",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 509,
+        "original_text": "2 klasyczne galaretki malinowe",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "galaretka malinowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 509,
+        "original_text": "2,5 szklanki wrzącej wody - 625 ml",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "woda wrząca"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 509,
+        "original_text": "400 g świeżych lub mrożonych malin",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "malina",
+                "malina mrożona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 509,
+        "original_text": "500 ml śmietanki kremówki 30 % - mocno schłodzona",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 30%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 509,
+        "original_text": "250 g serka mascarpone - mocno schłodzony",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "serek mascarpone"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 509,
+        "original_text": "50 g cukru pudru - około 3 łyżki bez czuba",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 509,
+        "original_text": "1 laska wanilii lub łyżeczka pasty albo esencji waniliowej",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "wanilia laska",
+                "pasta waniliowa",
+                "esencja waniliowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 509,
+        "original_text": "50-70 ml wrzącej wody",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "woda wrząca"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 509,
+        "original_text": "2 łyżeczki żelatyny w proszku",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "żelatyna w proszku"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 509,
+        "original_text": "50 g mini bez - domowe lub sklepowe",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "beza mini",
+                "beza domowa",
+                "beza sklepowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 509,
+        "original_text": "30 g prażonych płatków migdałów",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "płatki migdałów prażone"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 510,
+        "original_text": "400 g świeżych kurek - lub nieco więcej",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "kurki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 510,
+        "original_text": "200 g makaronu np. penne - waga przed ugotowaniem",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "makaron penne"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 510,
+        "original_text": "1 młoda cebula - około 140 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cebula młoda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 510,
+        "original_text": "100 ml śmietanki kremówki 30 % - nie z lodówki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 30%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 510,
+        "original_text": "50 g masła klarowanego - około 3 pełne łyżki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło klarowane"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 510,
+        "original_text": "garść drobno siekanej, świeżej natki pietruszki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "natka pietruszki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 510,
+        "original_text": "przyprawy: pół łyżeczki soli, 1/3 łyżeczki pieprzu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 510,
+        "original_text": "ewentualne dodatki: łyżeczka soku z cytryny lub kapary; czosnek; parmezan",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sok z cytryny",
+                "kapary",
+                "czosnek",
+                "parmezan"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 511,
+        "original_text": "260 g mąki pszennej uniwersalnej - trochę ponad 1,5 szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna uniwersalna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 511,
+        "original_text": "230 ml mleka - niecała szklanka",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mleko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 511,
+        "original_text": "25 g świeżych drożdży lub 7 g drożdży instant",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "drożdże świeże",
+                "drożdże instant"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 511,
+        "original_text": "1 małe jajko - około 50-55 g po rozbiciu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 511,
+        "original_text": "2 łyżki cukru drobnego - do 30 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 511,
+        "original_text": "30 g masła do smażenia - najlepiej klarowanego",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło klarowane"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 511,
+        "original_text": "18 małych śliwek węgierek - około 300 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "śliwka węgierka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 511,
+        "original_text": "do podania: cukier puder",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 512,
+        "original_text": "mały owoc granatu",
+        "quantity": "1 sztuka",
+        "normalized_text": [
+            [
+                "owoc granatu"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 512,
+        "original_text": "ser feta",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "ser feta"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 512,
+        "original_text": "sałata np. rzymska lub karbowana",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "sałata",
+                "sałata rzymska",
+                "sałata karbowana"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 512,
+        "original_text": "czerwona cebula",
+        "quantity": "40 g - połowa małej",
+        "normalized_text": [
+            [
+                "cebula czerwona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 512,
+        "original_text": "orzechy włoskie lub pekan",
+        "quantity": "70 g",
+        "normalized_text": [
+            [
+                "orzechy włoskie",
+                "orzechy pekan"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 512,
+        "original_text": "listki bazylii - można pominąć",
+        "quantity": "mała garść",
+        "normalized_text": [
+            [
+                "listki bazylii"
+            ]
+        ]
+    }
+]

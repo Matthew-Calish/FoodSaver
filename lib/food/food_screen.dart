@@ -1,7 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
+import '../common/widgets.dart';
 import 'food_viewmodel.dart';
-import 'foodItemCard.dart';
+import 'food_item_card.dart';
 import 'package:foodsaver/database/food_item.dart';
 import 'add&edit_food_screen.dart';
 
@@ -96,11 +97,14 @@ class FoodScreen extends StatelessWidget {
       child: Row(
         mainAxisAlignment: MainAxisAlignment.spaceBetween,
         children: [
-          const Text(
-            'Moja spiżarnia',
-            style: TextStyle(
-              fontSize: 20,
-              fontWeight: FontWeight.w700,
+          Padding(
+            padding: const EdgeInsets.fromLTRB(0, 0, 0, 5),
+            child: const Text(
+              'Moja spiżarnia',
+              style: TextStyle(
+                  fontSize: 20,
+                  fontWeight: FontWeight.w700
+              ),
             ),
           ),
           Row(
@@ -132,14 +136,14 @@ class FoodScreen extends StatelessWidget {
                   debugPrint('Wybrano sortowanie: $value');
                 },
                 itemBuilder: (context) => [
-                  _buildSortMenuItem('date_asc', 'Kolejność dodania', Icons.arrow_upward),
-                  _buildSortMenuItem('date_desc', 'Kolejność dodania', Icons.arrow_downward),
+                  buildSortMenuItem('date_asc', 'Kolejność dodania', Icons.arrow_upward),
+                  buildSortMenuItem('date_desc', 'Kolejność dodania', Icons.arrow_downward),
                   const PopupMenuDivider(),
-                  _buildSortMenuItem('exp_asc', 'Czas do przeterminowania', Icons.arrow_upward),
-                  _buildSortMenuItem('exp_desc', 'Czas do przeterminowania', Icons.arrow_downward),
+                  buildSortMenuItem('exp_asc', 'Czas do przeterminowania', Icons.arrow_upward),
+                  buildSortMenuItem('exp_desc', 'Czas do przeterminowania', Icons.arrow_downward),
                   const PopupMenuDivider(),
-                  _buildSortMenuItem('alpha_asc', 'Alfabetycznie (A-Z)', Icons.sort_by_alpha),
-                  _buildSortMenuItem('alpha_desc', 'Alfabetycznie (Z-A)', Icons.sort_by_alpha),
+                  buildSortMenuItem('alpha_asc', 'Alfabetycznie (A-Z)', Icons.sort_by_alpha),
+                  buildSortMenuItem('alpha_desc', 'Alfabetycznie (Z-A)', Icons.sort_by_alpha),
                 ],
               ),
             ],
@@ -149,19 +153,7 @@ class FoodScreen extends StatelessWidget {
     );
   }
 
-// Pomocnicza metoda dla estetycznych elementów menu sortowania
-  PopupMenuItem<String> _buildSortMenuItem(String value, String text, IconData icon) {
-    return PopupMenuItem<String>(
-      value: value,
-      child: Row(
-        children: [
-          Icon(icon, size: 18, color: Colors.grey[700]),
-          const SizedBox(width: 12),
-          Text(text, style: const TextStyle(fontSize: 14)),
-        ],
-      ),
-    );
-  }
+
 
   Widget _mainFloatingButton(BuildContext context, FoodViewModel viewModel){
     return FloatingActionButton(
@@ -170,6 +162,5 @@ class FoodScreen extends StatelessWidget {
       child: const Icon(Icons.add, color: Colors.white),
     );
   }
-
 
 }

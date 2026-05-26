@@ -49,12 +49,14 @@ dependencies:
 
   sqflite: ^2.4.2+1
   path_provider: ^2.1.5
+  http: ^1.6.0
   firebase_core: ^4.9.0
   cloud_firestore: ^6.4.1
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
+  flutter_launcher_icons: ^0.13.1
 
   # The "flutter_lints" package below contains a set of recommended lints to
   # encourage good coding practices. The lint set provided by the package is
@@ -93,4 +95,10 @@ flutter:
     - assets/drawable/food_images/chicken_fillet.webp
     - assets/drawable/food_images/meats.webp
 
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/drawable/logo/food_saver_logo.png"
+  adaptive_icon_foreground: "assets/drawable/logo/logo_foreground.png"
+  adaptive_icon_background: "assets/drawable/logo/logo_background.png"
 

@@ -1,0 +1,552 @@
+[
+    {
+        "recipe_id": 143,
+        "original_text": "40 g cukru np. drobnego - około 3 łyżki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier",
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 143,
+        "original_text": "40 g masła lub kostki roślinnej - około 2 pełne łyżki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło",
+                "kostka roślinna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 143,
+        "original_text": "2 duże lub 3 małe żółtka jajek - do 50 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "żółtko jajka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 143,
+        "original_text": "1/3 płaskiej łyżeczki soli",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 143,
+        "original_text": "240 g cukru brązowego lub trzcinowego - niecała szklanka",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier brązowy",
+                "cukier trzcinowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 143,
+        "original_text": "100 g roztopionego masła lub kostki roślinnej",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło",
+                "kostka roślinna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 143,
+        "original_text": "1 łyżka cynamonu - do 10 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cynamon"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 143,
+        "original_text": "1 łyżeczka masła lub kostki roślinnej - 5 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło",
+                "kostka roślinna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 143,
+        "original_text": "1 łyżka cynamonu - do 10 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cynamon"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 144,
+        "original_text": "500 g pieczarek - polecam brunatne",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pieczarka",
+                "pieczarka brunatna"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 144,
+        "original_text": "1 średnia zielona cukinia - około 370 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukinia zielona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 144,
+        "original_text": "1 duża czerwona papryka - około 250 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "papryka czerwona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 144,
+        "original_text": "2 średnie cebule - około 350 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cebula"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 144,
+        "original_text": "1 duży pomidor - około 300 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pomidor"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 144,
+        "original_text": "300 g kiełbasy np. podwawelskiej - można pominąć",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "kiełbasa",
+                "kiełbasa podwawelska"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 144,
+        "original_text": "3 ząbki czosnku - około 15 g - można pominąć",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 144,
+        "original_text": "4 łyżki oleju roślinnego do smażenia",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 144,
+        "original_text": "przyprawy: po łyżeczce majeranku, słodkiej papryki i oregano; po pół płaskiej łyżeczki soli i pieprzu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "majeranek"
+            ],
+            [
+                "papryka słodka"
+            ],
+            [
+                "oregano"
+            ],
+            [
+                "sól"
+            ],
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 145,
+        "original_text": "2 polędwiczki wieprzowe - około 750 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "polędwiczka wieprzowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 145,
+        "original_text": "3 łyżki skrobi ziemniaczanej - około 45 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "skrobia ziemniaczana"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 145,
+        "original_text": "przyprawy: po płaskie łyżeczce soli i słodkiej papryki; pół płaskiej łyżeczki pieprzu; 1/4 łyżeczki chili*",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sól"
+            ],
+            [
+                "papryka słodka"
+            ],
+            [
+                "pieprz"
+            ],
+            [
+                "chili"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 145,
+        "original_text": "5 łyżek sosu sojowego jasnego lub ciemnego",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sos sojowy jasny",
+                "sos sojowy ciemny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 145,
+        "original_text": "3 łyżki cukru zwykłego lub trzcinowego - do 40 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier zwykły",
+                "cukier trzcinowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 145,
+        "original_text": "5 łyżek octu ryżowego",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ocet ryżowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 145,
+        "original_text": "4 łyżki wody",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 145,
+        "original_text": "2 czerwone papryki - do 500 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "papryka czerwona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 145,
+        "original_text": "1 żółta lub pomarańczowa papryka - około 200 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "papryka żółta",
+                "papryka pomarańczowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 145,
+        "original_text": "1 duża cebula np. cukrowa - około 250 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cebula",
+                "cebula cukrowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 145,
+        "original_text": "5-10 cm jasnego kawałka pora - można pominąć",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "por"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 145,
+        "original_text": "1 spora marchew - około 180 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "marchew"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 145,
+        "original_text": "5 ząbków czosnku - około 25 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 145,
+        "original_text": "kawałek świeżego imbiru - około 25 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "imbir"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 145,
+        "original_text": "4 łyżki oleju roślinnego do smażenia",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 145,
+        "original_text": "marynowane pędy bambusa",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pędy bambusa marynowane"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 145,
+        "original_text": "boczniaki, pieczarki lub grzyby mun",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "boczniak",
+                "pieczarka",
+                "grzyby mun"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 145,
+        "original_text": "prażony sezam i świeże papryczki chili",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "sezam prażony"
+            ],
+            [
+                "papryczka chili"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 145,
+        "original_text": "biały ryż lub dowolny makaron ryżowy + szczypior",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ryż biały",
+                "makaron ryżowy"
+            ],
+            [
+                "szczypior"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 145,
+        "original_text": "makaron pszenny udon lub gryczany soba + szczypior",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "makaron pszenny udon",
+                "makaron gryczany soba"
+            ],
+            [
+                "szczypior"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 146,
+        "original_text": "grubsze kromki ulubionego pieczywa",
+        "quantity": "2 sztuki - 100 g",
+        "normalized_text": [
+            [
+                "pieczywo"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 146,
+        "original_text": "oliwa do grzanek",
+        "quantity": "1 łyżka",
+        "normalized_text": [
+            [
+                "oliwa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 146,
+        "original_text": "jajka na półtwardo lub sadzone",
+        "quantity": "2 sztuki - 110 g",
+        "normalized_text": [
+            [
+                "jajko na półtwardo",
+                "jajko sadzone"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 146,
+        "original_text": "mozzarella di bufala lub serek wiejski",
+        "quantity": "120 g",
+        "normalized_text": [
+            [
+                "mozzarella di bufala",
+                "serek wiejski"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 146,
+        "original_text": "szczypiorek",
+        "quantity": "2 łyżki",
+        "normalized_text": [
+            [
+                "szczypiorek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 146,
+        "original_text": "oliwa extra vergine - do polania",
+        "quantity": "1 łyżka",
+        "normalized_text": [
+            [
+                "oliwa extra vergine"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 146,
+        "original_text": "płatki chilli - do oliwy",
+        "quantity": "szczypta",
+        "normalized_text": [
+            [
+                "płatki chili"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 147,
+        "original_text": "świeży makaron udon",
+        "quantity": "200 g",
+        "normalized_text": [
+            [
+                "makaron udon"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 147,
+        "original_text": "średniej wielkości jajko",
+        "quantity": "1 sztuka",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 147,
+        "original_text": "żółtka jajek",
+        "quantity": "2 sztuki",
+        "normalized_text": [
+            [
+                "żółtko jajka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 147,
+        "original_text": "guanciale, pancetta lub boczek surowy wędzony",
+        "quantity": "100 g",
+        "normalized_text": [
+            [
+                "guanciale",
+                "pancetta",
+                "boczek surowy wędzony"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 147,
+        "original_text": "ser parmigiano reggiano lub pecorino romano",
+        "quantity": "35 g",
+        "normalized_text": [
+            [
+                "parmigiano reggiano",
+                "pecorino romano"
+            ]
+        ]
+    }
+]

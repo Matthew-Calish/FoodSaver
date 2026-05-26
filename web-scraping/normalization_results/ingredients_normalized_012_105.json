@@ -1,0 +1,517 @@
+[
+    {
+        "recipe_id": 63,
+        "original_text": "koncentrat pomidorowy",
+        "quantity": "30 g",
+        "normalized_text": [
+            [
+                "koncentrat pomidorowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 63,
+        "original_text": "świeżo wyciśnięty sok z cytryny lub limonki",
+        "quantity": "2 łyżeczki",
+        "normalized_text": [
+            [
+                "sok z cytryny",
+                "sok z limonki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 63,
+        "original_text": "słodka papryka w proszku",
+        "quantity": "1 płaska łyżeczka",
+        "normalized_text": [
+            [
+                "papryka słodka w proszku"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 63,
+        "original_text": "ostra papryka w proszku",
+        "quantity": "1/3 łyżeczki",
+        "normalized_text": [
+            [
+                "papryka ostra w proszku"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 63,
+        "original_text": "oliwa lub olej ze słoika z pomidorami",
+        "quantity": "do polania",
+        "normalized_text": [
+            [
+                "oliwa z pomidorów w słoiku",
+                "olej z pomidorów w słoiku"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 63,
+        "original_text": "płatki chili lub prażone płatki migdałów",
+        "quantity": "do posypania",
+        "normalized_text": [
+            [
+                "płatki chili",
+                "płatki migdałów prażone"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 63,
+        "original_text": "natka pietruszki lub szczypiorek",
+        "quantity": "do posypania",
+        "normalized_text": [
+            [
+                "natka pietruszki",
+                "szczypiorek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 63,
+        "original_text": "świeże pieczywo lub warzywa w słupki",
+        "quantity": "do nakładania pasty",
+        "normalized_text": [
+            [
+                "pieczywo",
+                "warzywa w słupki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 64,
+        "original_text": "2 szklanki mąki pszennej tortowej - 320 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 64,
+        "original_text": "200 g masła - 1 klasyczna kostka",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 64,
+        "original_text": "4 duże jajka - około 250 g po rozbiciu",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 64,
+        "original_text": "150 g cukru drobnego - około pół szklanki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 64,
+        "original_text": "800 g świeżych śliwek - waga przed drylowaniem",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "śliwka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 64,
+        "original_text": "2 płaskie łyżeczki proszku do pieczenia",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 65,
+        "original_text": "filety śledziowe a'la matjas z oleju",
+        "quantity": "180 g - ok. 2 płaty",
+        "normalized_text": [
+            [
+                "filet śledziowy a'la matjas w oleju"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 65,
+        "original_text": "pomidory suszone z oleju",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "pomidor suszony w oleju"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 65,
+        "original_text": "olej ze słoika z suszonymi pomidorami",
+        "quantity": "1 łyżeczka",
+        "normalized_text": [
+            [
+                "olej z suszonych pomidorów w słoiku"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 65,
+        "original_text": "jabłko - najlepiej kruche, żółty miąższ",
+        "quantity": "50 g",
+        "normalized_text": [
+            [
+                "jabłko",
+                "jabłko kruche"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 65,
+        "original_text": "orzechy włoskie",
+        "quantity": "20 g",
+        "normalized_text": [
+            [
+                "orzech włoski"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 65,
+        "original_text": "mała cebulka szalotka",
+        "quantity": "25 g",
+        "normalized_text": [
+            [
+                "szalotka"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 65,
+        "original_text": "świeżo mielony pieprz",
+        "quantity": "spora szczypta",
+        "normalized_text": [
+            [
+                "pieprz"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 65,
+        "original_text": "natka pietruszki",
+        "quantity": "do dekoracji",
+        "normalized_text": [
+            [
+                "natka pietruszki"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 66,
+        "original_text": "serek wiejski wysokobiałkowy",
+        "quantity": "2 x 200 g",
+        "normalized_text": [
+            [
+                "serek wiejski wysokobiałkowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 66,
+        "original_text": "dojrzałe banany - więsze",
+        "quantity": "2 sztuki - 250 g pulpy",
+        "normalized_text": [
+            [
+                "banan"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 66,
+        "original_text": "kakao",
+        "quantity": "1 łyżka - 15 g",
+        "normalized_text": [
+            [
+                "kakao"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 66,
+        "original_text": "erytrol",
+        "quantity": "2 łyżki - 30 g lub więcej",
+        "normalized_text": [
+            [
+                "erytrol"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 67,
+        "original_text": "maliny świeże",
+        "quantity": "500 g lub więcej",
+        "normalized_text": [
+            [
+                "malina"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 67,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "280 g - 1 i 3/4 szklanki",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 67,
+        "original_text": "budyń śmietankowy bez cukru",
+        "quantity": "40 g - 1 saszetka",
+        "normalized_text": [
+            [
+                "budyń śmietankowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 67,
+        "original_text": "olej roślinny do smażenia",
+        "quantity": "180 ml",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 67,
+        "original_text": "cukier drobny",
+        "quantity": "130 g",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 67,
+        "original_text": "średniej wielkości jajka",
+        "quantity": "5 sztuk - około 290 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 67,
+        "original_text": "proszek do pieczenia",
+        "quantity": "2 płaskie łyżeczki",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 67,
+        "original_text": "cukier puder",
+        "quantity": "110 g",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 67,
+        "original_text": "wrząca woda",
+        "quantity": "20 ml",
+        "normalized_text": [
+            [
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 68,
+        "original_text": "szczaw świeży",
+        "quantity": "1 spory pęczek",
+        "normalized_text": [
+            [
+                "szczaw"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 68,
+        "original_text": "delikatny rosół lub bulion drobiowy",
+        "quantity": "1 litr",
+        "normalized_text": [
+            [
+                "rosół",
+                "bulion drobiowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 68,
+        "original_text": "ziemniaki młode",
+        "quantity": "300 g",
+        "normalized_text": [
+            [
+                "ziemniak młody"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 68,
+        "original_text": "masło zwykłe lob klarowane",
+        "quantity": "20 g",
+        "normalized_text": [
+            [
+                "masło",
+                "masło klarowane"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 68,
+        "original_text": "pieprz i sól",
+        "quantity": "tylko na koniec do smaku",
+        "normalized_text": [
+            [
+                "pieprz"
+            ],
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 68,
+        "original_text": "pieczywo lub groszek ptysiowy",
+        "quantity": "dowolna ilość",
+        "normalized_text": [
+            [
+                "pieczywo",
+                "groszek ptysiowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 68,
+        "original_text": "jajka ugotowane na twardo",
+        "quantity": "dowolna ilość",
+        "normalized_text": [
+            [
+                "jajko ugotowane na twardo"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 68,
+        "original_text": "kwaśna śmietana 12-19 %",
+        "quantity": "dowolna ilość",
+        "normalized_text": [
+            [
+                "śmietana kwaśna 12-19%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 68,
+        "original_text": "szczypiorek lub koperek",
+        "quantity": "łyżeczka na porcję",
+        "normalized_text": [
+            [
+                "szczypiorek",
+                "koperek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 69,
+        "original_text": "spora polędwiczka wieprzowa",
+        "quantity": "około 400 g",
+        "normalized_text": [
+            [
+                "polędwiczka wieprzowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 69,
+        "original_text": "kwaśne jabłka np. szara reneta",
+        "quantity": "2 sztuki - około 450 g",
+        "normalized_text": [
+            [
+                "jabłko kwaśne",
+                "jabłko szara reneta"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 69,
+        "original_text": "średnia cebula cukrowe lub zwykła",
+        "quantity": "do 200 g",
+        "normalized_text": [
+            [
+                "cebula cukrowa",
+                "cebula zwykła"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 69,
+        "original_text": "czosnek",
+        "quantity": "3 ząbki",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 69,
+        "original_text": "śmietanka kremówka 30 %",
+        "quantity": "100 ml",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 30%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 69,
+        "original_text": "masło klarowane",
+        "quantity": "30 g",
+        "normalized_text": [
+            [
+                "masło klarowane"
+            ]
+        ]
+    }
+]

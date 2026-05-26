@@ -1,0 +1,524 @@
+[
+    {
+        "recipe_id": 47,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "280 g - 1 i 3/4 szklanki",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 47,
+        "original_text": "olej roślinny np. rzepakowy",
+        "quantity": "150 ml",
+        "normalized_text": [
+            [
+                "olej roślinny",
+                "olej rzepakowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 47,
+        "original_text": "cukier drobny",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 47,
+        "original_text": "budyń waniliowy bez cukru",
+        "quantity": "40 g - 1 saszetka",
+        "normalized_text": [
+            [
+                "budyń waniliowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 47,
+        "original_text": "duże jajka",
+        "quantity": "5 sztuk - około 300 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 47,
+        "original_text": "płatki migdałów blanszowanych",
+        "quantity": "75 g",
+        "normalized_text": [
+            [
+                "płatki migdałów"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 47,
+        "original_text": "proszek do pieczenia",
+        "quantity": "2 płaskie łyżeczki",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 48,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "300 g - niecałe 2 szklanki",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 48,
+        "original_text": "masło",
+        "quantity": "200 g - 1 kostka",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 48,
+        "original_text": "twaróg mielony lub serek puszysty naturalny",
+        "quantity": "250 g",
+        "normalized_text": [
+            [
+                "twaróg mielony",
+                "serek puszysty naturalny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 48,
+        "original_text": "cukier drobny lub zwykły",
+        "quantity": "170 g",
+        "normalized_text": [
+            [
+                "cukier drobny",
+                "cukier zwykły"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 48,
+        "original_text": "cukier waniliowy lub wanilinowy",
+        "quantity": "30 g",
+        "normalized_text": [
+            [
+                "cukier waniliowy",
+                "cukier wanilinowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 48,
+        "original_text": "mniejsze jajka",
+        "quantity": "5 sztuk - około 270 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 48,
+        "original_text": "proszek do pieczenia",
+        "quantity": "2 płaskie łyżeczki",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 48,
+        "original_text": "świeży sok z cytryny lub woda",
+        "quantity": "4 łyżki",
+        "normalized_text": [
+            [
+                "sok z cytryny",
+                "woda"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 48,
+        "original_text": "cukier puder",
+        "quantity": "120 g",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 49,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "320 g - 2 szklanki",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 49,
+        "original_text": "większe jajka",
+        "quantity": "3 sztuki - 175 g po rozbiciu",
+        "normalized_text": [
+            [
+                "jajko"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 49,
+        "original_text": "jogurt naturalny",
+        "quantity": "200 g - małe opakowanie",
+        "normalized_text": [
+            [
+                "jogurt naturalny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 49,
+        "original_text": "cukier drobny",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "cukier drobny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 49,
+        "original_text": "cukier wanilinowy",
+        "quantity": "40 g - 1 duże opakowanie",
+        "normalized_text": [
+            [
+                "cukier wanilinowy"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 49,
+        "original_text": "olej roślinny",
+        "quantity": "50 ml",
+        "normalized_text": [
+            [
+                "olej roślinny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 49,
+        "original_text": "proszek do pieczenia",
+        "quantity": "2 płaskie łyżeczki",
+        "normalized_text": [
+            [
+                "proszek do pieczenia"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 49,
+        "original_text": "maliny świeże lub mrożone",
+        "quantity": "350 g",
+        "normalized_text": [
+            [
+                "malina świeża",
+                "malina mrożona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 49,
+        "original_text": "czekolada biała",
+        "quantity": "80 g",
+        "normalized_text": [
+            [
+                "czekolada biała"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 49,
+        "original_text": "śmietanka kremówka 30 %",
+        "quantity": "50 ml",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 30%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 49,
+        "original_text": "maliny do dekoracji",
+        "quantity": "150 g",
+        "normalized_text": [
+            [
+                "malina"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 50,
+        "original_text": "mąka pszenna tortowa",
+        "quantity": "220 g",
+        "normalized_text": [
+            [
+                "mąka pszenna tortowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 50,
+        "original_text": "cukier puder",
+        "quantity": "120 g",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 50,
+        "original_text": "masło",
+        "quantity": "120 g",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 50,
+        "original_text": "śmietanka kremówka 30 %",
+        "quantity": "60 ml",
+        "normalized_text": [
+            [
+                "śmietanka kremówka 30%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 50,
+        "original_text": "kakao, cynamon, imbir",
+        "quantity": "po 1 łyżeczce",
+        "normalized_text": [
+            [
+                "kakao"
+            ],
+            [
+                "cynamon"
+            ],
+            [
+                "imbir"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 51,
+        "original_text": "świeża dynia - np. piżmowa lub prowansalska",
+        "quantity": "1 kg",
+        "normalized_text": [
+            [
+                "dynia",
+                "dynia piżmowa",
+                "dynia prowansalska"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 51,
+        "original_text": "ziemniaki",
+        "quantity": "2 sztuki - 400 g",
+        "normalized_text": [
+            [
+                "ziemniak"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 51,
+        "original_text": "cebula",
+        "quantity": "1 sztuka - około 200 g",
+        "normalized_text": [
+            [
+                "cebula"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 51,
+        "original_text": "czosnek",
+        "quantity": "2 ząbki",
+        "normalized_text": [
+            [
+                "czosnek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 51,
+        "original_text": "woda lub bulion warzywny",
+        "quantity": "500 ml",
+        "normalized_text": [
+            [
+                "woda",
+                "bulion warzywny"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 51,
+        "original_text": "śmietanka 30 %",
+        "quantity": "100 ml",
+        "normalized_text": [
+            [
+                "śmietanka 30%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 51,
+        "original_text": "masło klarowane",
+        "quantity": "2 łyżki - 40 g",
+        "normalized_text": [
+            [
+                "masło klarowane"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 51,
+        "original_text": "sól",
+        "quantity": "1 płaska łyżeczka",
+        "normalized_text": [
+            [
+                "sól"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 51,
+        "original_text": "pieprz i przyprawa curry",
+        "quantity": "po pół płaskiej łyżeczki",
+        "normalized_text": [
+            [
+                "pieprz"
+            ],
+            [
+                "przyprawa curry"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 52,
+        "original_text": "150 g ciasteczek typu digestive (owsiane, pełnoziarniste)",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "ciastko typu digestive",
+                "ciastko owsiane",
+                "ciastko pełnoziarniste"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 52,
+        "original_text": "50 g drobno zmielonych pistacji - można pominąć",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pistacja drobno zmielona"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 52,
+        "original_text": "50 g masła - 1/4 kostki o wadze 200 g",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "masło"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 52,
+        "original_text": "750 g serków waniliowych typu danio",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "serek waniliowy typu danio"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 52,
+        "original_text": "200 g pasty z pistacji - bez dodatków",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "pasta pistacjowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 52,
+        "original_text": "2 zielone galaretki np. agrestowe",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "galaretka zielona",
+                "galaretka agrestowa"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 52,
+        "original_text": "300 ml wrzątku - dopiero co zagotowana woda",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "wrzątek"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 52,
+        "original_text": "200 ml śmietanki 30 % lub 36 % - mocno schłodzona",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "śmietanka 30%",
+                "śmietanka 36%"
+            ]
+        ]
+    },
+    {
+        "recipe_id": 52,
+        "original_text": "50 g cukru pudru - około 3 łyżki",
+        "quantity": "as desired/none",
+        "normalized_text": [
+            [
+                "cukier puder"
+            ]
+        ]
+    }
+]
