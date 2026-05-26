@@ -4,7 +4,6 @@ class FoodFields {
   static const String id = 'id';
   static const String name = 'food_name';
   static const String description = 'food_desc';
-  static const String category = 'food_category';
   static const String imagePath = 'food_image_path';
   static const String dateAdded = 'date_added';
   static const String dateExpiration = 'date_expiration';

@@ -37,7 +37,7 @@ class FoodItemCard extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
-                  foodItem.name,
+                  foodItem.name[0].toUpperCase() + foodItem.name.substring(1),
                   style: const TextStyle(
                     fontSize: 25,
                     height: 1.2,
@@ -135,7 +135,7 @@ class FoodItemCard extends StatelessWidget {
     final state = (
       hasImage: foodItem.imagePath != null,
       hasKnownCategory: viewModel.availableCategories.any(
-        (c) => c.name == foodItem.category,
+        (c) => c.name == foodItem.name,
       ),
     );
 
@@ -150,7 +150,7 @@ class FoodItemCard extends StatelessWidget {
           ),
           (hasImage: false, hasKnownCategory: true) => Image.asset(
             viewModel.availableCategories
-                .firstWhere((c) => c.name == foodItem.category)
+                .firstWhere((c) => c.name == foodItem.name)
                 .assetPath,
             height: 130,
             fit: BoxFit.cover,

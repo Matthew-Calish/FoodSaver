@@ -4,7 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/material.dart';
 import 'package:foodsaver/database/database.dart';
 import 'package:foodsaver/database/food_item.dart';
-import 'package:foodsaver/common/categories.dart';
+import 'package:foodsaver/common/foodPresets.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:path_provider/path_provider.dart';
 
@@ -32,8 +32,8 @@ class FoodViewModel extends ChangeNotifier {
     _currentFood = item;
     _currentImageFile = item.imagePath != null ? File(item.imagePath!) : null;
 
-    if(availableCategories.any((c) => c.name == item.category)){
-      _currentCategoryAssetPath = availableCategories.firstWhere((c) => c.name == item.category).assetPath;
+    if(availableCategories.any((c) => c.name == item.name)){
+      _currentCategoryAssetPath = availableCategories.firstWhere((c) => c.name == item.name).assetPath;
     }
 
     notifyListeners();
@@ -48,7 +48,7 @@ class FoodViewModel extends ChangeNotifier {
 
 
 
-  List<Category> get availableCategories => categories;
+  List<FoodPreset> get availableCategories => foodPresets;
 
   Future<void> _initAndLoadFoods() async {
     _isLoading = true;
@@ -89,9 +89,8 @@ class FoodViewModel extends ChangeNotifier {
 
     FoodItem newFood = FoodItem(
       id: id,
-      name: name,
       description: description,
-      category: category,
+      name: category,
       imagePath: localImagePath,
       dateAdded: dateAdded,
       expirationDate: expirationDate,
@@ -101,54 +100,6 @@ class FoodViewModel extends ChangeNotifier {
     _foods = await _db.retrieveFood();
 
     notifyListeners();
-  }
-
-  Future<void> _seedFoodIfNeeded() async {
-    final existingFood = await _db.retrieveFood();
-    final existingIds = existingFood.map((e) => e.id).toList();
-
-    final seedFood = <FoodItem>[
-      FoodItem(
-        id: 0,
-        name: "Pomidor",
-        description: "Malinowy",
-        category: "pomidor",
-        imagePath:
-            'https://cebule-kwiatowe.pl/files/fotom-5981/pomidor-malinowy-ber-1.jpg?ts=1674833046',
-        dateAdded: DateTime.now().subtract(const Duration(days: 1)),
-        expirationDate: DateTime.now().add(const Duration(days: 10)),
-      ),
-      FoodItem(
-        id: 1,
-        name: "Kiełki słonecznika jajajajajajajjajaaj",
-        category: "chleb",
-        description: "Trzeba zjesc co sie bedzie marnowac",
-        imagePath:
-            'https://wegepedia.pl/wp-content/uploads/2025/03/kielki-slonecznika-jak-hodowac-uprawiac.jpg',
-        dateAdded: DateTime.now().subtract(const Duration(days: 10)),
-        expirationDate: DateTime.now().add(const Duration(days: 2)),
-      ),
-      FoodItem(
-        id: 2,
-        name: "Marchew",
-        category: "marchew",
-        description: "Dobra na oczy",
-        imagePath:
-            'https://az.przepisy.pl/www-przepisy-pl/www.przepisy.pl/przepisy3ii/img/variants/1280x0/marchewka253216.jpg',
-        dateAdded: DateTime.now().subtract(const Duration(days: 10)),
-        expirationDate: DateTime.now().subtract(const Duration(days: 2)),
-      ),
-    ];
-
-    final missingFood = seedFood
-        .where((e) => !existingIds.contains(e.id))
-        .toList();
-
-    if (missingFood.isNotEmpty) {
-      for (final food in missingFood) {
-        await _db.insertFood(food);
-      }
-    }
   }
 
   Future<void> takePicture() async {

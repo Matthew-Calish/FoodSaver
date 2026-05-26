@@ -7,7 +7,7 @@ import '../common/navigation.dart';
 import 'package:http/http.dart' as http;
 import '../food/food_viewmodel.dart';
 import 'package:foodsaver/recipes/filter_options.dart';
-import 'scraping/recipe.dart';
+import '../database/recipe.dart';
 
 class RecipesViewModel extends ChangeNotifier {
 
