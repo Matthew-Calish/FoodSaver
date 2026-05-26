@@ -158,7 +158,7 @@ class RecipesScreen extends StatelessWidget {
 
     return GestureDetector(
       onTap: () {
-        viewModel.selectedFilterOption = option;
+        viewModel.filterRecipes(option);
       },
       child: AnimatedContainer(
         duration: const Duration(milliseconds: 200),
