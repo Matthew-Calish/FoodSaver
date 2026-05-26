@@ -2,7 +2,7 @@
 
 
 class Recipe {
-  final int recipeId;
+  final String recipeId;
   final String title;
   final int matchedCount;
   final int totalCount;

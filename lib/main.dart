@@ -4,22 +4,26 @@ import 'package:provider/provider.dart';
 import 'food/food_viewmodel.dart';
 import 'recipes/recipes_viewmodel.dart';
 import 'themes/main_theme.dart';
-
+import 'firebase_options.dart';
+import 'package:firebase_core/firebase_core.dart';
 import 'root_screen.dart';
 
-void main() {
+void main() async {
+
+  WidgetsFlutterBinding.ensureInitialized();
+
+  await Firebase.initializeApp(
+    options: DefaultFirebaseOptions.currentPlatform,
+  );
+
   runApp(
     MultiProvider(
       providers: [
         ChangeNotifierProvider(
           create: (context) => FoodViewModel(),
         ),
-        ChangeNotifierProxyProvider<FoodViewModel, RecipesViewModel>(
+        ChangeNotifierProvider(
           create: (_) => RecipesViewModel(),
-          update: (_, foodVm, recipiesVm) {
-            recipiesVm!.updateFoodViewModel(foodVm);
-            return recipiesVm;
-          }
         )
       ],
       child: const MyApp(),
