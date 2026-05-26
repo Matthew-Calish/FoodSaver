@@ -1,4 +1,4 @@
-# Foodsaver
+<img width="1663" height="1137" alt="image" src="https://github.com/user-attachments/assets/8f3ebfec-8059-4c69-bd56-ee64f81c6fa8" /># Foodsaver
 
 Foodsaver to nowoczesna aplikacja mobilna stworzona w duchu idei Zero Waste. Pomaga użytkownikom efektywnie zarządzać domowymi zapasami żywności, kontrolować daty ważności produktów oraz odkrywać nowe przepisy kulinarne na podstawie tego, co aktualnie znajduje się w ich lodówce.
 
@@ -181,3 +181,6 @@ Praca była organizowana na tablicy Kanban w GitHub Projects z podziałem na trz
 
 #### Tydzień 3/4
 ![tablica kanban 3](https://i.imgur.com/fCUHfkc.png)
+
+### Tydzień 5
+![tablica kanban 4](https://i.imgur.com/Av09ATC.png)
