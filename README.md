@@ -85,26 +85,12 @@ Foodsaver to nowoczesna aplikacja mobilna stworzona w duchu idei Zero Waste. Pom
 
 Praca była organizowana na tablicy Kanban w GitHub Projects z podziałem na trzy kolumny: Todo, In Progress i Done. Każde zadanie było reprezentowane jako osobny element tablicy powiązany z odpowiednim issue. 
 
-![tablica kanban](https://i.imgur.com/5Doq6oi.png)
+#### Tydzień 1
 
-### Activity Report
+![tablica kanban 1](https://i.imgur.com/5Doq6oi.png)
 
-Do tworzenia codziennych raportów wykorzystano [Activity Report](https://github.com/marketplace/actions/activity-report)
+#### Tydzień 2
 
-```yaml
-name: Activity Report
-on:
-  schedule:
-    - cron: 0 8 * * *
+![tablica kanban 2](https://i.imgur.com/YZVHdUD.png)
 
-permissions:
-  issues: write
-  
-jobs:
-  run:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: wow-actions/activity-report@v1.1.2
-        with:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-```
+
