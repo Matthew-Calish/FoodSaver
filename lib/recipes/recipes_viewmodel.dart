@@ -6,11 +6,15 @@ import 'package:foodsaver/recipes/selected_recipe_screen.dart';
 import '../common/navigation.dart';
 import 'package:http/http.dart' as http;
 import '../food/food_viewmodel.dart';
-import 'filter_options.dart';
+import 'package:foodsaver/recipes/filter_options.dart';
 import 'scraping/recipe.dart';
 
 class RecipesViewModel extends ChangeNotifier {
-  RecipesViewModel();
+
+  RecipesViewModel() {
+    fetchRecipesFirebase();
+  }
+
 
   FoodViewModel? _foodViewModel;
   List<String>? _lastIngredients;
@@ -163,7 +167,7 @@ class RecipesViewModel extends ChangeNotifier {
           matchedCount: 5,
           totalCount: 10,
           missingCount: 5,
-          ingredients: doc.get('ingredients'),
+          ingredients: List<String>.from(doc.get('ingredients') ?? []),
           matchedIngredientsFlat: [
             'makaron'
           ],

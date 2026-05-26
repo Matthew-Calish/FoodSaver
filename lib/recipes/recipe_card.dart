@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:foodsaver/recipes/scraping/recipe.dart';
-import 'recipes_viewmodel.dart';
+import 'package:foodsaver/recipes/recipes_viewmodel.dart';
 
 class RecipeCard extends StatelessWidget {
   final RecipesViewModel viewModel;
