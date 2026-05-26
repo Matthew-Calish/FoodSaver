@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "810858565410",
+    "project_id": "foodsaver-66bb9",
+    "storage_bucket": "foodsaver-66bb9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:810858565410:android:c2523e1e89a08256c55f7b",
+        "android_client_info": {
+          "package_name": "com.example.foodsaver"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB8OTrZK3mNsLfEop52OZeElEV3ZRCUFGI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
