@@ -20,6 +20,30 @@ Widget foodSaverGradientContainer({
   );
 }
 
+PreferredSizeWidget? secondaryScreenAppBar(BuildContext context, String title) {
+  return AppBar(
+    title: GestureDetector(
+      onTap: () => FocusManager.instance.primaryFocus?.unfocus(),
+      child: Text(
+        title,
+        style: TextStyle(fontWeight: FontWeight.bold, color: Colors.white),
+      ),
+    ),
+    leading: IconButton(
+      icon: const Icon(Icons.arrow_back, color: Colors.white),
+      onPressed: () => Navigator.pop(context),
+    ),
+    centerTitle: true,
+    backgroundColor: Colors.transparent,
+    flexibleSpace: foodSaverGradientContainer(
+      borderRadius: 0,
+      child: GestureDetector(
+        onTap: () => FocusManager.instance.primaryFocus?.unfocus(),
+      ),
+    ),
+  );
+}
+
 PopupMenuItem<String> buildSortMenuItem(String value, String text, IconData icon) {
   return PopupMenuItem<String>(
     value: value,

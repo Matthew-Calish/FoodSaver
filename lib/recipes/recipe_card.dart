@@ -14,7 +14,6 @@ class RecipeCard extends StatelessWidget {
     final totalIngredients = recipe.ingredients.length;
     final matchedIngredients = recipe.matchedIngredients.length;
 
-
     final bool hasAllIngredients = matchedIngredients == totalIngredients && totalIngredients > 0;
     final Color ingredientsColor = hasAllIngredients
         ? Colors.lightGreen
@@ -33,25 +32,21 @@ class RecipeCard extends StatelessWidget {
           mainAxisSize: MainAxisSize.min,
           children: [
 
-          Stack(
-            children: [
-              Image.network(
-                recipe.imageUrl,
-                height: 150.0,
-                width: double.infinity,
-                fit: BoxFit.cover,
-                errorBuilder: (context, error, stackTrace) => Container(
-                  height: 150.0,
-                  width: double.infinity,
-                  color: Colors.grey[300],
-                  child: const Icon(
-                    Icons.broken_image,
-                    color: Colors.grey,
-                    size: 50,
-                  ),
-                ),
+          Image.network(
+            recipe.imageUrl,
+            height: 150.0,
+            width: double.infinity,
+            fit: BoxFit.cover,
+            errorBuilder: (context, error, stackTrace) => Container(
+              height: 150.0,
+              width: double.infinity,
+              color: Colors.grey[300],
+              child: const Icon(
+                Icons.broken_image,
+                color: Colors.grey,
+                size: 50,
               ),
-            ],
+            ),
           ),
 
           Padding(

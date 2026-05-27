@@ -58,7 +58,7 @@ class _AddEditFoodScreen extends State<AddEditFoodScreen> {
     final viewModel = context.watch<FoodViewModel>();
 
     return Scaffold(
-      appBar: _buildAppBar(),
+      appBar: secondaryScreenAppBar(context, "Dodaj produkt"),
       body: GestureDetector(
         behavior: HitTestBehavior.opaque,
         onTap: () => FocusManager.instance.primaryFocus?.unfocus(),
@@ -398,30 +398,6 @@ class _AddEditFoodScreen extends State<AddEditFoodScreen> {
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(30),
           ),
-        ),
-      ),
-    );
-  }
-
-  PreferredSizeWidget? _buildAppBar() {
-    return AppBar(
-      title: GestureDetector(
-        onTap: () => FocusManager.instance.primaryFocus?.unfocus(),
-        child: const Text(
-          'Dodaj produkt',
-          style: TextStyle(fontWeight: FontWeight.bold, color: Colors.white),
-        ),
-      ),
-      leading: IconButton(
-        icon: const Icon(Icons.arrow_back, color: Colors.white),
-        onPressed: () => Navigator.pop(context),
-      ),
-      centerTitle: true,
-      backgroundColor: Colors.transparent,
-      flexibleSpace: foodSaverGradientContainer(
-        borderRadius: 0,
-        child: GestureDetector(
-          onTap: () => FocusManager.instance.primaryFocus?.unfocus(),
         ),
       ),
     );
