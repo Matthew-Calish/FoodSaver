@@ -33,11 +33,8 @@ class Repository {
     _cachedFoods = await _db.retrieveFood();
   }
 
-  Future<List<Recipe>> fetchAllRecipes() async {
-    if (_allRecipes.isEmpty) {
-      _allRecipes = await _getAllRecipesFirebase() ?? [];
-    }
-    return _allRecipes;
+  Future<void> fetchAllRecipes() async {
+    _allRecipes = await _getAllRecipesFirebase() ?? [];
   }
 
   List<Recipe> getAllRecipes() {

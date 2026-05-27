@@ -35,15 +35,16 @@ class RecipesViewModel extends ChangeNotifier {
     notifyListeners();
 
     try{
-      _displayedRecipes = await _repository.fetchAllRecipes();
+
+      await _repository.fetchAllRecipes();
+      _displayedRecipes = _repository.getMatchedRecipes();
+
       Logger.log("Start loading recipes");
     }catch(e){
       _errorMessage = e.toString();
     }
     finally{
       _isLoading = false;
-      Logger.log("Koniec");
-      Logger.log(_displayedRecipes.length.toString());
       notifyListeners();
     }
 
@@ -66,7 +67,7 @@ class RecipesViewModel extends ChangeNotifier {
     _selectedRecipe = null;
   }
 
-  FilterOption _selectedFilterOption = FilterOption.wszystko;
+  FilterOption _selectedFilterOption = FilterOption.dopasowane;
   FilterOption get selectedFilterOption => _selectedFilterOption;
 
   void filterRecipes(FilterOption value){
