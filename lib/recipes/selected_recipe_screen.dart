@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';
+import 'package:url_launcher/url_launcher.dart';
 import '../common/widgets.dart';
 import '../db_model/recipe.dart';
 import 'recipes_viewmodel.dart';
@@ -106,7 +107,16 @@ class SelectedRecipeScreen extends StatelessWidget {
 
             _ingredientsList(recipe),
 
-            const SizedBox(height: 200),
+            const SizedBox(height: 20),
+
+            _preparation(recipe),
+
+            const SizedBox(height: 30),
+
+            _sourceUrl(recipe),
+
+            const SizedBox(height: 30),
+
           ],
         ),
       ),
@@ -232,4 +242,57 @@ class SelectedRecipeScreen extends StatelessWidget {
       },
     );
   }
+
+  Widget _preparation(Recipe recipe){
+    return Padding(
+      padding: const EdgeInsets.symmetric(horizontal: 20),
+      child: Text(
+        recipe.preparation,
+        textAlign: TextAlign.justify,
+        style: const TextStyle(
+          fontSize: 19,
+          fontWeight: FontWeight.w600,
+          color: Colors.black87,
+        ),
+      ),
+    );
+  }
+
+  Widget _sourceUrl(Recipe recipe) {
+    return Padding(
+      padding: const EdgeInsets.symmetric(horizontal: 20),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.center,
+        children: [
+          _mainInformationRowText('Źródło'),
+          const SizedBox(height: 8),
+
+          InkWell(
+            highlightColor: Colors.transparent,
+            splashColor: Colors.transparent,
+            onTap: () async {
+              final Uri url = Uri.parse(recipe.url);
+
+              if (await canLaunchUrl(url)) {
+                await launchUrl(url, mode: LaunchMode.externalApplication);
+              } else {
+                debugPrint('Nie można otworzyć linku');
+              }
+            },
+            child: Text(
+              recipe.url,
+              textAlign: TextAlign.center,
+              style: const TextStyle(
+                color: Colors.blue,
+                decoration: TextDecoration.underline,
+                decorationColor: Colors.blue,
+                fontSize: 16,
+              ),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
 }
