@@ -76,7 +76,7 @@ class Repository {
           desc: r.get('desc'),
           prepTime: r.get('prepTime'),
           kcal_100g: r.get('kcal_100g'),
-          preparation: List<String>.from(r.get('preparataion') ?? [],)
+          preparation: List<String>.from(r.get('preparation') ?? [],)
         );
 
         downloadedRecipes.add(recipe);

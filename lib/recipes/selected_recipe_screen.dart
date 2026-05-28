@@ -21,83 +21,14 @@ class SelectedRecipeScreen extends StatelessWidget {
   }
 
   Widget _buildBody(BuildContext context, Recipe recipe) {
-    final bgColor = Theme.of(context).colorScheme.surfaceContainerLow;
 
     return SingleChildScrollView(
       padding: EdgeInsets.all(16),
       child: Card(
         child: Column(
-          // crossAxisAlignment: CrossAxisAlignment.stretch,
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            Stack(
-              children: [
-                Image.network(
-                  recipe.imageUrl,
-                  height: 220.0,
-                  width: double.infinity,
-                  fit: BoxFit.cover,
-                  errorBuilder: (context, error, stackTrace) => Container(
-                    height: 220.0,
-                    width: double.infinity,
-                    color: Colors.grey[300],
-                    child: const Icon(
-                      Icons.broken_image,
-                      color: Colors.grey,
-                      size: 50,
-                    ),
-                  ),
-                ),
-
-                Positioned(
-                  bottom: 0,
-                  left: 0,
-                  right: 0,
-                  child: Container(
-                    height: 150.0,
-                    decoration: BoxDecoration(
-                      gradient: LinearGradient(
-                        begin: Alignment.topCenter,
-                        end: Alignment.bottomCenter,
-                        stops: const [0.0, 0.8, 0.95, 1.0],
-                        colors: [
-                          bgColor.withOpacity(0.0),
-                          bgColor.withOpacity(0.94),
-                          bgColor.withOpacity(0.99),
-                          bgColor,
-                        ],
-                      ),
-                    ),
-                  ),
-                ),
-
-                Positioned(
-                  bottom: 1,
-                  left: 1,
-                  right: 1,
-                  child: Padding(
-                    padding: const EdgeInsets.fromLTRB(10, 10, 10, 15),
-                    child: Text(
-                      recipe.title,
-                      textAlign: TextAlign.center,
-                      style: const TextStyle(
-                        shadows: [
-                          Shadow(
-                            blurRadius: 10.0,
-                            color: Colors.black87,
-                            offset: Offset(2, 2),
-                          ),
-                        ],
-                        height: 1,
-                        fontSize: 45.0,
-                        fontWeight: FontWeight.bold,
-                        color: Colors.white,
-                      ),
-                    ),
-                  ),
-                ),
-              ],
-            ),
+            _photoAndTitle(context, recipe),
 
             const SizedBox(height: 20),
 
@@ -120,6 +51,80 @@ class SelectedRecipeScreen extends StatelessWidget {
           ],
         ),
       ),
+    );
+  }
+
+  Widget _photoAndTitle(BuildContext context,Recipe recipe) {
+
+    final bgColor = Theme.of(context).colorScheme.surfaceContainerLow;
+
+    return Stack(
+      children: [
+        Image.network(
+          recipe.imageUrl,
+          height: 220.0,
+          width: double.infinity,
+          fit: BoxFit.cover,
+          errorBuilder: (context, error, stackTrace) => Container(
+            height: 220.0,
+            width: double.infinity,
+            color: Colors.grey[300],
+            child: const Icon(
+              Icons.broken_image,
+              color: Colors.grey,
+              size: 50,
+            ),
+          ),
+        ),
+
+        Positioned(
+          bottom: 0,
+          left: 0,
+          right: 0,
+          child: Container(
+            height: 150.0,
+            decoration: BoxDecoration(
+              gradient: LinearGradient(
+                begin: Alignment.topCenter,
+                end: Alignment.bottomCenter,
+                stops: const [0.0, 0.8, 0.95, 1.0],
+                colors: [
+                  bgColor.withOpacity(0.0),
+                  bgColor.withOpacity(0.94),
+                  bgColor.withOpacity(0.99),
+                  bgColor,
+                ],
+              ),
+            ),
+          ),
+        ),
+
+        Positioned(
+          bottom: 1,
+          left: 1,
+          right: 1,
+          child: Padding(
+            padding: const EdgeInsets.fromLTRB(10, 10, 10, 15),
+            child: Text(
+              recipe.title,
+              textAlign: TextAlign.center,
+              style: const TextStyle(
+                shadows: [
+                  Shadow(
+                    blurRadius: 10.0,
+                    color: Colors.black87,
+                    offset: Offset(2, 2),
+                  ),
+                ],
+                height: 1,
+                fontSize: 45.0,
+                fontWeight: FontWeight.bold,
+                color: Colors.white,
+              ),
+            ),
+          ),
+        ),
+      ],
     );
   }
 
@@ -198,11 +203,11 @@ class SelectedRecipeScreen extends StatelessWidget {
     );
   }
 
-  Widget _mainInformationRowText(String text) {
+  Widget _mainInformationRowText(String text, {double fontSize = 13}) {
     return Text(
       text.toUpperCase(),
       style: TextStyle(
-        fontSize: 13,
+        fontSize: fontSize,
         fontWeight: FontWeight.w700,
         color: Colors.grey[500],
       ),
@@ -244,17 +249,38 @@ class SelectedRecipeScreen extends StatelessWidget {
   }
 
   Widget _preparation(Recipe recipe){
-    return Padding(
-      padding: const EdgeInsets.symmetric(horizontal: 20),
-      child: Text(
-        recipe.preparation,
-        textAlign: TextAlign.justify,
-        style: const TextStyle(
-          fontSize: 19,
-          fontWeight: FontWeight.w600,
-          color: Colors.black87,
-        ),
-      ),
+
+    return ListView.builder(
+      shrinkWrap: true,
+      physics: const NeverScrollableScrollPhysics(),
+      padding: EdgeInsets.symmetric(horizontal: 20),
+      itemCount: recipe.preparation.length,
+      itemBuilder: (BuildContext context, int index) {
+        final step = recipe.preparation[index];
+
+        return Padding(
+          padding: const EdgeInsets.only(bottom: 20),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.center,
+            children: [
+
+              _mainInformationRowText('Krok ${index + 1}', fontSize: 21),
+
+              const SizedBox(height: 10),
+
+              Text(
+                step,
+                textAlign: TextAlign.justify,
+                style: const TextStyle(
+                  fontSize: 18,
+                  fontWeight: FontWeight.w600,
+                  color: Colors.black87,
+                ),
+              ),
+            ],
+          ),
+        );
+      },
     );
   }
 
