@@ -59,9 +59,7 @@ class Repository {
       List<Recipe> downloadedRecipes = [];
 
       for (var r in snapshot.docs) {
-        List<String> ingredients = List<String>.from(
-          r.get('ingredients') ?? [],
-        );
+        List<String> ingredients = List<String>.from(r.get('ingredients') ?? [],);
         List<String> matchedIngredients = ingredients.where((ingredient) {
           return _cachedFoods.any(
             (food) => food.name == ingredient.toLowerCase(),
@@ -78,7 +76,7 @@ class Repository {
           desc: r.get('desc'),
           prepTime: r.get('prepTime'),
           kcal_100g: r.get('kcal_100g'),
-          preparation: r.get('preparation'),
+          preparation: List<String>.from(r.get('preparataion') ?? [],)
         );
 
         downloadedRecipes.add(recipe);

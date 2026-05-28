@@ -9,7 +9,7 @@ class Recipe {
   final String kcal_100g;
   final List<String> ingredients;
   final List<String> matchedIngredients;
-  final String preparation;
+  final List<String> preparation;
   final String url;
   final String imageUrl;
 
