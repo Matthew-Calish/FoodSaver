@@ -10,5 +10,7 @@ recipe_matching.py
 !recipes.json
 !ingredient_recipeID_qty.json
 !normalization_results/*
-
+firebase/recipes.db
+firebase/match_recipe_test.py
+firebase/test.py
 .env
