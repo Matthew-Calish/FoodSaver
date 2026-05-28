@@ -1,14 +1,13 @@
 
 
-
 class Recipe {
   final String recipeId;
   final String title;
   final String desc;
   final String prepTime;
   final String kcal_100g;
-  final List<String> ingredients;
-  final List<String> matchedIngredients;
+  final List<Ingredient> ingredients;
+  final List<Ingredient> matchedIngredients;
   final List<String> preparation;
   final String url;
   final String imageUrl;
@@ -26,22 +25,26 @@ class Recipe {
     required this.matchedIngredients,
   });
 
-  // factory Recipe.fromJson(Map<String, dynamic> json) {
-  //   return Recipe(
-  //     recipeId: json['recipe_id'] ?? 0,
-  //     title: json['title'] ?? 'Brak nazwy',
-  //     matchedCount: json['matched_count'] ?? 0,
-  //     totalCount: json['total_count'] ?? 0,
-  //     missingCount: json['missing_count'] ?? 0,
-  //     ingredients: json['ingredients'] != null ? List<String>.from(json['ingredients']) : [],
-  //     matchedIngredientsFlat: json['matched_ingredients_flat'] != null ? List<String>.from(json['matched_ingredients_flat']) : [],
-  //     sourceUrl: json['source_url'] ?? '',
-  //     imageUrl: json['image_url'] ?? '',
-  //     description: json['description'] ?? '',
-  //     prepTime: json['prep_time'] ?? '',
-  //     kcal100g: json['kcal_100g'] ?? '',
-  //     preparation: json['preparation'] ?? '',
-  //   );
-  // }
+}
+
+class Ingredient {
+  final String name;
+  final String? quantity;
+  final List<String> alternatives;
+
+  Ingredient({
+    required this.name,
+    required this.quantity,
+    required this.alternatives,
+
+  });
+
+  factory Ingredient.fromMap(Map<String, dynamic> map) {
+    return Ingredient(
+      name: map['name'] ?? '',
+      quantity: map['quantity'],
+      alternatives: List<String>.from(map['alternatives'] ?? []),
+    );
+  }
 
 }

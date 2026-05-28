@@ -111,9 +111,9 @@ class SelectedRecipeScreen extends StatelessWidget {
               style: const TextStyle(
                 shadows: [
                   Shadow(
-                    blurRadius: 10.0,
+                    blurRadius: 7.0,
                     color: Colors.black87,
-                    offset: Offset(2, 2),
+                    offset: Offset(0, 1),
                   ),
                 ],
                 height: 1,
@@ -232,7 +232,7 @@ class SelectedRecipeScreen extends StatelessWidget {
                 child: Row(
                   children: [
                     Text(
-                      ingredient[0].toUpperCase() + ingredient.substring(1),
+                      ingredient.name[0].toUpperCase() + ingredient.name.substring(1),
                       style: const TextStyle(
                         fontSize: 20,
                         fontWeight: FontWeight.w700,

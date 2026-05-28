@@ -1,7 +1,6 @@
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:foodsaver/db_model/recipe.dart';
 
-import '../firebase/recipes_firestore.dart';
 import 'database.dart';
 import 'food_item.dart';
 import 'package:foodsaver/common/foodPresets.dart';
@@ -59,12 +58,19 @@ class Repository {
       List<Recipe> downloadedRecipes = [];
 
       for (var r in snapshot.docs) {
-        List<String> ingredients = List<String>.from(r.get('ingredients') ?? [],);
-        List<String> matchedIngredients = ingredients.where((ingredient) {
+
+        final List<dynamic> ingredientsData = r.get('ingredients') ?? [];
+
+        List<Ingredient> ingredients = ingredientsData
+            .map((item) => Ingredient.fromMap(item as Map<String, dynamic>))
+            .toList();
+
+        List<Ingredient> matchedIngredients = ingredients.where((ingredient) {
           return _cachedFoods.any(
-            (food) => food.name == ingredient.toLowerCase(),
+                (food) => food.name == ingredient.name.toLowerCase(),
           );
         }).toList();
+
 
         Recipe recipe = Recipe(
           recipeId: r.id,
