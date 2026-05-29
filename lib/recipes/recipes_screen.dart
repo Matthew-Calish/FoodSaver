@@ -164,26 +164,7 @@ class RecipesScreen extends StatelessWidget {
         duration: const Duration(milliseconds: 200),
         curve: Curves.easeInOut,
         padding: const EdgeInsets.symmetric(horizontal: 12.0, vertical: 6.0),
-        decoration: BoxDecoration(
-
-          gradient: isSelected ? const LinearGradient(
-            colors: [
-              Color(0xFF66BB6A),
-              Color(0xFF2E7D32),
-            ],
-            begin: Alignment.topLeft,
-            end: Alignment.bottomRight,
-          ): LinearGradient(
-            colors: [
-              Colors.transparent.withOpacity(0.01),
-              Colors.transparent.withOpacity(0.05),
-            ],
-            begin: Alignment.topLeft,
-            end: Alignment.bottomRight,
-          ),
-          // color: isSelected ? null : Colors.grey,
-          borderRadius: BorderRadius.circular(30.0),
-        ),
+        decoration: dynamicGradientBoxDecoration(isSelected),
         child: Text(
           option.name.toString()[0].toUpperCase() +
               option.name.toString().substring(1),

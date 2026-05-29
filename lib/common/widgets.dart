@@ -5,20 +5,45 @@ Widget foodSaverGradientContainer({
   double borderRadius = 0,
 }) {
   return Container(
-    decoration: BoxDecoration(
-      borderRadius: BorderRadius.circular(borderRadius),
-      gradient: const LinearGradient(
-        colors: [
-          Color(0xFF66BB6A), // Jasny zielony
-          Color(0xFF2E7D32), // Ciemny zielony
-        ],
-        begin: Alignment.topLeft,
-        end: Alignment.bottomRight,
-      ),
-    ),
+    decoration: foodSaverBoxDecoration(borderRadius),
     child: child,
   );
 }
+
+BoxDecoration foodSaverBoxDecoration(double borderRadius){
+  return BoxDecoration(
+    borderRadius: BorderRadius.circular(borderRadius),
+    gradient: const LinearGradient(
+      colors: foodSaverMainColors,
+      begin: Alignment.topLeft,
+      end: Alignment.bottomRight,
+    ),
+  );
+}
+
+BoxDecoration dynamicGradientBoxDecoration(bool isActive){
+  return BoxDecoration(
+
+    gradient: isActive ? const LinearGradient(
+      colors: foodSaverMainColors,
+      begin: Alignment.topLeft,
+      end: Alignment.bottomRight,
+    ): LinearGradient(
+      colors: [
+        Colors.transparent.withOpacity(0.02),
+        Colors.transparent.withOpacity(0.06),
+      ],
+      begin: Alignment.topLeft,
+      end: Alignment.bottomRight,
+    ),
+    borderRadius: BorderRadius.circular(30.0),
+  );
+}
+
+const List<Color> foodSaverMainColors = [
+  Color(0xFF66BB6A),
+  Color(0xFF2E7D32),
+];
 
 PreferredSizeWidget? secondaryScreenAppBar(BuildContext context, String title) {
   return AppBar(

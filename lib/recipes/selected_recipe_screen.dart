@@ -21,7 +21,6 @@ class SelectedRecipeScreen extends StatelessWidget {
   }
 
   Widget _buildBody(BuildContext context, Recipe recipe) {
-
     return SingleChildScrollView(
       padding: EdgeInsets.all(16),
       child: Card(
@@ -34,11 +33,11 @@ class SelectedRecipeScreen extends StatelessWidget {
 
             _mainInformationRow(recipe),
 
-            const SizedBox(height: 20),
+            const SizedBox(height: 25),
 
-            _ingredientsList(recipe),
+            _ingredientsGrid(recipe),
 
-            const SizedBox(height: 20),
+            const SizedBox(height: 25),
 
             _preparation(recipe),
 
@@ -47,15 +46,13 @@ class SelectedRecipeScreen extends StatelessWidget {
             _sourceUrl(recipe),
 
             const SizedBox(height: 30),
-
           ],
         ),
       ),
     );
   }
 
-  Widget _photoAndTitle(BuildContext context,Recipe recipe) {
-
+  Widget _photoAndTitle(BuildContext context, Recipe recipe) {
     final bgColor = Theme.of(context).colorScheme.surfaceContainerLow;
 
     return Stack(
@@ -69,11 +66,7 @@ class SelectedRecipeScreen extends StatelessWidget {
             height: 220.0,
             width: double.infinity,
             color: Colors.grey[300],
-            child: const Icon(
-              Icons.broken_image,
-              color: Colors.grey,
-              size: 50,
-            ),
+            child: const Icon(Icons.broken_image, color: Colors.grey, size: 50),
           ),
         ),
 
@@ -138,18 +131,20 @@ class SelectedRecipeScreen extends StatelessWidget {
         ? Colors.lightGreen
         : Colors.orange;
 
+    const double fontSize = 22;
+
     return Row(
       mainAxisAlignment: MainAxisAlignment.spaceAround,
       crossAxisAlignment: CrossAxisAlignment.center,
       children: [
         Column(
           children: [
-            _mainInformationRowText('składniki'),
+            _headerText('składniki'),
 
             Text.rich(
               TextSpan(
                 style: TextStyle(
-                  fontSize: 23.0,
+                  fontSize: fontSize,
                   height: 1.2,
                   fontWeight: FontWeight.w700,
                   color: Colors.grey[800],
@@ -171,11 +166,11 @@ class SelectedRecipeScreen extends StatelessWidget {
 
         Column(
           children: [
-            _mainInformationRowText('czas'),
+            _headerText('czas'),
             Text(
               recipe.prepTime,
               style: TextStyle(
-                fontSize: 23.0,
+                fontSize: fontSize,
                 height: 1.2,
                 fontWeight: FontWeight.w700,
                 color: Colors.lightGreen,
@@ -186,11 +181,11 @@ class SelectedRecipeScreen extends StatelessWidget {
 
         Column(
           children: [
-            _mainInformationRowText('kcal/100g'),
+            _headerText('kcal/100g'),
             Text(
               recipe.kcal_100g,
               style: TextStyle(
-                fontSize: 23.0,
+                fontSize: fontSize,
                 height: 1.2,
                 fontWeight: FontWeight.w700,
                 color: Colors.black54,
@@ -198,18 +193,78 @@ class SelectedRecipeScreen extends StatelessWidget {
             ),
           ],
         ),
-
       ],
     );
   }
 
-  Widget _mainInformationRowText(String text, {double fontSize = 13}) {
+  Widget _headerText(String text, {double fontSize = 13}) {
     return Text(
       text.toUpperCase(),
       style: TextStyle(
         fontSize: fontSize,
         fontWeight: FontWeight.w700,
         color: Colors.grey[500],
+      ),
+    );
+  }
+
+  Widget _ingredientsGrid(Recipe recipe) {
+
+    return Padding(
+      padding: const EdgeInsets.symmetric(horizontal: 15),
+      child: Wrap(
+        alignment: WrapAlignment.center,
+        runAlignment: WrapAlignment.center,
+        spacing: 8.0,
+        runSpacing: 8.0,
+        children: recipe.ingredients.map((ingredient) {
+          return _ingredientPill(ingredient, recipe.matchedIngredients.contains(ingredient));
+        }).toList(),
+      ),
+    );
+  }
+
+  Widget _ingredientPill(Ingredient ingredient, bool isMatched) {
+
+    return Container(
+      padding: const EdgeInsets.symmetric(horizontal: 12.0, vertical: 8.0),
+      decoration: dynamicGradientBoxDecoration(isMatched),
+
+      child: Row(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+      
+          Icon(
+            isMatched ? Icons.check : Icons.close,
+            size: 18.0,
+            color: isMatched ? Colors.white : Colors.black54,
+          ),
+          const SizedBox(width: 6.0),
+      
+          Text(
+            ingredient.name[0].toUpperCase() + ingredient.name.substring(1),
+            style: TextStyle(
+              fontSize: 14.0,
+              fontWeight: FontWeight.w700,
+              color: isMatched ? Colors.white : Colors.black54,
+            ),
+          ),
+
+          if (ingredient.quantity != null || ingredient.alternatives.isNotEmpty) ...[
+            const SizedBox(width: 7.0),
+
+            GestureDetector(
+              onTap: () {
+              },
+              child: Icon(
+                Icons.info_outline,
+                size: 17.0,
+                color: isMatched ? Colors.white : Colors.black54,
+              ),
+            ),
+          ]
+
+        ],
       ),
     );
   }
@@ -223,20 +278,108 @@ class SelectedRecipeScreen extends StatelessWidget {
       itemBuilder: (BuildContext context, int index) {
         final ingredient = recipe.ingredients[index];
 
+        String quantityText;
+        if (ingredient.quantity != null) {
+          quantityText = '- ${ingredient.quantity}';
+        } else {
+          quantityText = '';
+        }
+
+        // return Padding(
+        //   padding: const EdgeInsets.only(bottom: 12),
+        //   child: Stack(
+        //     alignment: Alignment.center,
+        //     fit: StackFit.passthrough,
+        //     children: [
+        //
+        //       foodSaverGradientContainer(
+        //         borderRadius: 30,
+        //         child: Padding(
+        //             padding: const EdgeInsets.symmetric(vertical: 8, horizontal: 17),
+        //             child: SizedBox(width: 400, height: 50)
+        //         )
+        //       ),
+        //
+        //       Padding(
+        //         padding: const EdgeInsets.symmetric(
+        //           vertical: 8,
+        //           horizontal: 17,
+        //         ),
+        //         child: Column(
+        //           crossAxisAlignment: CrossAxisAlignment.start,
+        //           children: [
+        //             Row(
+        //               mainAxisAlignment: MainAxisAlignment.spaceBetween,
+        //               children: [
+        //                 Text(
+        //                   ingredient.name[0].toUpperCase() +
+        //                       ingredient.name.substring(1),
+        //                   style: const TextStyle(
+        //                     fontSize: 20,
+        //                     fontWeight: FontWeight.w700,
+        //                     color: Colors.white,
+        //                   ),
+        //                 ),
+        //               ],
+        //             ),
+        //
+        //             const SizedBox(height: 2),
+        //
+        //             Padding(
+        //               padding: EdgeInsets.only(left: 5),
+        //               child: Text(
+        //                 quantityText,
+        //                 style: const TextStyle(
+        //                   fontSize: 16,
+        //                   fontWeight: FontWeight.w700,
+        //                   color: Colors.white,
+        //                 ),
+        //               ),
+        //             ),
+        //           ],
+        //         ),
+        //       ),
+        //     ],
+        //   ),
+        // );
+
         return Padding(
           padding: const EdgeInsets.only(bottom: 12),
           child: foodSaverGradientContainer(
               borderRadius: 30,
               child: Padding(
-                padding: const EdgeInsets.symmetric(vertical: 8, horizontal: 14),
-                child: Row(
+                padding: const EdgeInsets.symmetric(vertical: 8, horizontal: 17),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text(
-                      ingredient.name[0].toUpperCase() + ingredient.name.substring(1),
-                      style: const TextStyle(
-                        fontSize: 20,
-                        fontWeight: FontWeight.w700,
-                        color: Colors.white,
+
+                    Row(
+                      mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                      children: [
+                        Text(
+                          ingredient.name[0].toUpperCase() + ingredient.name.substring(1),
+                          style: const TextStyle(
+                            fontSize: 20,
+                            fontWeight: FontWeight.w700,
+                            color: Colors.white,
+                          ),
+                        ),
+                      ],
+                    ),
+
+
+
+                    const SizedBox(height: 2),
+
+                    Padding(
+                      padding: EdgeInsets.only(left: 5),
+                      child: Text(
+                        quantityText,
+                        style: const TextStyle(
+                          fontSize: 16,
+                          fontWeight: FontWeight.w700,
+                          color: Colors.white,
+                        ),
                       ),
                     ),
                   ],
@@ -248,8 +391,7 @@ class SelectedRecipeScreen extends StatelessWidget {
     );
   }
 
-  Widget _preparation(Recipe recipe){
-
+  Widget _preparation(Recipe recipe) {
     return ListView.builder(
       shrinkWrap: true,
       physics: const NeverScrollableScrollPhysics(),
@@ -263,8 +405,7 @@ class SelectedRecipeScreen extends StatelessWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.center,
             children: [
-
-              _mainInformationRowText('Krok ${index + 1}', fontSize: 21),
+              _headerText('Krok ${index + 1}', fontSize: 21),
 
               const SizedBox(height: 10),
 
@@ -290,7 +431,7 @@ class SelectedRecipeScreen extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.center,
         children: [
-          _mainInformationRowText('Źródło'),
+          _headerText('Źródło'),
           const SizedBox(height: 8),
 
           InkWell(
@@ -320,5 +461,4 @@ class SelectedRecipeScreen extends StatelessWidget {
       ),
     );
   }
-
 }

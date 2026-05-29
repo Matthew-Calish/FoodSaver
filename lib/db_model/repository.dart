@@ -52,7 +52,7 @@ class Repository {
       QuerySnapshot snapshot = await FirebaseFirestore.instance
           .collection('recipes')
           .orderBy('title')
-          .limit(100)
+          // .limit(100)
           .get();
 
       List<Recipe> downloadedRecipes = [];
