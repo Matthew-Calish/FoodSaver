@@ -9,7 +9,7 @@ firebase_admin.initialize_app(cred)
 db = firestore.client()
 print("Connected to Firebase!")
 
-conn = sqlite3.connect('recipes.db')
+conn = sqlite3.connect('recipes2.db')
 cursor = conn.cursor()
 
 cursor.execute("SELECT id, name FROM ingredient")
@@ -25,7 +25,10 @@ recipes = cursor.fetchall()
 
 print(f"Found {len(recipes)} recipes. Starting migration...")
 
-for r in recipes[10:]:
+def safe_cast(val, cast_type):
+    return cast_type(val) if val is not None else None
+
+for r in recipes:
     recipe_id = r[0]
 
     raw_preparation = r[7].split("\n\n")
@@ -40,14 +43,15 @@ for r in recipes[10:]:
         clean_text = re.sub(r"^Krok \d+\s*-\s*", "", step)
         preparation.append(clean_text)
     
+
     recipe_document = {
-        "title": r[1],
-        "url": r[2],
-        "imageUrl": r[3],
-        "desc": r[4],
-        "prepTime": r[5],
-        "kcal_100g": r[6],
-        "preparation": preparation,
+        "title": safe_cast(r[1], str),
+        "url": safe_cast(r[2], str),
+        "imageUrl": safe_cast(r[3], str),
+        "desc": safe_cast(r[4], str),
+        "prepTime": safe_cast(r[5], str),
+        "kcal_100g": safe_cast(r[6], int),
+        "preparation": raw_preparation,
         "search_ingredients": [], # The flat array for Firebase querying
         "ingredients": []  # The structured array for your Flutter UI
     }
@@ -64,13 +68,13 @@ for r in recipes[10:]:
     search_ingredients_set = set()
 
     for row in linked_ingredients:
-        main_id = row[0]
-        alt_ids = [alt_id for alt_id in row[1:5] if alt_id is not None] 
-        original_text = row[5]
-        quantity = row[6] if row[6] != "as desired/none" else None
+        main_id = safe_cast(row[0], int)
+        alt_ids = [safe_cast(alt_id, int) for alt_id in row[1:5] if alt_id is not None] 
+        original_text = safe_cast(row[5], str)
+        quantity = safe_cast(row[6], str) if row[6] != "as desired/none" else None
 
-        main_name = ingredients_map.get(main_id)
-        alt_names = [ingredients_map.get(alt_id) for alt_id in alt_ids]
+        main_name = safe_cast(ingredients_map.get(main_id), str)
+        alt_names = [safe_cast(ingredients_map.get(alt_id), str) for alt_id in alt_ids]
 
         recipe_document["ingredients"].append({
             "name": main_name,
@@ -86,7 +90,7 @@ for r in recipes[10:]:
 
     recipe_document["search_ingredients"] = list(search_ingredients_set)
 
-    db.collection('recipes').add(recipe_document)
+    db.collection('recipes2').add(recipe_document)
     print(f"Migrated: {recipe_document['title']}")
 
 print("Migration successfully completed! Check your Firebase Console.")

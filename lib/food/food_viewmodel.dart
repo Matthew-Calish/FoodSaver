@@ -49,7 +49,7 @@ class FoodViewModel extends ChangeNotifier {
   File? get currentImageFile => _currentImageFile;
   String? get currentCategoryAssetPath => _currentFoodPresetAssetPath;
 
-  List<FoodPreset> get availableFoodPresets => foodPresets;
+  List<FoodPreset> get availableFoodPresets => _repository.getAllFood();
 
   Future<void> loadFoods() async {
     _isLoading = true;

@@ -12,6 +12,7 @@ class Repository {
   List<FoodItem> _cachedFoods = [];
   List<Recipe> _allRecipes = [];
   List<Recipe> _matchedRecipes = [];
+  List<FoodPreset> _allFood = [];
 
   Repository(this._db);
 
@@ -40,6 +41,10 @@ class Repository {
     return _allRecipes;
   }
 
+  List<FoodPreset> getAllFood() {
+    return _allFood;
+  }
+
   List<Recipe> getMatchedRecipes() {
     _matchedRecipes = _allRecipes.where((recipe) {
       return recipe.matchedIngredients.isNotEmpty;
@@ -50,12 +55,13 @@ class Repository {
   Future<List<Recipe>?> _getAllRecipesFirebase() async {
     try {
       QuerySnapshot snapshot = await FirebaseFirestore.instance
-          .collection('recipes')
+          .collection('recipes2')
           .orderBy('title')
           // .limit(100)
           .get();
 
       List<Recipe> downloadedRecipes = [];
+      Set<String> downloadedFood = {};
 
       for (var r in snapshot.docs) {
 
@@ -71,6 +77,14 @@ class Repository {
           );
         }).toList();
 
+        for (Ingredient ing in ingredients) {
+          downloadedFood.add(ing.name);
+
+          for (String alt in ing.alternatives) {
+            downloadedFood.add(alt);
+          }
+        }
+
 
         Recipe recipe = Recipe(
           recipeId: r.id,
@@ -80,12 +94,16 @@ class Repository {
           url: r.get('url'),
           imageUrl: r.get('imageUrl'),
           desc: r.get('desc'),
-          prepTime: r.get('prepTime'),
-          kcal_100g: r.get('kcal_100g'),
+          prepTime: r.get('prepTime') ?? "",
+          kcal_100g: r.get('kcal_100g').toString() ?? "",
           preparation: List<String>.from(r.get('preparation') ?? [],)
         );
 
         downloadedRecipes.add(recipe);
+      }
+      _allFood.clear();
+      for(String s in downloadedFood) {
+        _allFood.add(FoodPreset(name: s, fileName: null));
       }
       return downloadedRecipes;
     } catch (e) {

@@ -14,3 +14,10 @@ firebase/recipes.db
 firebase/match_recipe_test.py
 firebase/test.py
 .env
+
+firebase/recipes2.db
+firebase/test2.py
+recipes.db
+recipes2.db
+wot.py
+wot2.py

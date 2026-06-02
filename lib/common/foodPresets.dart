@@ -1,13 +1,13 @@
 class FoodPreset {
   final String name;
-  final String fileName;
+  final String? fileName;
 
   FoodPreset({
     required this.name,
     required this.fileName,
   });
 
-  String get assetPath => 'assets/drawable/food_images/$fileName';
+  String? get assetPath => fileName != null ? 'assets/drawable/food_images/$fileName' : null;
 
 }
 

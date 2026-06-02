@@ -135,7 +135,7 @@ class FoodItemCard extends StatelessWidget {
     final state = (
       hasImage: foodItem.imagePath != null,
       hasKnownPreset: viewModel.availableFoodPresets.any(
-        (c) => c.name == foodItem.name,
+        (c) => c.name == foodItem.name && c.assetPath != null
       ),
     );
 
@@ -150,8 +150,8 @@ class FoodItemCard extends StatelessWidget {
           ),
           (hasImage: false, hasKnownPreset: true) => Image.asset(
             viewModel.availableFoodPresets
-                .firstWhere((c) => c.name == foodItem.name)
-                .assetPath,
+                .firstWhere((c) => c.name == foodItem.name && c.assetPath != null)
+                .assetPath!,
             height: 130,
             fit: BoxFit.cover,
           ),
