@@ -7,7 +7,7 @@ class Recipe {
   final String prepTime;
   final String kcal_100g;
   final List<Ingredient> ingredients;
-  final List<Ingredient> matchedIngredients;
+  List<Ingredient> matchedIngredients;
   final List<String> preparation;
   final String url;
   final String imageUrl;
