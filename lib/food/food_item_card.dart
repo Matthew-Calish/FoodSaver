@@ -65,22 +65,27 @@ class FoodItemCard extends StatelessWidget {
                   mainAxisSize: MainAxisSize.min,
                   children: [
                     Row(
-                      mainAxisAlignment: MainAxisAlignment.spaceBetween,
                       children: [
-                        Text(
-                          'TERMIN WAŻNOŚCI',
-                          style: TextStyle(
-                            fontSize: 13,
-                            fontWeight: FontWeight.w700,
-                            color: Colors.grey[500],
+                        Expanded(
+                          child: Text(
+                            'TERMIN WAŻNOŚCI',
+                            textAlign: TextAlign.left,
+                            style: TextStyle(
+                              fontSize: 13,
+                              fontWeight: FontWeight.w700,
+                              color: Colors.grey[500],
+                            ),
                           ),
                         ),
-                        Text(
-                          foodItem.isExpired ? 'PO TERMINIE' : 'POZOSTAŁO',
-                          style: TextStyle(
-                            fontSize: 13,
-                            fontWeight: FontWeight.w700,
-                            color: Colors.grey[500],
+                        Expanded(
+                          child: Text(
+                            foodItem.isExpired ? 'PO TERMINIE' : 'POZOSTAŁO',
+                            textAlign: TextAlign.right,
+                            style: TextStyle(
+                              fontSize: 13,
+                              fontWeight: FontWeight.w700,
+                              color: Colors.grey[500],
+                            ),
                           ),
                         ),
                       ],
@@ -89,26 +94,31 @@ class FoodItemCard extends StatelessWidget {
                     const SizedBox(height: 2),
 
                     Row(
-                      mainAxisAlignment: MainAxisAlignment.spaceBetween,
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        Text(
-                          foodItem.formattedExpirationDate,
-                          style: TextStyle(
-                            fontSize: 14,
-                            fontWeight: FontWeight.w600,
-                            height: 1.0,
-                            color: Colors.grey[800],
+                        Expanded(
+                          child: Text(
+                            foodItem.formattedExpirationDate,
+                            textAlign: TextAlign.left,
+                            style: TextStyle(
+                              fontSize: 14,
+                              fontWeight: FontWeight.w600,
+                              height: 1.0,
+                              color: Colors.grey[800],
+                            ),
                           ),
                         ),
-                        Text(
-                          '${foodItem.daysLeft.abs()} dni',
-                          style: TextStyle(
-                            fontSize: 22,
-                            fontWeight: FontWeight.bold,
-                            height: 1.0,
-                            color: viewModel.getProgressColor(
-                              foodItem.daysLeft,
+                        Expanded(
+                          child: Text(
+                            '${foodItem.daysLeft.abs()} dni',
+                            textAlign: TextAlign.right,
+                            style: TextStyle(
+                              fontSize: 22,
+                              fontWeight: FontWeight.bold,
+                              height: 1.0,
+                              color: viewModel.getProgressColor(
+                                foodItem.daysLeft,
+                              ),
                             ),
                           ),
                         ),
