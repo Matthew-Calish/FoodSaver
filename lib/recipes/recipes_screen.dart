@@ -108,28 +108,18 @@ class RecipesScreen extends StatelessWidget {
                           borderRadius: BorderRadius.circular(12),
                         ),
                         onSelected: (value) {
+                          viewModel.setSortOption(value);
                           debugPrint('Wybrano sortowanie: $value');
                         },
                         itemBuilder: (context) => [
                           buildSortMenuItem(
-                            'date_asc',
-                            'Kolejność dodania',
+                            'match_asc',
+                            'Liczba dopasowań',
                             Icons.arrow_upward,
                           ),
                           buildSortMenuItem(
-                            'date_desc',
-                            'Kolejność dodania',
-                            Icons.arrow_downward,
-                          ),
-                          const PopupMenuDivider(),
-                          buildSortMenuItem(
-                            'exp_asc',
-                            'Czas do przeterminowania',
-                            Icons.arrow_upward,
-                          ),
-                          buildSortMenuItem(
-                            'exp_desc',
-                            'Czas do przeterminowania',
+                            'match_desc',
+                            'Liczba dopasowań',
                             Icons.arrow_downward,
                           ),
                           const PopupMenuDivider(),

@@ -22,7 +22,28 @@ class FoodViewModel extends ChangeNotifier {
   }
 
   List<FoodItem> _foods = [];
-  List<FoodItem> get foods => _foods;
+  List<FoodItem> get foods {
+    List<FoodItem> filteredFoods;
+    switch (_currentFilterOption) {
+      case 'fresh':
+        filteredFoods = _foods.where((item) => !item.isExpired).toList();
+        break;
+      case 'expired':
+        filteredFoods = _foods.where((item) => item.isExpired).toList();
+        break;
+      case 'all':
+      default:
+        filteredFoods = List.from(_foods);
+        break;
+    }
+    return filteredFoods;
+  }
+
+  String _currentSortOption = 'date_desc';
+  String get currentSortOption => _currentSortOption;
+
+  String _currentFilterOption = 'all';
+  String get currentFilterOption => _currentFilterOption;
 
   bool _isLoading = true;
   bool get isLoading => _isLoading;
@@ -57,6 +78,7 @@ class FoodViewModel extends ChangeNotifier {
 
     try {
       _foods = await _repository.getFoods();
+      _applySorting();
       Logger.log("Start loading foods");
     } catch (e) {
       _errorMessage = e.toString();
@@ -129,6 +151,40 @@ class FoodViewModel extends ChangeNotifier {
     _currentFoodPresetAssetPath = foundCategory?.assetPath;
     notifyListeners();
 
+  }
+
+  void setSortOption(String option) {
+    _currentSortOption = option;
+    _applySorting();
+    notifyListeners();
+  }
+
+  void setFilterOption(String option) {
+    _currentFilterOption = option;
+    notifyListeners();
+  }
+
+  void _applySorting() {
+    switch (_currentSortOption) {
+      case 'date_asc':
+        _foods.sort((a, b) => a.dateAdded.compareTo(b.dateAdded));
+        break;
+      case 'date_desc':
+        _foods.sort((a, b) => b.dateAdded.compareTo(a.dateAdded));
+        break;
+      case 'exp_asc':
+        _foods.sort((a, b) => a.expirationDate.compareTo(b.expirationDate));
+        break;
+      case 'exp_desc':
+        _foods.sort((a, b) => b.expirationDate.compareTo(a.expirationDate));
+        break;
+      case 'alpha_asc':
+        _foods.sort((a, b) => a.name.toLowerCase().compareTo(b.name.toLowerCase()));
+        break;
+      case 'alpha_desc':
+        _foods.sort((a, b) => b.name.toLowerCase().compareTo(a.name.toLowerCase()));
+        break;
+    }
   }
 
   Color getProgressColor(int daysLeft) {

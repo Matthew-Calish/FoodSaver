@@ -27,6 +27,9 @@ class RecipesViewModel extends ChangeNotifier {
   FilterOption _selectedFilterOption = FilterOption.dopasowane;
   FilterOption get selectedFilterOption => _selectedFilterOption;
 
+  String _currentSortOption = 'match_desc';
+  String get currentSortOption => _currentSortOption;
+
   final _recipeSearchController = TextEditingController();
   TextEditingController get recipeSearchController => _recipeSearchController;
 
@@ -36,9 +39,24 @@ class RecipesViewModel extends ChangeNotifier {
         : _repository.getAllRecipes();
 
     if (_recipeSearchController.text.isNotEmpty) {
-      return baseList.where((r) => 
+      baseList = baseList.where((r) => 
         r.title.toLowerCase().contains(_recipeSearchController.text.toLowerCase())
       ).toList();
+    }
+
+    switch (_currentSortOption) {
+      case 'match_asc':
+        baseList.sort((a, b) => a.matchedIngredients.length.compareTo(b.matchedIngredients.length));
+        break;
+      case 'match_desc':
+        baseList.sort((a, b) => b.matchedIngredients.length.compareTo(a.matchedIngredients.length));
+        break;
+      case 'alpha_asc':
+        baseList.sort((a, b) => a.title.toLowerCase().compareTo(b.title.toLowerCase()));
+        break;
+      case 'alpha_desc':
+        baseList.sort((a, b) => b.title.toLowerCase().compareTo(a.title.toLowerCase()));
+        break;
     }
     
     return baseList;
@@ -61,6 +79,11 @@ class RecipesViewModel extends ChangeNotifier {
 
   void filterRecipes(FilterOption value) {
     _selectedFilterOption = value;
+    notifyListeners();
+  }
+
+  void setSortOption(String value) {
+    _currentSortOption = value;
     notifyListeners();
   }
 
