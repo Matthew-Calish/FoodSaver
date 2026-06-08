@@ -1,20 +1,25 @@
+import 'package:flutter/foundation.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:foodsaver/db_model/recipe.dart';
-
-import '../firebase/recipes_firestore.dart';
+import 'package:foodsaver/common/notification_service.dart';
 import 'database.dart';
 import 'food_item.dart';
 import 'package:foodsaver/common/foodPresets.dart';
 
-import 'food_item.dart';
-
-class Repository {
+class Repository extends ChangeNotifier {
   final DataBase _db;
   List<FoodItem> _cachedFoods = [];
   List<Recipe> _allRecipes = [];
-  List<Recipe> _matchedRecipes = [];
+  List<FoodPreset> _allFood = [];
 
-  Repository(this._db);
+  Repository(this._db) {
+    _initNotifications();
+  }
+
+  Future<void> _initNotifications() async {
+    await getFoods();
+    await _updateAllNotifications();
+  }
 
   Future<List<FoodItem>> getFoods() async {
     if (_cachedFoods.isEmpty) {
@@ -26,69 +31,108 @@ class Repository {
   Future<void> addOrUpdateFood(FoodItem food) async {
     await _db.insertFood(food);
     _cachedFoods = await _db.retrieveFood();
+    refreshMatching();
+    await _updateAllNotifications();
+    notifyListeners();
   }
 
   Future<void> deleteFood(int id) async {
     await _db.deleteFood(id);
     _cachedFoods = await _db.retrieveFood();
+    refreshMatching();
+    await _updateAllNotifications();
+    notifyListeners();
   }
 
-  Future<List<Recipe>> fetchAllRecipes() async {
-    if (_allRecipes.isEmpty) {
-      _allRecipes = await _getAllRecipesFirebase() ?? [];
-    }
-    return _allRecipes;
+  Future<void> fetchAllRecipes() async {
+    await getFoods();
+    _allRecipes = await _getAllRecipesFirebase() ?? [];
+    refreshMatching();
+    notifyListeners();
   }
 
-  List<Recipe> getAllRecipes() {
-    return _allRecipes;
-  }
+  List<Recipe> getAllRecipes() => _allRecipes;
+  List<FoodPreset> getAllFood() => _allFood;
 
   List<Recipe> getMatchedRecipes() {
-    _matchedRecipes = _allRecipes.where((recipe) {
-      return recipe.matchedIngredients.isNotEmpty;
-    }).toList();
-    return _matchedRecipes;
+    return _allRecipes.where((recipe) => recipe.matchedIngredients.isNotEmpty).toList();
+  }
+
+  Future<int> getNotificationDays() async {
+    String? val = await _db.getSetting('notification_days');
+    return int.tryParse(val ?? '1') ?? 1;
+  }
+
+  Future<void> setNotificationDays(int days) async {
+    await _db.saveSetting('notification_days', days.toString());
+    await _updateAllNotifications();
+    notifyListeners();
+  }
+
+  Future<void> _updateAllNotifications() async {
+    final service = NotificationService();
+    await service.cancelAllNotifications();
+    
+    final daysBefore = await getNotificationDays();
+    final foods = await getFoods();
+    
+    for (var food in foods) {
+      if (!food.isExpired) {
+        await service.scheduleNotification(food, daysBefore);
+      }
+    }
+  }
+
+  void refreshMatching() {
+    for (var recipe in _allRecipes) {
+      recipe.matchedIngredients = recipe.ingredients.where((ingredient) {
+        return _cachedFoods.any(
+          (food) => food.name.toLowerCase() == ingredient.name.toLowerCase(),
+        );
+      }).toList();
+    }
   }
 
   Future<List<Recipe>?> _getAllRecipesFirebase() async {
     try {
       QuerySnapshot snapshot = await FirebaseFirestore.instance
-          .collection('recipes')
+          .collection('recipes2')
           .orderBy('title')
-          .limit(100)
           .get();
 
       List<Recipe> downloadedRecipes = [];
+      Set<String> downloadedFood = {};
 
       for (var r in snapshot.docs) {
-        List<String> ingredients = List<String>.from(
-          r.get('ingredients') ?? [],
-        );
-        List<String> matchedIngredients = ingredients.where((ingredient) {
-          return _cachedFoods.any(
-            (food) => food.name == ingredient.toLowerCase(),
-          );
-        }).toList();
+        final List<dynamic> ingredientsData = r.get('ingredients') ?? [];
+        List<Ingredient> ingredients = ingredientsData
+            .map((item) => Ingredient.fromMap(item as Map<String, dynamic>))
+            .toList();
 
-        Recipe recipe = Recipe(
+        for (Ingredient ing in ingredients) {
+          downloadedFood.add(ing.name);
+          for (String alt in ing.alternatives) {
+            downloadedFood.add(alt);
+          }
+        }
+
+        downloadedRecipes.add(Recipe(
           recipeId: r.id,
           title: r.get('title'),
           ingredients: ingredients,
-          matchedIngredients: matchedIngredients,
+          matchedIngredients: [], // Zostanie wypełnione przez refreshMatching
           url: r.get('url'),
           imageUrl: r.get('imageUrl'),
           desc: r.get('desc'),
-          prepTime: r.get('prepTime'),
-          kcal_100g: r.get('kcal_100g'),
-          preparation: r.get('preparation'),
-        );
-
-        downloadedRecipes.add(recipe);
+          prepTime: r.get('prepTime') ?? "",
+          kcal_100g: r.get('kcal_100g').toString(),
+          preparation: List<String>.from(r.get('preparation') ?? []),
+        ));
       }
+      _allFood = downloadedFood.map((s) => FoodPreset(name: s, fileName: null)).toList();
       return downloadedRecipes;
     } catch (e) {
-      print('Wystąpił błąd: $e');
+      debugPrint('Błąd pobierania: $e');
     }
     return null;
   }

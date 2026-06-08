@@ -3,6 +3,7 @@ import json
 from normalizer import IngredientNormalizer
 from pathlib import Path
 
+name_to_new_id = {}
 
 # Loads normalized ingredients to database
 def load_json_ingredients_to_db(json_dir_path, db_name):
@@ -19,6 +20,12 @@ def load_json_ingredients_to_db(json_dir_path, db_name):
 
                 for ingredient_data in ingredients_data:
                     recipe_id = ingredient_data["recipe_id"]
+
+                    # print(f"id {recipe_id}, name {ingredient_data['name']}")
+                    if ingredient_data['name'] not in name_to_new_id:
+                        print(f"NO recipe with name: {ingredient_data['name']}!")
+                        continue
+                    recipe_id = name_to_new_id[ingredient_data['name']]
 
                     ing_name = ingredient_data["original_text"]
                     quantity_text = ingredient_data["quantity"]
@@ -90,7 +97,7 @@ def load_json_recipes_to_db(json_data, db_name="recipes2.db"):
                 prep_blocks.append(recipe["preparation"]["intro"]["text"])
             
             for step in recipe["preparation"]["steps"]:
-                step_text = f"Krok {step['step']} - {step['name']}:\n{step['text']}"
+                step_text = f"{step['text']}"
                 prep_blocks.append(step_text)
                 
             if recipe["preparation"]["outro"]["text"]:
@@ -113,6 +120,7 @@ def load_json_recipes_to_db(json_data, db_name="recipes2.db"):
             
             recipe_id = cursor.lastrowid
             print(f"Dodano przepis: {recipe['name']} (ID: {recipe_id})")
+            name_to_new_id[recipe['name']] = recipe_id
 
             for item in recipe["ingredients"]:
                 ing_name = item["ingredient"].lower().strip()
@@ -127,7 +135,7 @@ def load_json_recipes_to_db(json_data, db_name="recipes2.db"):
                 ingredients_json.append(ingredient_item)
         
         
-        path_output = "ingredient_recipeID_qty.json"
+        path_output = "ingredient_recipeID_qty2.json"
         with open(path_output, 'w', encoding='utf-8') as f:
             json.dump(ingredients_json, f, ensure_ascii=False, indent=4)
                 
@@ -147,7 +155,7 @@ def load_json_recipes_to_db(json_data, db_name="recipes2.db"):
             conn.close()
 
 # old method of loading recipes and normalization of ingredients
-def load_json_to_db(json_data, db_name="recipes.db"):
+def load_json_to_db(json_data, db_name="recipes2.db"):
     conn = sqlite3.connect(db_name)
     cursor = conn.cursor()
     cursor.execute("PRAGMA foreign_keys = ON;")
@@ -244,7 +252,7 @@ def load_json_to_db(json_data, db_name="recipes.db"):
             conn.close()
     
 if __name__ == "__main__":
-    database_name = "recipes.db"
-    with open("recipes.json", "r", encoding="utf-8") as f:
+    database_name = "recipes2.db"
+    with open("recipes2.json", "r", encoding="utf-8") as f:
         load_json_recipes_to_db(f, db_name=database_name)
-    load_json_ingredients_to_db("normalization_results", database_name)
+    load_json_ingredients_to_db("normalization_results2", database_name)

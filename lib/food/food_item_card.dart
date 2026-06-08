@@ -134,8 +134,8 @@ class FoodItemCard extends StatelessWidget {
   Widget _imageAndActionButtons() {
     final state = (
       hasImage: foodItem.imagePath != null,
-      hasKnownCategory: viewModel.availableFoodPresets.any(
-        (c) => c.name == foodItem.name,
+      hasKnownPreset: viewModel.availableFoodPresets.any(
+        (c) => c.name == foodItem.name && c.assetPath != null
       ),
     );
 
@@ -143,15 +143,15 @@ class FoodItemCard extends StatelessWidget {
       fit: StackFit.passthrough,
       children: [
         switch (state) {
-          (hasImage: true, hasKnownCategory: _) => Image.file(
+          (hasImage: true, hasKnownPreset: _) => Image.file(
             File(foodItem.imagePath!),
             height: 130,
             fit: BoxFit.cover,
           ),
-          (hasImage: false, hasKnownCategory: true) => Image.asset(
+          (hasImage: false, hasKnownPreset: true) => Image.asset(
             viewModel.availableFoodPresets
-                .firstWhere((c) => c.name == foodItem.name)
-                .assetPath,
+                .firstWhere((c) => c.name == foodItem.name && c.assetPath != null)
+                .assetPath!,
             height: 130,
             fit: BoxFit.cover,
           ),

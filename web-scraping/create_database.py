@@ -1,6 +1,6 @@
 import sqlite3
 
-def create_database(db_name="recipes.db"):
+def create_database(db_name="recipes2.db"):
     conn = sqlite3.connect(db_name)
     cursor = conn.cursor()
 
@@ -32,7 +32,7 @@ def create_database(db_name="recipes.db"):
         ingredient_alt3_id  INTEGER          REFERENCES ingredient(id),  -- nullable
         ingredient_alt4_id  INTEGER          REFERENCES ingredient(id),  -- nullable
         original_text       TEXT ,            
-        quantity            TEXT
+        quantity            INTEGER
     );
     """
 

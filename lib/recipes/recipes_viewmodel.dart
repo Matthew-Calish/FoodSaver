@@ -1,25 +1,19 @@
-import 'dart:convert';
 import 'dart:developer' as Logger;
-import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:flutter/material.dart';
 import 'package:foodsaver/recipes/selected_recipe_screen.dart';
 import '../common/navigation.dart';
-import 'package:http/http.dart' as http;
 import '../db_model/repository.dart';
 import 'package:foodsaver/recipes/filter_options.dart';
 import '../db_model/recipe.dart';
 
 class RecipesViewModel extends ChangeNotifier {
-
   final Repository _repository;
 
   RecipesViewModel(this._repository) {
+    _repository.addListener(notifyListeners);
+    _recipeSearchController.addListener(notifyListeners);
     _fetchRecipes();
   }
-
-  List<Recipe> _displayedRecipes = [];
-  List<Recipe> get recipes => _displayedRecipes;
-
 
   bool _isLoading = false;
   bool get isLoading => _isLoading;
@@ -30,23 +24,44 @@ class RecipesViewModel extends ChangeNotifier {
   Recipe? _selectedRecipe;
   Recipe? get selectedRecipe => _selectedRecipe;
 
+  FilterOption _selectedFilterOption = FilterOption.dopasowane;
+  FilterOption get selectedFilterOption => _selectedFilterOption;
+
+  final _recipeSearchController = TextEditingController();
+  TextEditingController get recipeSearchController => _recipeSearchController;
+
+  List<Recipe> get recipes {
+    List<Recipe> baseList = _selectedFilterOption == FilterOption.dopasowane
+        ? _repository.getMatchedRecipes()
+        : _repository.getAllRecipes();
+
+    if (_recipeSearchController.text.isNotEmpty) {
+      return baseList.where((r) => 
+        r.title.toLowerCase().contains(_recipeSearchController.text.toLowerCase())
+      ).toList();
+    }
+    
+    return baseList;
+  }
+
   Future<void> _fetchRecipes() async {
     _isLoading = true;
     notifyListeners();
 
-    try{
-      _displayedRecipes = await _repository.fetchAllRecipes();
-      Logger.log("Start loading recipes");
-    }catch(e){
+    try {
+      await _repository.fetchAllRecipes();
+      Logger.log("Recipes loaded and matched");
+    } catch (e) {
       _errorMessage = e.toString();
-    }
-    finally{
+    } finally {
       _isLoading = false;
-      Logger.log("Koniec");
-      Logger.log(_displayedRecipes.length.toString());
       notifyListeners();
     }
+  }
 
+  void filterRecipes(FilterOption value) {
+    _selectedFilterOption = value;
+    notifyListeners();
   }
 
   void selectRecipe(Recipe recipe) {
@@ -66,21 +81,11 @@ class RecipesViewModel extends ChangeNotifier {
     _selectedRecipe = null;
   }
 
-  FilterOption _selectedFilterOption = FilterOption.wszystko;
-  FilterOption get selectedFilterOption => _selectedFilterOption;
-
-  void filterRecipes(FilterOption value){
-    if(value == FilterOption.dopasowane){
-      _selectedFilterOption = FilterOption.dopasowane;
-      _displayedRecipes = _repository.getMatchedRecipes();
-    }else{
-      _selectedFilterOption = FilterOption.wszystko;
-      _displayedRecipes = _repository.getAllRecipes();
-    }
-    notifyListeners();
+  @override
+  void dispose() {
+    _repository.removeListener(notifyListeners);
+    _recipeSearchController.removeListener(notifyListeners);
+    _recipeSearchController.dispose();
+    super.dispose();
   }
-
-  final _recipeSearchController = TextEditingController();
-  TextEditingController get recipeSearchController => _recipeSearchController;
-
 }

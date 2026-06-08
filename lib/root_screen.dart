@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:google_fonts/google_fonts.dart';
 import 'common/navigation.dart';
 import 'food/food_screen.dart';
 import 'recipes/recipes_screen.dart';
+import 'settings/settings_screen.dart';
 import 'common/widgets.dart';
 
 class RootScreen extends StatefulWidget {
@@ -30,6 +30,12 @@ class _RootScreenState extends State<RootScreen> {
             color: Colors.white,
           ),
         ),
+        actions: [
+          IconButton(
+            icon: const Icon(Icons.settings, color: Colors.white),
+            onPressed: () => animatedNavigation(context, const SettingsScreen(), () {}),
+          ),
+        ],
         backgroundColor: Colors.transparent,
         flexibleSpace: foodSaverGradientContainer(
           borderRadius: 0,
