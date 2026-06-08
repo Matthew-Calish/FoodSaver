@@ -35,7 +35,7 @@ class SelectedRecipeScreen extends StatelessWidget {
 
             const SizedBox(height: 25),
 
-            _ingredientsGrid(recipe),
+            _ingredientsGrid(context, recipe),
 
             const SizedBox(height: 25),
 
@@ -208,7 +208,7 @@ class SelectedRecipeScreen extends StatelessWidget {
     );
   }
 
-  Widget _ingredientsGrid(Recipe recipe) {
+  Widget _ingredientsGrid(BuildContext context, Recipe recipe) {
 
     return Padding(
       padding: const EdgeInsets.symmetric(horizontal: 15),
@@ -218,54 +218,111 @@ class SelectedRecipeScreen extends StatelessWidget {
         spacing: 8.0,
         runSpacing: 8.0,
         children: recipe.ingredients.map((ingredient) {
-          return _ingredientPill(ingredient, recipe.matchedIngredients.contains(ingredient));
+          return _ingredientPill(context, ingredient, recipe.matchedIngredients.contains(ingredient));
         }).toList(),
       ),
     );
   }
 
-  Widget _ingredientPill(Ingredient ingredient, bool isMatched) {
+  Widget _ingredientPill(BuildContext context, Ingredient ingredient, bool isMatched) {
+    final bool hasExtraInfo = (ingredient.quantity != null && ingredient.quantity != "") ||
+                               ingredient.alternatives.isNotEmpty;
 
-    return Container(
-      padding: const EdgeInsets.symmetric(horizontal: 12.0, vertical: 8.0),
-      decoration: dynamicGradientBoxDecoration(isMatched),
-
-      child: Row(
-        mainAxisSize: MainAxisSize.min,
-        children: [
-      
-          Icon(
-            isMatched ? Icons.check : Icons.close,
-            size: 18.0,
-            color: isMatched ? Colors.white : Colors.black54,
-          ),
-          const SizedBox(width: 6.0),
-      
-          Text(
-            ingredient.name[0].toUpperCase() + ingredient.name.substring(1),
-            style: TextStyle(
-              fontSize: 14.0,
-              fontWeight: FontWeight.w700,
+    return GestureDetector(
+      onTap: hasExtraInfo ? () => _showIngredientDetails(context, ingredient) : null,
+      child: Container(
+        padding: const EdgeInsets.symmetric(horizontal: 12.0, vertical: 8.0),
+        decoration: dynamicGradientBoxDecoration(isMatched),
+        child: Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Icon(
+              isMatched ? Icons.check : Icons.close,
+              size: 18.0,
               color: isMatched ? Colors.white : Colors.black54,
             ),
-          ),
-
-          if (ingredient.quantity != null || ingredient.alternatives.isNotEmpty) ...[
-            const SizedBox(width: 7.0),
-
-            GestureDetector(
-              onTap: () {
-              },
-              child: Icon(
+            const SizedBox(width: 6.0),
+            Text(
+              ingredient.name[0].toUpperCase() + ingredient.name.substring(1),
+              style: TextStyle(
+                fontSize: 14.0,
+                fontWeight: FontWeight.w700,
+                color: isMatched ? Colors.white : Colors.black54,
+              ),
+            ),
+            if (hasExtraInfo) ...[
+              const SizedBox(width: 7.0),
+              Icon(
                 Icons.info_outline,
                 size: 17.0,
                 color: isMatched ? Colors.white : Colors.black54,
               ),
-            ),
-          ]
-
-        ],
+            ]
+          ],
+        ),
       ),
+    );
+  }
+
+  void _showIngredientDetails(BuildContext context, Ingredient ingredient) {
+    showDialog(
+      context: context,
+      builder: (BuildContext context) {
+        return AlertDialog(
+          shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(20)),
+          titlePadding: const EdgeInsets.fromLTRB(24, 8, 8, 0),
+          title: Row(
+            mainAxisAlignment: MainAxisAlignment.spaceBetween,
+            children: [
+              Expanded(
+                child: Text(
+                  ingredient.name[0].toUpperCase() + ingredient.name.substring(1),
+                  style: const TextStyle(fontWeight: FontWeight.bold),
+                ),
+              ),
+              IconButton(
+                icon: const Icon(Icons.close),
+                onPressed: () => Navigator.of(context).pop(),
+              ),
+            ],
+          ),
+          content: Column(
+            mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              if (ingredient.quantity != null && ingredient.quantity != "") ...[
+                const Text(
+                  "Ilość / Proporcje:",
+                  style: TextStyle(fontWeight: FontWeight.bold, color: Colors.grey),
+                ),
+                const SizedBox(height: 4),
+                Text(
+                  ingredient.quantity!,
+                  style: const TextStyle(fontSize: 18),
+                ),
+                const SizedBox(height: 16),
+              ],
+              if (ingredient.alternatives.isNotEmpty) ...[
+                const Text(
+                  "Zamienniki:",
+                  style: TextStyle(fontWeight: FontWeight.bold, color: Colors.grey),
+                ),
+                const SizedBox(height: 4),
+                ...ingredient.alternatives.map((alt) => Padding(
+                  padding: const EdgeInsets.only(bottom: 4),
+                  child: Row(
+                    children: [
+                      const Icon(Icons.swap_horiz, size: 16, color: Colors.orange),
+                      const SizedBox(width: 8),
+                      Text(alt, style: const TextStyle(fontSize: 16)),
+                    ],
+                  ),
+                )),
+              ],
+            ],
+          ),
+        );
+      },
     );
   }
 

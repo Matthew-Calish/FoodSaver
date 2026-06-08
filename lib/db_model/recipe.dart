@@ -42,7 +42,7 @@ class Ingredient {
   factory Ingredient.fromMap(Map<String, dynamic> map) {
     return Ingredient(
       name: map['name'] ?? '',
-      quantity: map['quantity'].toString(),
+      quantity: map['quantity']?.toString(),
       alternatives: List<String>.from(map['alternatives'] ?? []),
     );
   }
