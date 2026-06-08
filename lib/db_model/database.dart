@@ -23,10 +23,24 @@ class DataBase {
 
     _database = await openDatabase(
       path,
-      version: 1,
+      version: 2, // Podbijamy wersję, aby wymusić onUpgrade
       onCreate: _createDatabase,
+      onUpgrade: _onUpgrade,
     );
     return _database!;
+  }
+
+  Future<void> _onUpgrade(Database db, int oldVersion, int newVersion) async {
+    if (oldVersion < 2) {
+      await db.execute('''
+      CREATE TABLE IF NOT EXISTS settings (
+        key TEXT PRIMARY KEY,
+        value TEXT
+      )
+      ''');
+      await db.insert('settings', {'key': 'notification_days', 'value': '1'}, 
+          conflictAlgorithm: ConflictAlgorithm.ignore);
+    }
   }
 
   Future<void> closeDB() async {
@@ -37,7 +51,7 @@ class DataBase {
   }
 
   Future<void> _createDatabase(Database db, int version) async{
-    return await db.execute('''
+    await db.execute('''
     CREATE TABLE ${FoodFields.tableName}(
     ${FoodFields.id} ${FoodFields.typeId},
     ${FoodFields.name} ${FoodFields.typeText},
@@ -47,6 +61,15 @@ class DataBase {
     ${FoodFields.dateExpiration} ${FoodFields.typeText}
     )
     ''');
+
+    await db.execute('''
+    CREATE TABLE settings (
+      key TEXT PRIMARY KEY,
+      value TEXT
+    )
+    ''');
+
+    await db.insert('settings', {'key': 'notification_days', 'value': '1'});
   }
 
   Future<int> insertFood(FoodItem food) async {
@@ -106,6 +129,29 @@ class DataBase {
       return 0;
     }
   }
+
+  Future<String?> getSetting(String key) async {
+    final db = await initializeDB();
+    final List<Map<String, dynamic>> maps = await db.query(
+      'settings',
+      where: 'key = ?',
+      whereArgs: [key],
+    );
+    if (maps.isNotEmpty) {
+      return maps.first['value'] as String?;
+    }
+    return null;
+  }
+
+  Future<void> saveSetting(String key, String value) async {
+    final db = await initializeDB();
+    await db.insert(
+      'settings',
+      {'key': key, 'value': value},
+      conflictAlgorithm: ConflictAlgorithm.replace,
+    );
+  }
+
 
 
 }

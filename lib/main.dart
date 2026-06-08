@@ -5,6 +5,8 @@ import 'db_model/database.dart';
 import 'db_model/repository.dart';
 import 'food/food_viewmodel.dart';
 import 'recipes/recipes_viewmodel.dart';
+import 'settings/settings_viewmodel.dart';
+import 'common/notification_service.dart';
 import 'themes/main_theme.dart';
 import 'firebase/firebase_options.dart';
 import 'package:firebase_core/firebase_core.dart';
@@ -17,6 +19,8 @@ void main() async {
   await Firebase.initializeApp(
     options: DefaultFirebaseOptions.currentPlatform,
   );
+
+  await NotificationService().init();
 
   final dataBase = DataBase();
   await dataBase.initializeDB();
@@ -31,6 +35,9 @@ void main() async {
         ),
         ChangeNotifierProvider(
           create: (_) => RecipesViewModel(repository),
+        ),
+        ChangeNotifierProvider(
+          create: (_) => SettingsViewModel(repository),
         )
       ],
       child: const MyApp(),

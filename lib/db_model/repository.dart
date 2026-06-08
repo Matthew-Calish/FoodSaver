@@ -1,6 +1,7 @@
 import 'package:flutter/foundation.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:foodsaver/db_model/recipe.dart';
+import 'package:foodsaver/common/notification_service.dart';
 import 'database.dart';
 import 'food_item.dart';
 import 'package:foodsaver/common/foodPresets.dart';
@@ -11,7 +12,14 @@ class Repository extends ChangeNotifier {
   List<Recipe> _allRecipes = [];
   List<FoodPreset> _allFood = [];
 
-  Repository(this._db);
+  Repository(this._db) {
+    _initNotifications();
+  }
+
+  Future<void> _initNotifications() async {
+    await getFoods();
+    await _updateAllNotifications();
+  }
 
   Future<List<FoodItem>> getFoods() async {
     if (_cachedFoods.isEmpty) {
@@ -24,6 +32,7 @@ class Repository extends ChangeNotifier {
     await _db.insertFood(food);
     _cachedFoods = await _db.retrieveFood();
     refreshMatching();
+    await _updateAllNotifications();
     notifyListeners();
   }
 
@@ -31,6 +40,7 @@ class Repository extends ChangeNotifier {
     await _db.deleteFood(id);
     _cachedFoods = await _db.retrieveFood();
     refreshMatching();
+    await _updateAllNotifications();
     notifyListeners();
   }
 
@@ -46,6 +56,31 @@ class Repository extends ChangeNotifier {
 
   List<Recipe> getMatchedRecipes() {
     return _allRecipes.where((recipe) => recipe.matchedIngredients.isNotEmpty).toList();
+  }
+
+  Future<int> getNotificationDays() async {
+    String? val = await _db.getSetting('notification_days');
+    return int.tryParse(val ?? '1') ?? 1;
+  }
+
+  Future<void> setNotificationDays(int days) async {
+    await _db.saveSetting('notification_days', days.toString());
+    await _updateAllNotifications();
+    notifyListeners();
+  }
+
+  Future<void> _updateAllNotifications() async {
+    final service = NotificationService();
+    await service.cancelAllNotifications();
+    
+    final daysBefore = await getNotificationDays();
+    final foods = await getFoods();
+    
+    for (var food in foods) {
+      if (!food.isExpired) {
+        await service.scheduleNotification(food, daysBefore);
+      }
+    }
   }
 
   void refreshMatching() {
