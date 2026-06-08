@@ -8,9 +8,13 @@ import '../db_model/food_item.dart';
 class NotificationService {
   static final NotificationService _instance = NotificationService._internal();
   factory NotificationService() => _instance;
-  NotificationService._internal();
 
-  final FlutterLocalNotificationsPlugin _notificationsPlugin = FlutterLocalNotificationsPlugin();
+  @visibleForTesting
+  NotificationService.internal(this._notificationsPlugin);
+
+  NotificationService._internal() : _notificationsPlugin = FlutterLocalNotificationsPlugin();
+
+  final FlutterLocalNotificationsPlugin _notificationsPlugin;
 
   Future<void> init() async {
     tz_data.initializeTimeZones();
