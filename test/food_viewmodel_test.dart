@@ -78,8 +78,8 @@ void main() {
     });
 
     test('checkAndSetName updates asset path if match found', () {
-      viewModel.checkAndSetName('Milk');
-      expect(viewModel.currentCategoryAssetPath, contains('dairy.webp'));
+      viewModel.checkAndSetName('pomidor');
+      expect(viewModel.currentCategoryAssetPath, contains('tomatoes.webp'));
     });
 
     test('checkAndSetName clears asset path if no match found', () {

@@ -57,9 +57,8 @@ class FoodViewModel extends ChangeNotifier {
     _currentFood = item;
     _currentImageFile = item.imagePath != null ? File(item.imagePath!) : null;
 
-    if(availableFoodPresets.any((c) => c.name == item.name)){
-      _currentFoodPresetAssetPath = availableFoodPresets.firstWhere((c) => c.name == item.name).assetPath;
-    }
+    final matched = FoodPreset.match(item.name);
+    _currentFoodPresetAssetPath = matched?.assetPath;
 
     notifyListeners();
   }
@@ -144,11 +143,9 @@ class FoodViewModel extends ChangeNotifier {
 
   void checkAndSetName(String value) {
 
-    final matches = availableFoodPresets.where((c) => c.name.toLowerCase() == value.trim().toLowerCase());
+    final matched = FoodPreset.match(value);
 
-    final foundCategory = matches.isNotEmpty ? matches.first : null;
-
-    _currentFoodPresetAssetPath = foundCategory?.assetPath;
+    _currentFoodPresetAssetPath = matched?.assetPath;
     notifyListeners();
 
   }
