@@ -1,4 +1,4 @@
-import 'package:flutter/foundation.dart';
+import 'package:flutter/material.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:foodsaver/db_model/recipe.dart';
 import 'package:foodsaver/common/notification_service.dart';
@@ -55,7 +55,7 @@ class Repository extends ChangeNotifier {
   List<FoodPreset> getAllFood() {
     final Map<String, FoodPreset> uniquePresets = {};
 
-    // Add downloaded food items, possibly overriding with more specific names or keeping them if not matched
+
     for (var downloaded in _allFood) {
       final key = downloaded.name.toLowerCase();
       if (!uniquePresets.containsKey(key)) {
@@ -81,16 +81,35 @@ class Repository extends ChangeNotifier {
     notifyListeners();
   }
 
+  Future<TimeOfDay> getNotificationTime() async {
+    String? val = await _db.getSetting('notification_time');
+    if (val == null) return const TimeOfDay(hour: 10, minute: 0);
+    final parts = val.split(':');
+    if (parts.length != 2) return const TimeOfDay(hour: 10, minute: 0);
+    return TimeOfDay(
+      hour: int.tryParse(parts[0]) ?? 10,
+      minute: int.tryParse(parts[1]) ?? 0,
+    );
+  }
+
+  Future<void> setNotificationTime(TimeOfDay time) async {
+    final timeStr = "${time.hour}:${time.minute}";
+    await _db.saveSetting('notification_time', timeStr);
+    await _updateAllNotifications();
+    notifyListeners();
+  }
+
   Future<void> _updateAllNotifications() async {
     final service = NotificationService();
     await service.cancelAllNotifications();
     
     final daysBefore = await getNotificationDays();
+    final time = await getNotificationTime();
     final foods = await getFoods();
     
     for (var food in foods) {
       if (!food.isExpired) {
-        await service.scheduleNotification(food, daysBefore);
+        await service.scheduleNotification(food, daysBefore, time);
       }
     }
   }

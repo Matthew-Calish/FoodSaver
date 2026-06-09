@@ -1,3 +1,4 @@
+import 'package:flutter/material.dart';
 import 'package:flutter_local_notifications/flutter_local_notifications.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:foodsaver/common/notification_service.dart';
@@ -75,11 +76,11 @@ void main() {
             uiLocalNotificationDateInterpretation: any(named: 'uiLocalNotificationDateInterpretation'),
           )).thenAnswer((_) async => {});
 
-      await notificationService.scheduleNotification(food, 1);
+      await notificationService.scheduleNotification(food, 1, const TimeOfDay(hour: 10, minute: 0));
 
       verify(() => mockNotificationsPlugin.zonedSchedule(
             1,
-            'Termin ważności: Milk',
+            'Zbliża się termin ważności: Milk',
             any(),
             any(),
             any(),
@@ -96,7 +97,7 @@ void main() {
         expirationDate: DateTime.now().add(const Duration(days: 5)),
       );
 
-      await notificationService.scheduleNotification(food, 1);
+      await notificationService.scheduleNotification(food, 1, const TimeOfDay(hour: 10, minute: 0));
 
       verifyNever(() => mockNotificationsPlugin.zonedSchedule(
             any(),
@@ -117,7 +118,7 @@ void main() {
         expirationDate: DateTime.now().subtract(const Duration(days: 5)),
       );
 
-      await notificationService.scheduleNotification(food, 1);
+      await notificationService.scheduleNotification(food, 1, const TimeOfDay(hour: 10, minute: 0));
 
       verifyNever(() => mockNotificationsPlugin.zonedSchedule(
             any(),
