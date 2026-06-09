@@ -1,4 +1,4 @@
-import 'package:flutter/foundation.dart';
+import 'package:flutter/material.dart';
 import 'package:flutter_local_notifications/flutter_local_notifications.dart';
 import 'package:timezone/timezone.dart' as tz;
 import 'package:timezone/data/latest.dart' as tz_data;
@@ -58,7 +58,7 @@ class NotificationService {
         ?.requestNotificationsPermission();
   }
 
-  Future<void> scheduleNotification(FoodItem food, int daysBefore) async {
+  Future<void> scheduleNotification(FoodItem food, int daysBefore, TimeOfDay notificationTime) async {
     if (food.id == null) return;
     
     final notificationDate = food.expirationDate.subtract(Duration(days: daysBefore));
@@ -67,7 +67,9 @@ class NotificationService {
       notificationDate.year,
       notificationDate.month,
       notificationDate.day,
-      10, 9, 0
+      notificationTime.hour,
+      notificationTime.minute,
+      0
     );
     print("zaplanowano ${food.name} - $scheduledDate");
 

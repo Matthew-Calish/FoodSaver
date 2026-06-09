@@ -1,12 +1,6 @@
-import 'dart:ffi';
-import 'dart:io';
-
 import 'package:flutter/material.dart';
 import 'package:flutter_typeahead/flutter_typeahead.dart';
-import 'package:image_picker/image_picker.dart';
 import 'package:intl/intl.dart';
-import '../common/foodPresets.dart';
-import '../db_model/food_item.dart';
 import 'food_viewmodel.dart';
 import 'package:provider/provider.dart';
 import '../common/widgets.dart';
@@ -21,7 +15,6 @@ class AddEditFoodScreen extends StatefulWidget {
 class _AddEditFoodScreen extends State<AddEditFoodScreen> {
   final _formKey = GlobalKey<FormState>();
 
-  final GlobalKey _categoryKey = GlobalKey();
   final FocusNode _nameFocusNode = FocusNode();
 
   // Kontrolery tekstu
@@ -369,9 +362,9 @@ class _AddEditFoodScreen extends State<AddEditFoodScreen> {
     return foodSaverGradientContainer(
       borderRadius: 30,
       child: FilledButton.icon(
-        onPressed: () {
+        onPressed: () async {
           if (_formKey.currentState!.validate() && _expirationDate != null) {
-            viewModel.addOrUpdateFood(
+            await viewModel.addOrUpdateFood(
               id: _idHelper,
               name: _nameController.text.toLowerCase(),
               description: _descriptionController.text,
@@ -379,11 +372,13 @@ class _AddEditFoodScreen extends State<AddEditFoodScreen> {
               expirationDate: _expirationDate!,
             );
 
-            ScaffoldMessenger.of(
-              context,
-            ).showSnackBar(const SnackBar(content: Text('Zapisano produkt!')));
+            if (mounted) {
+              ScaffoldMessenger.of(
+                context,
+              ).showSnackBar(const SnackBar(content: Text('Zapisano produkt!')));
 
-            Navigator.pop(context);
+              Navigator.pop(context);
+            }
           } else if (_expirationDate == null) {
             setState(() {
               _expirationDateIsFirstTime = false;
