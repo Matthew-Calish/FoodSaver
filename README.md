@@ -166,6 +166,9 @@ Główny model danych reprezentujący pojedynczy produkt spożywczy w aplikacji.
 
     Aplikacja działa na Androidzie i na iOS
 
+# Testy 
+![testy](https://i.imgur.com/07eJWn1.png)
+
 # Raport ze stosowania metodologii programowania zwinnego
 ### Tablica kanban
 
@@ -187,3 +190,6 @@ Praca była organizowana na tablicy Kanban w GitHub Projects z podziałem na trz
 
 ### Tydzień 6
 ![tablica kanban 5](https://i.imgur.com/qNJaSM9.png)
+
+### Tydzień 7
+![tablica kanban 6](https://imgur.com/MoloTHQ.png)
