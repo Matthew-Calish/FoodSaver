@@ -62,13 +62,14 @@ class NotificationService {
     if (food.id == null) return;
     
     final notificationDate = food.expirationDate.subtract(Duration(days: daysBefore));
-    
+
     final scheduledDate = DateTime(
       notificationDate.year,
       notificationDate.month,
       notificationDate.day,
-      9, 0, 0
+      10, 9, 0
     );
+    print("zaplanowano ${food.name} - $scheduledDate");
 
     final now = DateTime.now();
     
@@ -76,8 +77,8 @@ class NotificationService {
 
     await _notificationsPlugin.zonedSchedule(
       food.id!,
-      'Termin ważności: ${food.name}',
-      'Twój produkt "${food.name}" wygaśnie za $daysBefore dni (${food.formattedExpirationDate}).',
+      'Zbliża się termin ważności: ${food.name[0].toUpperCase() + food.name.substring(1)}',
+      'Termin ważności "${food.name[0].toUpperCase() + food.name.substring(1)}" minie za $daysBefore dni (${food.formattedExpirationDate}).',
       tz.TZDateTime.from(scheduledDate, tz.local),
       const NotificationDetails(
         android: AndroidNotificationDetails(

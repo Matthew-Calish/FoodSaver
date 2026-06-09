@@ -55,7 +55,7 @@ class Repository extends ChangeNotifier {
   List<FoodPreset> getAllFood() {
     final Map<String, FoodPreset> uniquePresets = {};
 
-    // Add downloaded food items, possibly overriding with more specific names or keeping them if not matched
+
     for (var downloaded in _allFood) {
       final key = downloaded.name.toLowerCase();
       if (!uniquePresets.containsKey(key)) {
