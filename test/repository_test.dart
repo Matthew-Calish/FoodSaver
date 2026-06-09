@@ -101,5 +101,28 @@ void main() {
 
       expect(repository.getMatchedRecipes().length, 1);
     });
+
+    test('refreshMatching correctly identifies alternative matches', () async {
+      final foodInPantry = [
+        FoodItem(name: 'Soy Milk', dateAdded: DateTime.now(), expirationDate: DateTime.now().add(const Duration(days: 1))),
+      ];
+
+      final recipe = Recipe(
+        recipeId: '2',
+        title: 'Vegan Cereal',
+        ingredients: [Ingredient(name: 'Milk', quantity: 'any', alternatives: ['Soy Milk', 'Almond Milk'])],
+        matchedIngredients: [],
+        url: '', imageUrl: '', desc: '', prepTime: '', kcal_100g: '', preparation: [],
+      );
+
+      when(() => mockDb.retrieveFood()).thenAnswer((_) async => foodInPantry);
+      await repository.getFoods();
+
+      repository.getAllRecipes().add(recipe);
+      repository.refreshMatching();
+
+      expect(repository.getMatchedRecipes().length, 1);
+      expect(recipe.matchedIngredients.first.matchType, IngredientMatchType.alternative);
+    });
   });
 }

@@ -97,11 +97,32 @@ class Repository extends ChangeNotifier {
 
   void refreshMatching() {
     for (var recipe in _allRecipes) {
-      recipe.matchedIngredients = recipe.ingredients.where((ingredient) {
-        return _cachedFoods.any(
+      recipe.matchedIngredients = [];
+      for (var ingredient in recipe.ingredients) {
+
+        ingredient.matchType = IngredientMatchType.none;
+
+        bool isDirectMatch = _cachedFoods.any(
           (food) => food.name.toLowerCase() == ingredient.name.toLowerCase(),
         );
-      }).toList();
+
+        if (isDirectMatch) {
+          ingredient.matchType = IngredientMatchType.direct;
+          recipe.matchedIngredients.add(ingredient);
+          continue;
+        }
+
+        bool isAlternativeMatch = _cachedFoods.any(
+          (food) => ingredient.alternatives.any(
+            (alt) => food.name.toLowerCase() == alt.toLowerCase(),
+          ),
+        );
+
+        if (isAlternativeMatch) {
+          ingredient.matchType = IngredientMatchType.alternative;
+          recipe.matchedIngredients.add(ingredient);
+        }
+      }
     }
   }
 

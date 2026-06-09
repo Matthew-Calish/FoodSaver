@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../db_model/recipe.dart';
 
 Widget foodSaverGradientContainer({
   required Widget child,
@@ -21,14 +22,40 @@ BoxDecoration foodSaverBoxDecoration(double borderRadius){
   );
 }
 
-BoxDecoration dynamicGradientBoxDecoration(bool isActive){
-  return BoxDecoration(
+BoxDecoration dynamicGradientBoxDecoration(dynamic matchTypeOrActive){
+  List<Color> colors;
+  
+  if (matchTypeOrActive is bool) {
+    if (matchTypeOrActive) {
+      colors = foodSaverMainColors;
+    } else {
+      return _inactiveDecoration();
+    }
+  } else if (matchTypeOrActive is IngredientMatchType) {
+    if (matchTypeOrActive == IngredientMatchType.direct) {
+      colors = foodSaverMainColors;
+    } else if (matchTypeOrActive == IngredientMatchType.alternative) {
+      colors = foodSaverAlternativeColors;
+    } else {
+      return _inactiveDecoration();
+    }
+  } else {
+    return _inactiveDecoration();
+  }
 
-    gradient: isActive ? const LinearGradient(
-      colors: foodSaverMainColors,
+  return BoxDecoration(
+    gradient: LinearGradient(
+      colors: colors,
       begin: Alignment.topLeft,
       end: Alignment.bottomRight,
-    ): LinearGradient(
+    ),
+    borderRadius: BorderRadius.circular(30.0),
+  );
+}
+
+BoxDecoration _inactiveDecoration() {
+  return BoxDecoration(
+    gradient: LinearGradient(
       colors: [
         Colors.transparent.withOpacity(0.02),
         Colors.transparent.withOpacity(0.06),
@@ -43,6 +70,11 @@ BoxDecoration dynamicGradientBoxDecoration(bool isActive){
 const List<Color> foodSaverMainColors = [
   Color(0xFF66BB6A),
   Color(0xFF2E7D32),
+];
+
+const List<Color> foodSaverAlternativeColors = [
+  Color(0xFFFFA726),
+  Color(0xFFFB8C00),
 ];
 
 PreferredSizeWidget? secondaryScreenAppBar(BuildContext context, String title) {

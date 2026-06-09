@@ -36,6 +36,8 @@ final List<FoodPreset> foodPresets = [
   FoodPreset(name: 'kurczak', fileName: 'chicken_fillet.webp'),
   FoodPreset(name: 'pieczywo', fileName: 'pieczywo.webp'),
   FoodPreset(name: 'ziemniaki', fileName: 'potatoes.webp'),
+  FoodPreset(name: 'ziemniak', fileName: 'potatoes.webp'),
   FoodPreset(name: 'bułki', fileName: 'rolls.webp'),
+  FoodPreset(name: 'bułka', fileName: 'rolls.webp'),
   FoodPreset(name: 'pomidor', fileName: 'tomatoes.webp'),
 ];

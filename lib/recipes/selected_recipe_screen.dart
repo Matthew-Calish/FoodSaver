@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart';
 import 'package:provider/provider.dart';
 import 'package:url_launcher/url_launcher.dart';
 import '../common/widgets.dart';
@@ -218,13 +217,14 @@ class SelectedRecipeScreen extends StatelessWidget {
         spacing: 8.0,
         runSpacing: 8.0,
         children: recipe.ingredients.map((ingredient) {
-          return _ingredientPill(context, ingredient, recipe.matchedIngredients.contains(ingredient));
+          return _ingredientPill(context, ingredient);
         }).toList(),
       ),
     );
   }
 
-  Widget _ingredientPill(BuildContext context, Ingredient ingredient, bool isMatched) {
+  Widget _ingredientPill(BuildContext context, Ingredient ingredient) {
+    final bool isMatched = ingredient.matchType != IngredientMatchType.none;
     final bool hasExtraInfo = (ingredient.quantity != null && ingredient.quantity != "") ||
                                ingredient.alternatives.isNotEmpty;
 
@@ -232,7 +232,7 @@ class SelectedRecipeScreen extends StatelessWidget {
       onTap: hasExtraInfo ? () => _showIngredientDetails(context, ingredient) : null,
       child: Container(
         padding: const EdgeInsets.symmetric(horizontal: 12.0, vertical: 8.0),
-        decoration: dynamicGradientBoxDecoration(isMatched),
+        decoration: dynamicGradientBoxDecoration(ingredient.matchType),
         child: Row(
           mainAxisSize: MainAxisSize.min,
           children: [
@@ -286,163 +286,45 @@ class SelectedRecipeScreen extends StatelessWidget {
               ),
             ],
           ),
-          content: Column(
-            mainAxisSize: MainAxisSize.min,
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              if (ingredient.quantity != null && ingredient.quantity != "") ...[
-                const Text(
-                  "Ilość / Proporcje:",
-                  style: TextStyle(fontWeight: FontWeight.bold, color: Colors.grey),
-                ),
-                const SizedBox(height: 4),
-                Text(
-                  ingredient.quantity!,
-                  style: const TextStyle(fontSize: 18),
-                ),
-                const SizedBox(height: 16),
-              ],
-              if (ingredient.alternatives.isNotEmpty) ...[
-                const Text(
-                  "Zamienniki:",
-                  style: TextStyle(fontWeight: FontWeight.bold, color: Colors.grey),
-                ),
-                const SizedBox(height: 4),
-                ...ingredient.alternatives.map((alt) => Padding(
-                  padding: const EdgeInsets.only(bottom: 4),
-                  child: Row(
-                    children: [
-                      const Icon(Icons.swap_horiz, size: 16, color: Colors.orange),
-                      const SizedBox(width: 8),
-                      Text(alt, style: const TextStyle(fontSize: 16)),
-                    ],
+          content: SingleChildScrollView(
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                if (ingredient.quantity != null && ingredient.quantity != "") ...[
+                  const Text(
+                    "Ilość / Proporcje:",
+                    style: TextStyle(fontWeight: FontWeight.bold, color: Colors.grey),
                   ),
-                )),
-              ],
-            ],
-          ),
-        );
-      },
-    );
-  }
-
-  Widget _ingredientsList(Recipe recipe) {
-    return ListView.builder(
-      shrinkWrap: true,
-      physics: const NeverScrollableScrollPhysics(),
-      padding: EdgeInsets.symmetric(horizontal: 16),
-      itemCount: recipe.ingredients.length,
-      itemBuilder: (BuildContext context, int index) {
-        final ingredient = recipe.ingredients[index];
-
-        String quantityText;
-        if (ingredient.quantity != null) {
-          quantityText = '- ${ingredient.quantity}';
-        } else {
-          quantityText = '';
-        }
-
-        // return Padding(
-        //   padding: const EdgeInsets.only(bottom: 12),
-        //   child: Stack(
-        //     alignment: Alignment.center,
-        //     fit: StackFit.passthrough,
-        //     children: [
-        //
-        //       foodSaverGradientContainer(
-        //         borderRadius: 30,
-        //         child: Padding(
-        //             padding: const EdgeInsets.symmetric(vertical: 8, horizontal: 17),
-        //             child: SizedBox(width: 400, height: 50)
-        //         )
-        //       ),
-        //
-        //       Padding(
-        //         padding: const EdgeInsets.symmetric(
-        //           vertical: 8,
-        //           horizontal: 17,
-        //         ),
-        //         child: Column(
-        //           crossAxisAlignment: CrossAxisAlignment.start,
-        //           children: [
-        //             Row(
-        //               mainAxisAlignment: MainAxisAlignment.spaceBetween,
-        //               children: [
-        //                 Text(
-        //                   ingredient.name[0].toUpperCase() +
-        //                       ingredient.name.substring(1),
-        //                   style: const TextStyle(
-        //                     fontSize: 20,
-        //                     fontWeight: FontWeight.w700,
-        //                     color: Colors.white,
-        //                   ),
-        //                 ),
-        //               ],
-        //             ),
-        //
-        //             const SizedBox(height: 2),
-        //
-        //             Padding(
-        //               padding: EdgeInsets.only(left: 5),
-        //               child: Text(
-        //                 quantityText,
-        //                 style: const TextStyle(
-        //                   fontSize: 16,
-        //                   fontWeight: FontWeight.w700,
-        //                   color: Colors.white,
-        //                 ),
-        //               ),
-        //             ),
-        //           ],
-        //         ),
-        //       ),
-        //     ],
-        //   ),
-        // );
-
-        return Padding(
-          padding: const EdgeInsets.only(bottom: 12),
-          child: foodSaverGradientContainer(
-              borderRadius: 30,
-              child: Padding(
-                padding: const EdgeInsets.symmetric(vertical: 8, horizontal: 17),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-
-                    Row(
-                      mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                  const SizedBox(height: 4),
+                  Text(
+                    ingredient.quantity!,
+                    style: const TextStyle(fontSize: 18),
+                  ),
+                  const SizedBox(height: 16),
+                ],
+                if (ingredient.alternatives.isNotEmpty) ...[
+                  const Text(
+                    "Zamienniki:",
+                    style: TextStyle(fontWeight: FontWeight.bold, color: Colors.grey),
+                  ),
+                  const SizedBox(height: 4),
+                  ...ingredient.alternatives.map((alt) => Padding(
+                    padding: const EdgeInsets.only(bottom: 4),
+                    child: Row(
                       children: [
-                        Text(
-                          ingredient.name[0].toUpperCase() + ingredient.name.substring(1),
-                          style: const TextStyle(
-                            fontSize: 20,
-                            fontWeight: FontWeight.w700,
-                            color: Colors.white,
-                          ),
+                        const Icon(Icons.swap_horiz, size: 16, color: Colors.orange),
+                        const SizedBox(width: 8),
+                        Expanded(
+                          child: Text(alt, style: const TextStyle(fontSize: 16)),
                         ),
                       ],
                     ),
-
-
-
-                    const SizedBox(height: 2),
-
-                    Padding(
-                      padding: EdgeInsets.only(left: 5),
-                      child: Text(
-                        quantityText,
-                        style: const TextStyle(
-                          fontSize: 16,
-                          fontWeight: FontWeight.w700,
-                          color: Colors.white,
-                        ),
-                      ),
-                    ),
-                  ],
-                ),
-              )
-          )
+                  )),
+                ],
+              ],
+            ),
+          ),
         );
       },
     );
