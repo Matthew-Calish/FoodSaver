@@ -52,7 +52,19 @@ class Repository extends ChangeNotifier {
   }
 
   List<Recipe> getAllRecipes() => _allRecipes;
-  List<FoodPreset> getAllFood() => _allFood;
+  List<FoodPreset> getAllFood() {
+    final Map<String, FoodPreset> uniquePresets = {};
+
+    // Add downloaded food items, possibly overriding with more specific names or keeping them if not matched
+    for (var downloaded in _allFood) {
+      final key = downloaded.name.toLowerCase();
+      if (!uniquePresets.containsKey(key)) {
+        uniquePresets[key] = downloaded;
+      }
+    }
+
+    return uniquePresets.values.toList();
+  }
 
   List<Recipe> getMatchedRecipes() {
     return _allRecipes.where((recipe) => recipe.matchedIngredients.isNotEmpty).toList();
@@ -85,11 +97,32 @@ class Repository extends ChangeNotifier {
 
   void refreshMatching() {
     for (var recipe in _allRecipes) {
-      recipe.matchedIngredients = recipe.ingredients.where((ingredient) {
-        return _cachedFoods.any(
+      recipe.matchedIngredients = [];
+      for (var ingredient in recipe.ingredients) {
+
+        ingredient.matchType = IngredientMatchType.none;
+
+        bool isDirectMatch = _cachedFoods.any(
           (food) => food.name.toLowerCase() == ingredient.name.toLowerCase(),
         );
-      }).toList();
+
+        if (isDirectMatch) {
+          ingredient.matchType = IngredientMatchType.direct;
+          recipe.matchedIngredients.add(ingredient);
+          continue;
+        }
+
+        bool isAlternativeMatch = _cachedFoods.any(
+          (food) => ingredient.alternatives.any(
+            (alt) => food.name.toLowerCase() == alt.toLowerCase(),
+          ),
+        );
+
+        if (isAlternativeMatch) {
+          ingredient.matchType = IngredientMatchType.alternative;
+          recipe.matchedIngredients.add(ingredient);
+        }
+      }
     }
   }
 
@@ -129,7 +162,10 @@ class Repository extends ChangeNotifier {
           preparation: List<String>.from(r.get('preparation') ?? []),
         ));
       }
-      _allFood = downloadedFood.map((s) => FoodPreset(name: s, fileName: null)).toList();
+      _allFood = downloadedFood.map((s) {
+        final matched = FoodPreset.match(s);
+        return FoodPreset(name: s, fileName: matched?.fileName);
+      }).toList();
       return downloadedRecipes;
     } catch (e) {
       debugPrint('Błąd pobierania: $e');

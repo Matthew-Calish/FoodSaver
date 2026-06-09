@@ -80,9 +80,9 @@ class RecipesScreen extends StatelessWidget {
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             crossAxisAlignment: CrossAxisAlignment.center,
             children: [
-              Padding(
-                padding: const EdgeInsets.fromLTRB(0, 0, 0, 5),
-                child: const Text(
+              const Padding(
+                padding: EdgeInsets.fromLTRB(0, 0, 0, 5),
+                child: Text(
                   'Przepisy',
                   style: TextStyle(
                       fontSize: 20,
@@ -90,64 +90,61 @@ class RecipesScreen extends StatelessWidget {
                   ),
                 ),
               ),
-              Row(
-                children: [
-                  _filterButton(FilterOption.wszystko, viewModel),
-                  const SizedBox(width: 8),
-                  _filterButton(FilterOption.dopasowane, viewModel),
-                  
-                  PopupMenuButton<String>(
-                    icon: const Icon(Icons.sort, color: Colors.green),
-                    tooltip: 'Sortuj',
-                    shape: RoundedRectangleBorder(
-                      borderRadius: BorderRadius.circular(12),
-                    ),
-                    onSelected: (value) {
-                      debugPrint('Wybrano sortowanie: $value');
-                    },
-                    itemBuilder: (context) => [
-                      buildSortMenuItem(
-                        'date_asc',
-                        'Kolejność dodania',
-                        Icons.arrow_upward,
-                      ),
-                      buildSortMenuItem(
-                        'date_desc',
-                        'Kolejność dodania',
-                        Icons.arrow_downward,
-                      ),
-                      const PopupMenuDivider(),
-                      buildSortMenuItem(
-                        'exp_asc',
-                        'Czas do przeterminowania',
-                        Icons.arrow_upward,
-                      ),
-                      buildSortMenuItem(
-                        'exp_desc',
-                        'Czas do przeterminowania',
-                        Icons.arrow_downward,
-                      ),
-                      const PopupMenuDivider(),
-                      buildSortMenuItem(
-                        'alpha_asc',
-                        'Alfabetycznie (A-Z)',
-                        Icons.sort_by_alpha,
-                      ),
-                      buildSortMenuItem(
-                        'alpha_desc',
-                        'Alfabetycznie (Z-A)',
-                        Icons.sort_by_alpha,
+              const SizedBox(width: 8),
+              Flexible(
+                child: SingleChildScrollView(
+                  scrollDirection: Axis.horizontal,
+                  child: Row(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      _filterButton(FilterOption.wszystko, viewModel),
+                      const SizedBox(width: 8),
+                      _filterButton(FilterOption.dopasowane, viewModel),
+
+                      PopupMenuButton<String>(
+                        icon: const Icon(Icons.sort, color: Colors.green),
+                        tooltip: 'Sortuj',
+                        shape: RoundedRectangleBorder(
+                          borderRadius: BorderRadius.circular(12),
+                        ),
+                        onSelected: (value) {
+                          viewModel.setSortOption(value);
+                          debugPrint('Wybrano sortowanie: $value');
+                        },
+                        itemBuilder: (context) => [
+                          buildSortMenuItem(
+                            'match_asc',
+                            'Liczba dopasowań',
+                            Icons.arrow_upward,
+                          ),
+                          buildSortMenuItem(
+                            'match_desc',
+                            'Liczba dopasowań',
+                            Icons.arrow_downward,
+                          ),
+                          const PopupMenuDivider(),
+                          buildSortMenuItem(
+                            'alpha_asc',
+                            'Alfabetycznie (A-Z)',
+                            Icons.sort_by_alpha,
+                          ),
+                          buildSortMenuItem(
+                            'alpha_desc',
+                            'Alfabetycznie (Z-A)',
+                            Icons.sort_by_alpha,
+                          ),
+                        ],
                       ),
                     ],
                   ),
-                ],
+                ),
               ),
             ],
           ),
 
           const SizedBox(height: 5),
           _searchRecipes(viewModel)
-          
+
         ],
       ),
     );

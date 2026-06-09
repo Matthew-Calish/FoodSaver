@@ -79,22 +79,27 @@ class RecipeCard extends StatelessWidget {
                     mainAxisSize: MainAxisSize.min,
                     children: [
                       Row(
-                        mainAxisAlignment: MainAxisAlignment.spaceBetween,
                         children: [
-                          Text(
-                            'SKŁADNIKI',
-                            style: TextStyle(
-                              fontSize: 13,
-                              fontWeight: FontWeight.w700,
-                              color: Colors.grey[500],
+                          Expanded(
+                            child: Text(
+                              'SKŁADNIKI',
+                              textAlign: TextAlign.left,
+                              style: TextStyle(
+                                fontSize: 13,
+                                fontWeight: FontWeight.w700,
+                                color: Colors.grey[500],
+                              ),
                             ),
                           ),
-                          Text(
-                            'CZAS PRZYGOTOWANIA',
-                            style: TextStyle(
-                              fontSize: 13,
-                              fontWeight: FontWeight.w700,
-                              color: Colors.grey[500],
+                          Expanded(
+                            child: Text(
+                              'CZAS PRZYGOTOWANIA',
+                              textAlign: TextAlign.right,
+                              style: TextStyle(
+                                fontSize: 13,
+                                fontWeight: FontWeight.w700,
+                                color: Colors.grey[500],
+                              ),
                             ),
                           ),
                         ],
@@ -103,42 +108,45 @@ class RecipeCard extends StatelessWidget {
                       const SizedBox(height: 2),
 
                       Row(
-                        mainAxisAlignment: MainAxisAlignment.spaceBetween,
                         crossAxisAlignment: CrossAxisAlignment.end,
                         children: [
-                          Text.rich(
-                            TextSpan(
-                              style: TextStyle(
-                                fontSize: 19.0,
-                                height: 1.2,
-                                fontWeight: FontWeight.w700,
-                                color: Colors.grey[800],
-                              ),
-                              children: [
-                                TextSpan(
-                                  text: '$matchedIngredients',
-                                  style: TextStyle(
-
-                                    color: ingredientsColor,
-                                  ),
+                          Expanded(
+                            child: Text.rich(
+                              TextSpan(
+                                style: TextStyle(
+                                  fontSize: 19.0,
+                                  height: 1.2,
+                                  fontWeight: FontWeight.w700,
+                                  color: Colors.grey[800],
                                 ),
-                                TextSpan(
-                                  text: ' / $totalIngredients',
-                                  style: const TextStyle(
+                                children: [
+                                  TextSpan(
+                                    text: '$matchedIngredients',
+                                    style: TextStyle(
+                                      color: ingredientsColor,
+                                    ),
+                                  ),
+                                  TextSpan(
+                                    text: ' / $totalIngredients',
+                                    style: const TextStyle(
                                       color: Colors.black54,
+                                    ),
                                   ),
-                                ),
-                              ],
+                                ],
+                              ),
+                              textAlign: TextAlign.left,
                             ),
                           ),
-
-                          Text(
-                            recipe.prepTime,
-                            style: const TextStyle(
-                              fontSize: 19.0,
-                              height: 1.2,
-                              fontWeight: FontWeight.w800,
-                              color: Colors.lightGreen,
+                          Expanded(
+                            child: Text(
+                              recipe.prepTime,
+                              textAlign: TextAlign.right,
+                              style: const TextStyle(
+                                fontSize: 19.0,
+                                height: 1.2,
+                                fontWeight: FontWeight.w800,
+                                color: Colors.lightGreen,
+                              ),
                             ),
                           ),
                         ],

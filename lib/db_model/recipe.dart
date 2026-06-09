@@ -1,5 +1,11 @@
 
 
+enum IngredientMatchType {
+  none,
+  direct,
+  alternative,
+}
+
 class Recipe {
   final String recipeId;
   final String title;
@@ -31,12 +37,13 @@ class Ingredient {
   final String name;
   final String? quantity;
   final List<String> alternatives;
+  IngredientMatchType matchType;
 
   Ingredient({
     required this.name,
     required this.quantity,
     required this.alternatives,
-
+    this.matchType = IngredientMatchType.none,
   });
 
   factory Ingredient.fromMap(Map<String, dynamic> map) {

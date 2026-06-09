@@ -69,7 +69,7 @@ class FoodScreen extends StatelessWidget {
         itemCount: viewModel.foods.length,
         itemBuilder: (BuildContext context, int index) {
 
-          final foodItem = viewModel.foods.reversed.toList()[index];
+          final foodItem = viewModel.foods[index];
 
           return Padding(
             padding: const EdgeInsets.only(bottom: 10),
@@ -115,7 +115,7 @@ class FoodScreen extends StatelessWidget {
                 tooltip: 'Filtruj',
                 shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
                 onSelected: (value) {
-
+                  viewModel.setFilterOption(value);
                   debugPrint('Wybrano filtr: $value');
                 },
                 itemBuilder: (context) => [
@@ -132,7 +132,7 @@ class FoodScreen extends StatelessWidget {
                 tooltip: 'Sortuj',
                 shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
                 onSelected: (value) {
-
+                  viewModel.setSortOption(value);
                   debugPrint('Wybrano sortowanie: $value');
                 },
                 itemBuilder: (context) => [
