@@ -1,8 +1,31 @@
-# Foodsaver
+# FoodSaver
 
 Foodsaver to nowoczesna aplikacja mobilna stworzona w duchu idei Zero Waste. Pomaga użytkownikom efektywnie zarządzać domowymi zapasami żywności, kontrolować daty ważności produktów oraz odkrywać nowe przepisy kulinarne na podstawie tego, co aktualnie znajduje się w ich lodówce.
 
-# Analiza MoSCoW
+# Zespół
+- Kamil Chlebiej
+- Mateusz Kalisz
+- Patryk Kusper
+
+# Założenia projektowe
+1. Aplikacja mobilna przechowująca informacje o posiadanych produktach spożywczych 
+
+2. Powiadamianie o zbliżającym się końcu terminie ważności danego produktu 
+
+3. Dodawanie produktów do wirtualnej spiżarni poprzez skanowanie ich aparatem telefonu – wykrywanie, rozpoznawanie i klasyfikowanie 
+
+# Plan realizacji
+- Utworzenie głównych elementów aplikacji 
+
+- Wykorzystanie datasetu w celu wytrenowania modelu 
+
+- Dodanie modułu odpowiedzialnego za skanowanie produktów 
+
+- Integracja aplikacji z modułem skanowania. 
+
+# Dataset
+- https://universe.roboflow.com/michael-ringer/pantry-tjufh 
+<!-- # Analiza MoSCoW
 ### Must Have
 - Ręczne dodawanie produktu z wyborem daty ważności
 - Wysyłanie powiadomień o zbliżającym się końcu daty ważności
@@ -16,9 +39,40 @@ Foodsaver to nowoczesna aplikacja mobilna stworzona w duchu idei Zero Waste. Pom
 ### Could Have
 - Statystki (ile jedzenia zostało uratowane)
 ### Won't Have
-- Funkcje społecznościowe (znajomi, udostępnianie ugotowanych dań na swoim profilu)
+- Funkcje społiecznościowe (znajomi, udostępnianie ugotowanych dań na swoim profilu) -->
 
-# Diagram przypadków użycia
+# Analiza MoSCoW
+### Must have: 
+
+- Ręczne dodawanie produktu z wyborem daty ważności 
+
+- Skanowanie produktów w celu ich automatycznej detekcji, rozpoznania i dodania do bazy 
+
+- Wysyłanie powiadomień o zbliżającym się końcu daty ważności 
+
+- Wyświetlanie wszystkich produktów w bazie 
+
+- Zarządzanie produktami (usuwanie, edycja) 
+
+### Should have: 
+
+- Propozycje przepisów na bazie posiadanych produktów 
+
+- Konfiguracja powiadomień 
+
+- eksport i import przepisów 
+
+### Could Have: 
+
+- Skanowanie paragonów (OCR) 
+
+- Statystki żwyności 
+
+### Won't Have: 
+
+- Funkcje społecznościowe (znajomi, udostępnianie swoich produktów innym domownikom)  
+
+<!-- # Diagram przypadków użycia
 [Diagram](https://drive.google.com/file/d/1JdHCj8W3XwfKXEae4G97gfSRQZvGuAv9/view?usp=drive_link)
 
 # Koncepcja wizualna aplikacji
@@ -192,4 +246,4 @@ Praca była organizowana na tablicy Kanban w GitHub Projects z podziałem na trz
 ![tablica kanban 5](https://i.imgur.com/qNJaSM9.png)
 
 ### Tydzień 7
-![tablica kanban 6](https://imgur.com/MoloTHQ.png)
+![tablica kanban 6](https://imgur.com/MoloTHQ.png) -->
