@@ -1,9 +1,9 @@
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:foodsaver/db_model/database.dart';
-import 'package:foodsaver/db_model/food_item.dart';
-import 'package:foodsaver/db_model/recipe.dart';
-import 'package:foodsaver/db_model/repository.dart';
+import 'package:foodsaver/database/database.dart';
+import 'package:foodsaver/database/food_item.dart';
+import 'package:foodsaver/database/recipe.dart';
+import 'package:foodsaver/database/repository.dart';
 import 'package:mocktail/mocktail.dart';
 import 'package:foodsaver/common/notification_service.dart';
 import 'package:flutter_local_notifications/flutter_local_notifications.dart';

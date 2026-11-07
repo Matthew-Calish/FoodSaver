@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import '../db_model/repository.dart';
+import '../database/repository.dart';
 
 class SettingsViewModel extends ChangeNotifier {
   final Repository _repository;

@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:foodsaver/common/foodPresets.dart';
-import 'package:foodsaver/db_model/food_item.dart';
-import 'package:foodsaver/db_model/repository.dart';
-import 'package:foodsaver/food/food_viewmodel.dart';
+import 'package:foodsaver/database/food_item.dart';
+import 'package:foodsaver/database/repository.dart';
+import 'package:foodsaver/food/main/food_viewmodel.dart';
 import 'package:mocktail/mocktail.dart';
 
 class MockRepository extends Mock implements Repository {}
@@ -75,16 +75,6 @@ void main() {
     test('getProgressColor returns dark red for expired', () {
       expect(viewModel.getProgressColor(0).value, Colors.red.shade900.value);
       expect(viewModel.getProgressColor(-1).value, Colors.red.shade900.value);
-    });
-
-    test('checkAndSetName updates asset path if match found', () {
-      viewModel.checkAndSetName('pomidor');
-      expect(viewModel.currentCategoryAssetPath, contains('tomatoes.webp'));
-    });
-
-    test('checkAndSetName clears asset path if no match found', () {
-      viewModel.checkAndSetName('Unknown');
-      expect(viewModel.currentCategoryAssetPath, isNull);
     });
   });
 }

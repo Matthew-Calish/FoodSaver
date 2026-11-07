@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:foodsaver/db_model/recipe.dart';
+import 'package:foodsaver/database/recipe.dart';
 
 void main() {
   group('Ingredient', () {

@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
-import 'package:foodsaver/db_model/recipe.dart';
+import 'package:foodsaver/database/recipe.dart';
 import 'package:foodsaver/common/notification_service.dart';
 import 'database.dart';
 import 'food_item.dart';

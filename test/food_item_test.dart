@@ -1,5 +1,5 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:foodsaver/db_model/food_item.dart';
+import 'package:foodsaver/database/food_item.dart';
 
 void main() {
   group('FoodItem', () {

@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import '../db_model/recipe.dart';
+import '../database/recipe.dart';
 
 Widget foodSaverGradientContainer({
   required Widget child,
