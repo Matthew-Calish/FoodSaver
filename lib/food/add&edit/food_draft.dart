@@ -4,20 +4,21 @@ import '../../database/food_item.dart';
 
 /// Szkic jednego produktu w trakcie dodawania/edycji.
 /// Żyje w AddFoodSessionViewModel do momentu zapisu do bazy.
+
 class FoodDraft {
   FoodDraft({
     this.name = '',
     this.description = '',
-    DateTime? purchaseDate,
+    DateTime? addedDate,
     this.expirationDate,
     this.imageFile,
-    this.imageChanged = false,
+    this.isNewImage = false,
     this.originalImagePath,
     this.detectedLabel,
     this.confidence,
     this.existingId,
-  })  : uid = _nextUid++,
-        purchaseDate = purchaseDate ?? DateTime.now();
+  }) : uid = _nextUid++,
+       addedDate = addedDate ?? DateTime.now();
 
   static int _nextUid = 0;
 
@@ -29,19 +30,19 @@ class FoodDraft {
 
   String name;
   String description;
-  DateTime purchaseDate;
+  DateTime addedDate;
   DateTime? expirationDate;
 
   File? imageFile;
 
   /// true = plik jest tymczasowy (kamera/picker) i trzeba go skopiować do
   /// katalogu aplikacji przy zapisie. false = plik już jest zapisany w bazie.
-  bool imageChanged;
+  bool isNewImage;
 
-  /// Ścieżka zdjęcia, które było w bazie przed edycją (żeby usunąć osierocony plik).
+  /// Ścieżka zdjęcia, które było w bazie przed edycją (do usuwania starego pliku).
   final String? originalImagePath;
 
-  /// Etykieta zwrócona przez model (null przy produktach dodanych ręcznie).
+  /// Etykieta oraz pewność zwrócona przez model. Na ten moment nieużywane
   final String? detectedLabel;
   final double? confidence;
 
@@ -54,19 +55,15 @@ class FoodDraft {
 
   bool get isValid => name.trim().isNotEmpty && expirationDate != null;
 
-  bool get isBlank =>
-      name.trim().isEmpty &&
-      description.trim().isEmpty &&
-      expirationDate == null &&
-      imageFile == null;
+  bool get isBlank => name.trim().isEmpty && description.trim().isEmpty && expirationDate == null && imageFile == null;
 
   factory FoodDraft.fromItem(FoodItem item) => FoodDraft(
-        existingId: item.id,
-        name: item.name,
-        description: item.description ?? '',
-        purchaseDate: item.dateAdded,
-        expirationDate: item.expirationDate,
-        imageFile: item.imagePath != null ? File(item.imagePath!) : null,
-        originalImagePath: item.imagePath,
-      );
+    existingId: item.id,
+    name: item.name,
+    description: item.description ?? '',
+    addedDate: item.addedDate,
+    expirationDate: item.expirationDate,
+    imageFile: item.imagePath != null ? File(item.imagePath!) : null,
+    originalImagePath: item.imagePath,
+  );
 }

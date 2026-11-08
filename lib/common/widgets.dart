@@ -2,10 +2,12 @@ import 'package:flutter/material.dart';
 import '../database/recipe.dart';
 
 Widget foodSaverGradientContainer({
+  Key? key,
   required Widget child,
   double borderRadius = 0,
 }) {
   return Container(
+    key: key,
     decoration: foodSaverBoxDecoration(borderRadius),
     child: child,
   );

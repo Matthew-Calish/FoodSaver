@@ -78,7 +78,7 @@ class FoodScreen extends StatelessWidget {
               foodItem: foodItem,
               onEdit: () {
                 viewModel.currentFood = foodItem;
-                viewModel.goToAddEditFoodScreen(context);
+                viewModel.goToEditingFood(context);
               },
               onDelete: () {
                 viewModel.deleteFood(foodItem.id!);
@@ -157,7 +157,7 @@ class FoodScreen extends StatelessWidget {
 
   Widget _mainFloatingButton(BuildContext context, FoodViewModel viewModel){
     return FloatingActionButton(
-      onPressed: () => viewModel.goToAddEditFoodScreen(context),
+      onPressed: () => viewModel.goToAddingFood(context),
       backgroundColor: Colors.green,
       child: const Icon(Icons.add, color: Colors.white),
     );

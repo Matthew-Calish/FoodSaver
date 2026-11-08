@@ -4,7 +4,7 @@ import 'package:intl/intl.dart';
 import 'package:provider/provider.dart';
 
 import '../../common/widgets.dart';
-import 'add_food_session_viewmodel.dart';
+import 'food_adding_session_viewmodel.dart';
 import 'discard_dialog.dart';
 import 'food_draft.dart';
 import '../main/food_viewmodel.dart';
@@ -16,14 +16,14 @@ class AddEditFoodScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final session = context.watch<AddFoodSessionViewModel>();
+    final session = context.watch<FoodAddingSessionViewModel>();
     final draft = session.current;
 
     return PopScope(
       canPop: session.isEditing,
       onPopInvokedWithResult: (didPop, _) async {
         if (didPop) return;
-        final s = context.read<AddFoodSessionViewModel>();
+        final s = context.read<FoodAddingSessionViewModel>();
         if (!s.hasUnsavedData || await showDiscardDialog(context)) {
           if (context.mounted) Navigator.pop(context);
         }
@@ -69,7 +69,7 @@ class AddEditFoodScreen extends StatelessWidget {
     );
   }
 
-  Widget _header(AddFoodSessionViewModel s) => Padding(
+  Widget _header(FoodAddingSessionViewModel s) => Padding(
         padding: const EdgeInsets.only(bottom: 12),
         child: Row(
           children: [
@@ -88,7 +88,7 @@ class AddEditFoodScreen extends StatelessWidget {
         ),
       );
 
-  Widget _navRow(AddFoodSessionViewModel s) {
+  Widget _navRow(FoodAddingSessionViewModel s) {
     final style = OutlinedButton.styleFrom(
       padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 14),
       shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(30)),
@@ -124,7 +124,7 @@ class AddEditFoodScreen extends StatelessWidget {
     );
   }
 
-  Widget _saveAllButton(BuildContext context, AddFoodSessionViewModel s) {
+  Widget _saveAllButton(BuildContext context, FoodAddingSessionViewModel s) {
     return foodSaverGradientContainer(
       borderRadius: 30,
       child: FilledButton.icon(
@@ -146,7 +146,7 @@ class AddEditFoodScreen extends StatelessWidget {
   }
 
   Future<void> _saveAll(BuildContext context) async {
-    final session = context.read<AddFoodSessionViewModel>();
+    final session = context.read<FoodAddingSessionViewModel>();
     final foodVm = context.read<FoodViewModel>();
     final messenger = ScaffoldMessenger.of(context);
     final navigator = Navigator.of(context);
@@ -302,7 +302,7 @@ class _FoodDraftFormState extends State<_FoodDraftForm> {
         Expanded(
           child: _buildDateSelector(
             label: 'Data zakupu',
-            date: draft.purchaseDate,
+            date: draft.addedDate,
             icon: Icons.shopping_cart_outlined,
             onTap: () {
               FocusManager.instance.primaryFocus?.unfocus();
@@ -378,7 +378,7 @@ class _FoodDraftFormState extends State<_FoodDraftForm> {
     final now = DateTime.now();
     final initial = isExpiration
         ? (draft.expirationDate ?? now.add(const Duration(days: 3)))
-        : draft.purchaseDate;
+        : draft.addedDate;
 
     // initialDate nie może być przed firstDate (przy edycji przeterminowanego
     // produktu poprzednia wersja rzucała tu assertion).
@@ -397,7 +397,7 @@ class _FoodDraftFormState extends State<_FoodDraftForm> {
         if (isExpiration) {
           draft.expirationDate = picked;
         } else {
-          draft.purchaseDate = picked;
+          draft.addedDate = picked;
         }
       });
     }
@@ -408,7 +408,7 @@ class _FoodDraftFormState extends State<_FoodDraftForm> {
     if (file != null && mounted) {
       setState(() {
         draft.imageFile = file;
-        draft.imageChanged = true;
+        draft.isNewImage = true;
       });
     }
   }

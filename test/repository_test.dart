@@ -25,7 +25,7 @@ void main() {
 
     registerFallbackValue(FoodItem(
       name: 'test',
-      dateAdded: DateTime.now(),
+      addedDate: DateTime.now(),
       expirationDate: DateTime.now(),
     ));
     registerFallbackValue(tz.TZDateTime.now(tz.local));
@@ -56,7 +56,7 @@ void main() {
   group('Repository', () {
     test('refreshMatching correctly identifies matched ingredients', () async {
       final foodInPantry = [
-        FoodItem(name: 'Milk', dateAdded: DateTime.now(), expirationDate: DateTime.now().add(const Duration(days: 1))),
+        FoodItem(name: 'Milk', addedDate: DateTime.now(), expirationDate: DateTime.now().add(const Duration(days: 1))),
       ];
       
       final recipes = [
@@ -82,7 +82,7 @@ void main() {
 
     test('refreshMatching is case-insensitive', () async {
        final foodInPantry = [
-        FoodItem(name: 'milk', dateAdded: DateTime.now(), expirationDate: DateTime.now().add(const Duration(days: 1))),
+        FoodItem(name: 'milk', addedDate: DateTime.now(), expirationDate: DateTime.now().add(const Duration(days: 1))),
       ];
       
       final recipe = Recipe(
@@ -104,7 +104,7 @@ void main() {
 
     test('refreshMatching correctly identifies alternative matches', () async {
       final foodInPantry = [
-        FoodItem(name: 'Soy Milk', dateAdded: DateTime.now(), expirationDate: DateTime.now().add(const Duration(days: 1))),
+        FoodItem(name: 'Soy Milk', addedDate: DateTime.now(), expirationDate: DateTime.now().add(const Duration(days: 1))),
       ];
 
       final recipe = Recipe(

@@ -4,7 +4,7 @@ import 'package:provider/provider.dart';
 
 import '../../common/widgets.dart';
 import '../add&edit/add&edit_food_screen.dart';
-import '../add&edit/add_food_session_viewmodel.dart';
+import '../add&edit/food_adding_session_viewmodel.dart';
 import 'detection.dart';
 import 'detector_service.dart';
 import '../add&edit/discard_dialog.dart';
@@ -17,10 +17,7 @@ class FoodLiveDetectionScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return ChangeNotifierProvider(
-      create: (c) => LiveDetectionViewModel(
-        DetectorService(),
-        c.read<AddFoodSessionViewModel>(),
-      )..init(),
+      create: (c) => LiveDetectionViewModel(DetectorService(), c.read<FoodAddingSessionViewModel>())..init(),
       child: const _LiveDetectionView(),
     );
   }
@@ -29,27 +26,18 @@ class FoodLiveDetectionScreen extends StatelessWidget {
 class _LiveDetectionView extends StatelessWidget {
   const _LiveDetectionView();
 
-  void _goToForm(BuildContext context) {
-    final session = context.read<AddFoodSessionViewModel>();
-    if (!session.hasDrafts) session.addEmpty(); // "ręcznie" bez żadnych wykrytych
-    // pushReplacement => kamera i jej ViewModel są zwalniane
-    Navigator.pushReplacement(
-      context,
-      MaterialPageRoute(builder: (_) => const AddEditFoodScreen()),
-    );
-  }
-
   @override
   Widget build(BuildContext context) {
-    final vm = context.read<LiveDetectionViewModel>();
+    final liveDetectionVM = context.read<LiveDetectionViewModel>();
+
     final ready = context.select((LiveDetectionViewModel v) => v.isReady);
     final error = context.select((LiveDetectionViewModel v) => v.error);
     final toast = context.select((LiveDetectionViewModel v) => v.toast);
-    final canConfirm = context.select((LiveDetectionViewModel v) => v.canConfirm);
-    final count = context.select((LiveDetectionViewModel v) => v.confirmedCount);
+    final canConfirmDetection = context.select((LiveDetectionViewModel v) => v.canConfirmDetection);
+    final confirmedCount = context.select((LiveDetectionViewModel v) => v.confirmedDetectionCount);
 
     return PopScope(
-      canPop: count == 0,
+      canPop: confirmedCount == 0,
       onPopInvokedWithResult: (didPop, _) async {
         if (didPop) return;
         if (await showDiscardDialog(context) && context.mounted) {
@@ -61,29 +49,37 @@ class _LiveDetectionView extends StatelessWidget {
         body: Stack(
           fit: StackFit.expand,
           children: [
-            if (ready && vm.controller != null)
-              _cameraLayer(vm.controller!)
+            if (ready && liveDetectionVM.controller != null)
+              _cameraLayer(liveDetectionVM.controller!)
             else if (error != null)
-              _errorLayer(error, vm)
+              _errorLayer(error, liveDetectionVM)
             else
               const Center(child: CircularProgressIndicator()),
             SafeArea(
               child: Column(
                 children: [
                   _instructionBanner(),
+
                   if (toast != null) _toastPill(toast),
+
                   const Spacer(),
+
                   Padding(
                     padding: const EdgeInsets.fromLTRB(16, 0, 16, 16),
                     child: Column(
                       mainAxisSize: MainAxisSize.min,
                       crossAxisAlignment: CrossAxisAlignment.stretch,
                       children: [
-                        _confirmButton(vm, canConfirm),
+                        _confirmDetectionButton(liveDetectionVM, canConfirmDetection),
+
                         const SizedBox(height: 10),
-                        _finishButton(context, count),
+
+                        _finishFoodDetectingButton(context, liveDetectionVM, confirmedCount),
+
+                        const SizedBox(height: 5),
+
                         TextButton(
-                          onPressed: () => _goToForm(context),
+                          onPressed: () => liveDetectionVM.goToFoodAddingScreen(context),
                           style: TextButton.styleFrom(foregroundColor: Colors.white),
                           child: const Text('Dodaj produkty ręcznie'),
                         ),
@@ -99,98 +95,69 @@ class _LiveDetectionView extends StatelessWidget {
     );
   }
 
-  Widget _confirmButton(LiveDetectionViewModel vm, bool canConfirm) {
-    return Opacity(
-      opacity: canConfirm ? 1 : 0.45,
-      child: foodSaverGradientContainer(
-        borderRadius: 30,
-        child: FilledButton.icon(
-          onPressed: canConfirm ? vm.confirmDetection : null,
-          icon: const Icon(Icons.check_circle_outline),
-          label: const Text('Zatwierdź produkt', style: TextStyle(fontSize: 16)),
-          style: FilledButton.styleFrom(
-            backgroundColor: Colors.transparent,
-            disabledBackgroundColor: Colors.transparent,
-            foregroundColor: Colors.white,
-            disabledForegroundColor: Colors.white,
-            padding: const EdgeInsets.symmetric(vertical: 16),
-            shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(30)),
-          ),
-        ),
-      ),
+  // Przycisk do zatwierdzania detekcji pojedyńczego produktu.
+  Widget _confirmDetectionButton(LiveDetectionViewModel vm, bool canConfirm) {
+    return _AnimatedPillButton(
+      label: 'Zatwierdź produkt',
+      onPressed: canConfirm ? vm.confirmDetection : null,
+      icon: Icons.check,
     );
   }
 
-  Widget _finishButton(BuildContext context, int count) {
+  // Przycisk do zakończenia detekcji produktów i przejścia do ekranu z ich zapisywaniem.
+  Widget _finishFoodDetectingButton(BuildContext context, LiveDetectionViewModel vm, int count) {
     final enabled = count > 0;
-    return OutlinedButton(
-      onPressed: enabled ? () => _goToForm(context) : null,
-      style: OutlinedButton.styleFrom(
-        foregroundColor: Colors.white,
-        disabledForegroundColor: Colors.white38,
-        side: BorderSide(color: enabled ? Colors.white : Colors.white24),
-        padding: const EdgeInsets.symmetric(vertical: 14),
-        shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(30)),
-      ),
-      child: Text(enabled
-          ? 'Zakończ detekcję produktów ($count)'
-          : 'Zakończ detekcję produktów'),
+    return _AnimatedPillButton(
+      label: 'Zakończ skanowanie produktów',
+      onPressed: enabled ? () => vm.goToFoodAddingScreen(context) : null,
+      icon: Icons.done,
     );
   }
 
+  // Banner tłumaczący użytkownikowi co ma zrobić na tym ekranie.
   Widget _instructionBanner() => Container(
-        margin: const EdgeInsets.all(16),
-        padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
-        decoration: BoxDecoration(
-          color: Colors.black54,
-          borderRadius: BorderRadius.circular(20),
-        ),
-        child: const Text(
-          'Postaw produkt przed obiektywem aby go wykryć',
-          textAlign: TextAlign.center,
-          style: TextStyle(
-            color: Colors.white,
-            fontSize: 16,
-            fontWeight: FontWeight.w600,
-          ),
-        ),
-      );
+    margin: const EdgeInsets.all(16),
+    padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
+    decoration: BoxDecoration(color: Colors.black54, borderRadius: BorderRadius.circular(20)),
+    child: const Text(
+      'Postaw produkt przed obiektywem aby go wykryć',
+      textAlign: TextAlign.center,
+      style: TextStyle(color: Colors.white, fontSize: 16, fontWeight: FontWeight.w600),
+    ),
+  );
 
   Widget _toastPill(String text) => Container(
-        padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
-        decoration: BoxDecoration(
-          color: Colors.green.shade700,
-          borderRadius: BorderRadius.circular(20),
-        ),
-        child: Text(
-          text,
-          style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w600),
-        ),
-      );
+    padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
+    decoration: BoxDecoration(color: Colors.green.shade700, borderRadius: BorderRadius.circular(20)),
+    child: Text(
+      text,
+      style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w600),
+    ),
+  );
 
   Widget _errorLayer(String message, LiveDetectionViewModel vm) => Center(
-        child: Padding(
-          padding: const EdgeInsets.all(32),
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              const Icon(Icons.videocam_off_outlined, color: Colors.white70, size: 56),
-              const SizedBox(height: 16),
-              Text(
-                message,
-                textAlign: TextAlign.center,
-                style: const TextStyle(color: Colors.white, fontSize: 16),
-              ),
-              const SizedBox(height: 16),
-              OutlinedButton(
-                onPressed: vm.retry,
-                style: OutlinedButton.styleFrom(foregroundColor: Colors.white),
-                child: const Text('Spróbuj ponownie'),
-              ),
-            ],
+    child: Padding(
+      padding: const EdgeInsets.all(32),
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          const Icon(Icons.videocam_off_outlined, color: Colors.white70, size: 56),
+          const SizedBox(height: 16),
+          Text(
+            message,
+            textAlign: TextAlign.center,
+            style: const TextStyle(color: Colors.white, fontSize: 16),
           ),
-        ),
-      );
+          const SizedBox(height: 16),
+          OutlinedButton(
+            onPressed: vm.retry,
+            style: OutlinedButton.styleFrom(foregroundColor: Colors.white),
+            child: const Text('Spróbuj ponownie'),
+          ),
+        ],
+      ),
+    ),
+  );
 
   /// Ekran musi być zablokowany w pionie. previewSize jest "landscape", stąd zamiana osi.
   /// Overlay rysujemy w tym samym FittedBox co podgląd, więc ramki mają te same
@@ -240,10 +207,7 @@ class DetectionPainter extends CustomPainter {
         b.right * size.width,
         b.bottom * size.height,
       );
-      canvas.drawRRect(
-        RRect.fromRectAndRadius(rect, const Radius.circular(12)),
-        boxPaint,
-      );
+      canvas.drawRRect(RRect.fromRectAndRadius(rect, const Radius.circular(12)), boxPaint);
 
       final text = mapLabelToName(d.label);
       final tp = TextPainter(
@@ -266,4 +230,69 @@ class DetectionPainter extends CustomPainter {
 
   @override
   bool shouldRepaint(DetectionPainter old) => old.detections != detections;
+}
+
+// Przycisk w kształcie pigułki, który zmienia swój wygląd w zależności od tego czy jest aktywny.
+class _AnimatedPillButton extends StatelessWidget {
+  const _AnimatedPillButton({required this.label, required this.onPressed, this.icon, this.verticalPadding = 16});
+
+  final String label;
+  final IconData? icon;
+  final VoidCallback? onPressed;
+  final double verticalPadding;
+
+  static const double _radius = 30;
+
+  @override
+  Widget build(BuildContext context) {
+    final enabled = onPressed != null;
+    final shape = RoundedRectangleBorder(borderRadius: BorderRadius.circular(_radius));
+    final padding = EdgeInsets.symmetric(vertical: verticalPadding);
+
+    return AnimatedSwitcher(
+      duration: const Duration(milliseconds: 250),
+      child: enabled
+          ? foodSaverGradientContainer(
+              key: const ValueKey('pill_enabled'),
+              borderRadius: _radius,
+              child: FilledButton(
+                onPressed: onPressed,
+                style: FilledButton.styleFrom(
+                  backgroundColor: Colors.transparent,
+                  foregroundColor: Colors.white,
+                  padding: padding,
+                  shape: shape,
+                ),
+                child: _content(),
+              ),
+            )
+          : OutlinedButton(
+              key: const ValueKey('pill_disabled'),
+              onPressed: null,
+              style: OutlinedButton.styleFrom(
+                disabledBackgroundColor: Colors.black.withOpacity(0.35),
+                disabledForegroundColor: Colors.white70,
+                side: const BorderSide(color: Colors.white54, width: 1.5),
+                padding: padding,
+                shape: shape,
+              ),
+              child: _content(),
+            ),
+    );
+  }
+
+  Widget _content() => Row(
+    mainAxisSize: MainAxisSize.min,
+    mainAxisAlignment: MainAxisAlignment.center,
+    children: [
+      if (icon != null) ...[Icon(icon), const SizedBox(width: 8)],
+      Flexible(
+        child: Text(
+          label,
+          overflow: TextOverflow.ellipsis,
+          style: const TextStyle(fontSize: 16, fontWeight: FontWeight.w600),
+        ),
+      ),
+    ],
+  );
 }

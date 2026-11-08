@@ -62,7 +62,7 @@ void main() {
       final food = FoodItem(
         id: 1,
         name: 'Milk',
-        dateAdded: DateTime.now(),
+        addedDate: DateTime.now(),
         expirationDate: DateTime.now().add(const Duration(days: 5)),
       );
 
@@ -93,7 +93,7 @@ void main() {
       final food = FoodItem(
         id: null,
         name: 'Milk',
-        dateAdded: DateTime.now(),
+        addedDate: DateTime.now(),
         expirationDate: DateTime.now().add(const Duration(days: 5)),
       );
 
@@ -114,7 +114,7 @@ void main() {
       final food = FoodItem(
         id: 1,
         name: 'Old Milk',
-        dateAdded: DateTime.now().subtract(const Duration(days: 10)),
+        addedDate: DateTime.now().subtract(const Duration(days: 10)),
         expirationDate: DateTime.now().subtract(const Duration(days: 5)),
       );
 

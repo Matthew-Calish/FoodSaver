@@ -1,45 +1,59 @@
 import 'dart:io';
-
+import 'package:flutter/cupertino.dart';
 import 'package:flutter/foundation.dart';
-
+import 'package:flutter/material.dart';
+import 'package:provider/provider.dart';
+import 'add&edit_food_screen.dart';
 import 'food_draft.dart';
 
-/// Trzyma listę szkiców produktów i aktualny indeks.
-/// Współdzielony przez ekran kamery i ekran formularza (rejestracja w MultiProvider).
-class AddFoodSessionViewModel extends ChangeNotifier {
-  final List<FoodDraft> _drafts = [];
-  int _index = 0;
-  bool _isEditing = false;
-  bool _isSaving = false;
+/// Zarządza sesją dodawania / edycji produktów.
+/// Przechowuje informacje o wszystkich dodanych lub edytowanych produktach.
+/// Współdzielony przez live_detection_screen i add&edit_food_screen.
 
+class FoodAddingSessionViewModel extends ChangeNotifier {
+  final List<FoodDraft> _drafts = [];
   List<FoodDraft> get drafts => List.unmodifiable(_drafts);
-  FoodDraft get current => _drafts[_index];
-  int get index => _index;
+
   int get count => _drafts.length;
   bool get hasDrafts => _drafts.isNotEmpty;
+
+  int _index = 0;
+  int get index => _index;
+
   bool get hasPrevious => _index > 0;
   bool get isLast => _index == _drafts.length - 1;
+  FoodDraft get current => _drafts[_index];
+
+  bool _isEditing = false;
   bool get isEditing => _isEditing;
+
+  bool _isSaving = false;
   bool get isSaving => _isSaving;
 
   /// Czy jest cokolwiek, co zostałoby utracone przy wyjściu z ekranu.
   bool get hasUnsavedData => _drafts.any((d) => !d.isBlank);
 
+  // Używane przy dodawaniu produktów
   void startNewSession() {
     _drafts.clear();
+
     _index = 0;
     _isEditing = false;
     _isSaving = false;
+
     notifyListeners();
   }
 
-  void startEditing(FoodDraft draft) {
+  // Używanie przy edytowaniu produktów
+  void startExistingFoodEditing(FoodDraft draft) {
     _drafts
       ..clear()
       ..add(draft);
+
     _index = 0;
     _isEditing = true;
     _isSaving = false;
+
     notifyListeners();
   }
 
@@ -49,26 +63,19 @@ class AddFoodSessionViewModel extends ChangeNotifier {
   }
 
   /// Dodaje produkt rozpoznany przez model (kamera).
-  void addDetected({
-    required String name,
-    required String label,
-    required double confidence,
-    required File image,
-  }) {
-    _drafts.add(FoodDraft(
-      name: name,
-      detectedLabel: label,
-      confidence: confidence,
-      imageFile: image,
-      imageChanged: true,
-    ));
+  void addDetected({required String name, required String label, required double confidence, required File image}) {
+    _drafts.add(
+      FoodDraft(name: name, detectedLabel: label, confidence: confidence, imageFile: image, isNewImage: true),
+    );
+
     notifyListeners();
   }
 
   /// Dodaje pusty produkt i przechodzi do niego.
-  void addEmpty() {
+  void addEmptyDraft() {
     _drafts.add(FoodDraft());
     _index = _drafts.length - 1;
+
     notifyListeners();
   }
 

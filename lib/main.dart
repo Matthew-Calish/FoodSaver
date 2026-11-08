@@ -3,7 +3,7 @@ import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:provider/provider.dart';
 import 'database/database.dart';
 import 'database/repository.dart';
-import 'food/add&edit/add_food_session_viewmodel.dart';
+import 'food/add&edit/food_adding_session_viewmodel.dart';
 import 'food/main/food_viewmodel.dart';
 import 'recipes/recipes_viewmodel.dart';
 import 'settings/settings_viewmodel.dart';
@@ -41,7 +41,7 @@ void main() async {
           create: (_) => SettingsViewModel(repository),
         ),
         ChangeNotifierProvider(
-            create: (_) => AddFoodSessionViewModel()
+            create: (_) => FoodAddingSessionViewModel()
         ),
       ],
       child: const MyApp(),

@@ -10,7 +10,7 @@ import 'package:provider/provider.dart';
 import '../../common/navigation.dart';
 import '../../database/repository.dart';
 import '../add&edit/add&edit_food_screen.dart';
-import '../add&edit/add_food_session_viewmodel.dart';
+import '../add&edit/food_adding_session_viewmodel.dart';
 import '../../common/foodPresets.dart';
 import '../add&edit/food_draft.dart';
 import '../live_detection/liveDetection_screen.dart';
@@ -61,12 +61,9 @@ class FoodViewModel extends ChangeNotifier {
 
   // Zachowane dla ewentualnych innych ekranów (np. szczegóły produktu).
   // Wyliczane z currentFood, nie są już przechowywane osobno.
-  File? get currentImageFile =>
-      _currentFood?.imagePath != null ? File(_currentFood!.imagePath!) : null;
+  File? get currentImageFile => _currentFood?.imagePath != null ? File(_currentFood!.imagePath!) : null;
 
-  String? get currentCategoryAssetPath => _currentFood == null
-      ? null
-      : FoodPreset.match(_currentFood!.name)?.assetPath;
+  String? get currentCategoryAssetPath => _currentFood == null ? null : FoodPreset.match(_currentFood!.name)?.assetPath;
 
   List<FoodPreset> get availableFoodPresets => _repository.getAllFood();
 
@@ -97,8 +94,7 @@ class FoodViewModel extends ChangeNotifier {
   // ---------------------------------------------------------------------------
 
   /// Ikona kategorii dla danej nazwy (czysta funkcja, bez stanu).
-  String? categoryAssetPathFor(String name) =>
-      FoodPreset.match(name)?.assetPath;
+  String? categoryAssetPathFor(String name) => FoodPreset.match(name)?.assetPath;
 
   /// Robi zdjęcie systemowym aparatem. Nie zapisuje nic w stanie VM.
   Future<File?> pickImage() async {
@@ -117,7 +113,7 @@ class FoodViewModel extends ChangeNotifier {
 
         // Zdjęcie kopiujemy tylko, jeśli jest nowe; przy edycji bez zmiany zostaje stara ścieżka.
         String? imagePath = d.imageFile?.path;
-        if (d.imageChanged && d.imageFile != null) {
+        if (d.isNewImage && d.imageFile != null) {
           imagePath = await saveImageLocally(d.imageFile!, suffix: i);
         }
 
@@ -127,16 +123,14 @@ class FoodViewModel extends ChangeNotifier {
             description: d.description,
             name: d.name.trim().toLowerCase(),
             imagePath: imagePath,
-            dateAdded: d.purchaseDate,
+            addedDate: d.addedDate,
             expirationDate: d.expirationDate!,
           ),
         );
         d.saved = true;
 
         // Przy zmianie zdjęcia w edycji usuwamy stary, osierocony plik.
-        if (d.imageChanged &&
-            d.originalImagePath != null &&
-            d.originalImagePath != imagePath) {
+        if (d.isNewImage && d.originalImagePath != null && d.originalImagePath != imagePath) {
           try {
             await File(d.originalImagePath!).delete();
           } catch (_) {}
@@ -150,8 +144,7 @@ class FoodViewModel extends ChangeNotifier {
   Future<String> saveImageLocally(File cameraImage, {int suffix = 0}) async {
     final directory = await getApplicationDocumentsDirectory();
 
-    final fileName =
-        'food_${DateTime.now().microsecondsSinceEpoch}_$suffix.jpg';
+    final fileName = 'food_${DateTime.now().microsecondsSinceEpoch}_$suffix.jpg';
 
     final savedImagePath = '${directory.path}/$fileName';
 
@@ -174,10 +167,10 @@ class FoodViewModel extends ChangeNotifier {
   void _applySorting() {
     switch (_currentSortOption) {
       case 'date_asc':
-        _foods.sort((a, b) => a.dateAdded.compareTo(b.dateAdded));
+        _foods.sort((a, b) => a.addedDate.compareTo(b.addedDate));
         break;
       case 'date_desc':
-        _foods.sort((a, b) => b.dateAdded.compareTo(a.dateAdded));
+        _foods.sort((a, b) => b.addedDate.compareTo(a.addedDate));
         break;
       case 'exp_asc':
         _foods.sort((a, b) => a.expirationDate.compareTo(b.expirationDate));
@@ -186,14 +179,10 @@ class FoodViewModel extends ChangeNotifier {
         _foods.sort((a, b) => b.expirationDate.compareTo(a.expirationDate));
         break;
       case 'alpha_asc':
-        _foods.sort(
-          (a, b) => a.name.toLowerCase().compareTo(b.name.toLowerCase()),
-        );
+        _foods.sort((a, b) => a.name.toLowerCase().compareTo(b.name.toLowerCase()));
         break;
       case 'alpha_desc':
-        _foods.sort(
-          (a, b) => b.name.toLowerCase().compareTo(a.name.toLowerCase()),
-        );
+        _foods.sort((a, b) => b.name.toLowerCase().compareTo(a.name.toLowerCase()));
         break;
     }
   }
@@ -201,52 +190,37 @@ class FoodViewModel extends ChangeNotifier {
   Color getProgressColor(int daysLeft) {
     if (daysLeft >= 5) {
       double t = (daysLeft - 5) / 5.0;
-      return Color.lerp(Colors.yellow, Colors.green, t.clamp(0.0, 1.0)) ??
-          Colors.green;
+      return Color.lerp(Colors.yellow, Colors.green, t.clamp(0.0, 1.0)) ?? Colors.green;
     } else if (daysLeft >= 3) {
       double t = (daysLeft - 3) / 2.0;
-      return Color.lerp(Colors.orange, Colors.yellow, t.clamp(0.0, 1.0)) ??
-          Colors.yellow;
+      return Color.lerp(Colors.orange, Colors.yellow, t.clamp(0.0, 1.0)) ?? Colors.yellow;
     } else if (daysLeft > 0) {
       double t = daysLeft / 3.0;
-      return Color.lerp(Colors.red, Colors.orange, t.clamp(0.0, 1.0)) ??
-          Colors.red;
+      return Color.lerp(Colors.red, Colors.orange, t.clamp(0.0, 1.0)) ?? Colors.red;
     } else {
       return Colors.red.shade900;
     }
   }
 
-  void goToAddEditFoodScreen(BuildContext context) {
-    final session = context.read<AddFoodSessionViewModel>();
-    final item = _currentFood;
+  // Przechodzi do edycji istniejącego produktu.
+  void goToEditingFood(BuildContext context) {
+    final sessionVM = context.read<FoodAddingSessionViewModel>();
 
-    if (item != null) {
-      // Edycja istniejącego produktu.
-
-      session.startEditing(FoodDraft.fromItem(item));
-      animatedNavigation(
-        context,
-        const AddEditFoodScreen(),
-        _addEditScreenDispose,
-      );
-    } else {
-      // Dodawanie nowego produktu. Defaultowo poprzez live detection.
-
-      session.startNewSession();
-      animatedNavigation(
-        context,
-        const FoodLiveDetectionScreen(),
-        _addEditScreenDispose,
-      );
+    if (_currentFood != null) {
+      sessionVM.startExistingFoodEditing(FoodDraft.fromItem(_currentFood!));
+      slideScreenNavigation(context, const AddEditFoodScreen(), _onAddEditDispose);
     }
   }
 
-  void _addEditScreenDispose() {
-    _currentFood = null;
+  // Otwiera i przechodzi do sesji dodawania produktów.
+  void goToAddingFood(BuildContext context) {
+    final sessionVM = context.read<FoodAddingSessionViewModel>();
+
+    sessionVM.startNewSession();
+    slideScreenNavigation(context, const FoodLiveDetectionScreen(), _onAddEditDispose);
   }
 
-  @override
-  void dispose() {
-    super.dispose();
+  void _onAddEditDispose() {
+    _currentFood = null;
   }
 }

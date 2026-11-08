@@ -3,21 +3,23 @@ import 'dart:io';
 
 import 'package:camera/camera.dart';
 import 'package:flutter/foundation.dart';
+import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter/widgets.dart';
+import 'package:provider/provider.dart';
 
-
-import '../add&edit/add_food_session_viewmodel.dart';
+import '../add&edit/add&edit_food_screen.dart';
+import '../add&edit/food_adding_session_viewmodel.dart';
 import 'detection.dart';
 import 'detector_service.dart';
 import '../../common/foodPresets.dart';
 import 'label_mapping.dart';
 
 class LiveDetectionViewModel extends ChangeNotifier with WidgetsBindingObserver {
-  LiveDetectionViewModel(this._detector, this._session);
+  LiveDetectionViewModel(this._detectorService, this._sessionVM);
 
-  final DetectorService _detector;
-  final AddFoodSessionViewModel _session;
+  final DetectorService _detectorService;
+  final FoodAddingSessionViewModel _sessionVM;
 
   // ---- parametry ----
   static const double _minConfidence = 0.60; // próg dla przycisku "Zatwierdź"
@@ -33,8 +35,8 @@ class LiveDetectionViewModel extends ChangeNotifier with WidgetsBindingObserver 
   String? error;
   String? toast;
 
-  bool get canConfirm => stableDetection != null && !_confirming;
-  int get confirmedCount => _session.count;
+  bool get canConfirmDetection => stableDetection != null && !_confirming;
+  int get confirmedDetectionCount => _sessionVM.count;
 
   // ---- stan wewnętrzny ----
   bool _busy = false;
@@ -61,23 +63,19 @@ class LiveDetectionViewModel extends ChangeNotifier with WidgetsBindingObserver 
     _notify();
 
     try {
-      if (!_detector.isLoaded) await _detector.load();
+      if (!_detectorService.isLoaded) await _detectorService.load();
 
       final cams = await availableCameras();
       if (cams.isEmpty) {
         throw CameraException('no_camera', 'Brak dostępnej kamery.');
       }
-      final cam = cams.firstWhere(
-        (c) => c.lensDirection == CameraLensDirection.back,
-        orElse: () => cams.first,
-      );
+      final cam = cams.firstWhere((c) => c.lensDirection == CameraLensDirection.back, orElse: () => cams.first);
 
       final c = CameraController(
         cam,
         ResolutionPreset.medium,
         enableAudio: false,
-        imageFormatGroup:
-            Platform.isAndroid ? ImageFormatGroup.yuv420 : ImageFormatGroup.bgra8888,
+        imageFormatGroup: Platform.isAndroid ? ImageFormatGroup.yuv420 : ImageFormatGroup.bgra8888,
       );
       await c.initialize();
       await c.lockCaptureOrientation(DeviceOrientation.portraitUp);
@@ -93,7 +91,7 @@ class LiveDetectionViewModel extends ChangeNotifier with WidgetsBindingObserver 
     } on CameraException catch (e) {
       error = e.code == 'CameraAccessDenied' || e.code == 'CameraAccessDeniedWithoutPrompt'
           ? 'Brak dostępu do kamery. Włącz uprawnienie w ustawieniach telefonu '
-              'albo dodaj produkty ręcznie.'
+                'albo dodaj produkty ręcznie.'
           : 'Nie udało się uruchomić kamery: ${e.description ?? e.code}';
     } catch (e) {
       error = 'Nie udało się uruchomić detekcji: $e';
@@ -142,7 +140,7 @@ class LiveDetectionViewModel extends ChangeNotifier with WidgetsBindingObserver 
     _busy = true;
     _lastRun = now;
     try {
-      final result = await _detector.detect(img, c.description.sensorOrientation);
+      final result = await _detectorService.detect(img, c.description.sensorOrientation);
       if (_disposed || controller == null) return;
       detections = result;
       _updateStability(result);
@@ -192,12 +190,7 @@ class LiveDetectionViewModel extends ChangeNotifier with WidgetsBindingObserver 
       final preset = FoodPreset.match(mapped);
       final name = preset?.name ?? mapped;
 
-      _session.addDetected(
-        name: name,
-        label: det.label,
-        confidence: det.confidence,
-        image: shot,
-      );
+      _sessionVM.addDetected(name: name, label: det.label, confidence: det.confidence, image: shot);
 
       _cooldownUntil = DateTime.now().add(_cooldown);
       stableDetection = null;
@@ -239,6 +232,15 @@ class LiveDetectionViewModel extends ChangeNotifier with WidgetsBindingObserver 
     if (!_disposed) notifyListeners();
   }
 
+  void goToFoodAddingScreen(BuildContext context) {
+    final sessionVM = context.read<FoodAddingSessionViewModel>();
+    if (!sessionVM.hasDrafts) sessionVM.addEmptyDraft(); // case gdy nie wykonano żadnej detekcji
+
+    // przechodzi do AddEditFoodScreen
+    // pushReplacement żeby zwolnić kamerę i jej ViewModel
+    Navigator.pushReplacement(context, MaterialPageRoute(builder: (_) => const AddEditFoodScreen()));
+  }
+
   @override
   void dispose() {
     _disposed = true;
@@ -258,7 +260,7 @@ class LiveDetectionViewModel extends ChangeNotifier with WidgetsBindingObserver 
       }();
     }
 
-    _detector.dispose();
+    _detectorService.dispose();
     super.dispose();
   }
 }

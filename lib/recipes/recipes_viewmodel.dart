@@ -93,7 +93,7 @@ class RecipesViewModel extends ChangeNotifier {
   }
 
   void goToSelectedRecipeScreen(BuildContext context) {
-    animatedNavigation(
+    slideScreenNavigation(
       context,
       const SelectedRecipeScreen(),
       _selectedRecipeScreenDispose,

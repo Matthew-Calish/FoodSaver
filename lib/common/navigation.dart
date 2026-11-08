@@ -58,7 +58,7 @@ class _FadeIndexedStackState extends State<FadeIndexedStack>
 }
 
 
-void animatedNavigation(BuildContext context, Widget screen, void Function() onDispose){
+void slideScreenNavigation(BuildContext context, Widget screen, void Function() onDispose){
   Navigator.push(
       context,
       PageRouteBuilder(

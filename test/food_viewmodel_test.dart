@@ -32,7 +32,7 @@ void main() {
 
     test('loadFoods updates foods and sets isLoading to false', () async {
       final foods = [
-        FoodItem(name: 'Apple', dateAdded: DateTime.now(), expirationDate: DateTime.now()),
+        FoodItem(name: 'Apple', addedDate: DateTime.now(), expirationDate: DateTime.now()),
       ];
       when(() => mockRepository.getFoods()).thenAnswer((_) async => foods);
 

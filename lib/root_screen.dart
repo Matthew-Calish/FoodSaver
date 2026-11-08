@@ -33,7 +33,7 @@ class _RootScreenState extends State<RootScreen> {
         actions: [
           IconButton(
             icon: const Icon(Icons.settings, color: Colors.white),
-            onPressed: () => animatedNavigation(context, const SettingsScreen(), () {}),
+            onPressed: () => slideScreenNavigation(context, const SettingsScreen(), () {}),
           ),
         ],
         backgroundColor: Colors.transparent,

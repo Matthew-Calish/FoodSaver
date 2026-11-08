@@ -6,7 +6,7 @@ class FoodItem {
   final String? description;
   final String name;
   final String? imagePath;
-  final DateTime dateAdded;
+  final DateTime addedDate;
   final DateTime expirationDate;
 
   FoodItem({
@@ -14,7 +14,7 @@ class FoodItem {
     this.description,
     required this.name,
     this.imagePath,
-    required this.dateAdded,
+    required this.addedDate,
     required this.expirationDate,
   });
 
@@ -40,7 +40,7 @@ class FoodItem {
 
     if (daysLeft <= 0) return 0.0;
 
-    final added = DateTime(dateAdded.year, dateAdded.month, dateAdded.day);
+    final added = DateTime(addedDate.year, addedDate.month, addedDate.day);
     final expiration = DateTime(expirationDate.year, expirationDate.month, expirationDate.day);
     int totalDays = expiration.difference(added).inDays;
 
@@ -56,7 +56,7 @@ class FoodItem {
         description = result[FoodFields.description],
         name = result[FoodFields.name],
         imagePath = result[FoodFields.imagePath],
-        dateAdded = DateTime.parse(result[FoodFields.dateAdded] as String),
+        addedDate = DateTime.parse(result[FoodFields.dateAdded] as String),
         expirationDate = DateTime.parse(result[FoodFields.dateExpiration] as String);
 
   Map<String, dynamic> toMap() {
@@ -64,7 +64,7 @@ class FoodItem {
       FoodFields.description: description,
       FoodFields.name: name,
       FoodFields.imagePath: imagePath,
-      FoodFields.dateAdded: dateAdded.toIso8601String(),
+      FoodFields.dateAdded: addedDate.toIso8601String(),
       FoodFields.dateExpiration: expirationDate.toIso8601String()
     };
 
