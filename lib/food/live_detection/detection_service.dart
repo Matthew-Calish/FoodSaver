@@ -11,20 +11,19 @@ import 'detection.dart';
 
 /// Uruchamia model detekcji (TFLite) na klatkach z kamery.
 ///
-/// ZAŁOŻENIA (dostosuj, jeśli Twój model jest inny):
+/// ZAŁOŻENIA:
 ///  - model YOLOv8/YOLO11 wyeksportowany do TFLite, wejście float32 [1, H, W, 3] w zakresie 0..1,
 ///  - wyjście [1, 4 + liczba_klas, N] albo [1, N, 4 + liczba_klas] (boxy cx, cy, w, h),
 ///    BEZ wbudowanego NMS (NMS robimy tutaj),
 ///  - klatka jest skalowana (rozciągana) do rozmiaru wejścia modelu, bez letterboxa.
-class DetectorService {
-  // ---- KONFIGURACJA ----
+class DetectionService {
+  // Stałe
   static const String modelAsset = 'assets/model/best_float32.tflite';
   static const String labelsAsset = 'assets/model/labels.txt';
   static const double scoreThreshold = 0.40;
   static const double iouThreshold = 0.50;
   static const int maxDetections = 5;
   static const int threads = 4;
-  // ----------------------
 
   Interpreter? _interpreter;
   IsolateInterpreter? _isolate;
@@ -38,62 +37,64 @@ class DetectorService {
   late List<List<List<double>>> _output;
   late Float32List _inputBuffer;
 
-  bool get isLoaded => _interpreter != null;
+  bool get isModelLoaded => _interpreter != null;
 
-  Future<void> load() async {
-    if (isLoaded) return;
+  /// Załadowanie modelu do pamięci i sprawdzenie jego poprawności.
+  Future<void> loadModel() async {
+    if (isModelLoaded) return;
 
-    final interpreter = await Interpreter.fromAsset(
-      modelAsset,
-      options: InterpreterOptions()..threads = threads,
-    );
-
+    final interpreter = await Interpreter.fromAsset(modelAsset, options: InterpreterOptions()..threads = threads);
     final inTensor = interpreter.getInputTensor(0);
+
+    // Sprawdza wejście modelu
     if (!inTensor.type.toString().toLowerCase().contains('float32')) {
       interpreter.close();
       throw StateError(
-          'Model ma wejście ${inTensor.type}, a ten serwis obsługuje tylko float32. '
-          'Wyeksportuj model bez kwantyzacji int8 albo dopisz obsługę uint8.');
+        'Model ma wejście ${inTensor.type}, a ten serwis obsługuje tylko float32. '
+        'Wyeksportuj model bez kwantyzacji int8 albo dopisz obsługę uint8.',
+      );
     }
+
     final inShape = inTensor.shape; // [1, H, W, 3]
     _inH = inShape[1];
     _inW = inShape[2];
 
     final outShape = interpreter.getOutputTensor(0).shape; // [1, d1, d2]
+
+    //Sprawdza kształt wyjścia modelu
     if (outShape.length != 3) {
       interpreter.close();
       throw StateError('Nieobsługiwany kształt wyjścia modelu: $outShape');
     }
+
     final d1 = outShape[1];
     final d2 = outShape[2];
+
     _channelsFirst = d1 < d2; // [1, 4+nc, N] vs [1, N, 4+nc]
     _numChannels = _channelsFirst ? d1 : d2;
     _numAnchors = _channelsFirst ? d2 : d1;
 
-    _output = List.generate(
-      1,
-      (_) => List.generate(d1, (_) => List<double>.filled(d2, 0.0)),
-    );
+    _output = List.generate(1, (_) => List.generate(d1, (_) => List<double>.filled(d2, 0.0)));
     _inputBuffer = Float32List(_inH * _inW * 3);
 
+    // Przygotowanie labeli
     final raw = await rootBundle.loadString(labelsAsset);
-    _labels = raw
-        .split('\n')
-        .map((l) => l.trim())
-        .where((l) => l.isNotEmpty)
-        .toList();
+    _labels = raw.split('\n').map((l) => l.trim()).where((l) => l.isNotEmpty).toList();
+
+    // Sprawdzenie poprawności labeli
     final nc = _numChannels - 4;
     if (_labels.length != nc) {
-      debugPrint('DetectorService: labels.txt ma ${_labels.length} klas, '
-          'a model $nc. Sprawdź kolejność i liczbę etykiet.');
+      debugPrint(
+        'DetectorService: labels.txt ma ${_labels.length} klas, '
+        'a model $nc. Sprawdź kolejność i liczbę etykiet.',
+      );
     }
 
     _interpreter = interpreter;
     _isolate = await IsolateInterpreter.create(address: interpreter.address);
   }
 
-  /// [sensorOrientation] to controller.description.sensorOrientation.
-  /// Zwraca detekcje ze współrzędnymi znormalizowanymi do obrazu ustawionego pionowo.
+  /// Wykonuje i zwraca detekcje ze współrzędnymi znormalizowanymi do obrazu ustawionego pionowo.
   Future<List<Detection>> detect(CameraImage image, int sensorOrientation) async {
     final isolate = _isolate;
     if (isolate == null) return const [];
@@ -103,13 +104,12 @@ class DetectorService {
 
     final input = _inputBuffer.reshape([1, _inH, _inW, 3]);
     await isolate.run(input, _output);
+
     return _postprocess();
   }
 
-  // ---------------------------------------------------------------------------
-  // Preprocessing: YUV420 (Android) / BGRA8888 (iOS) -> RGB float, z obrotem
-  // i próbkowaniem prosto do rozmiaru wejścia modelu.
-  // ---------------------------------------------------------------------------
+
+  /// Preprocessing: YUV420 (Android) / BGRA8888 (iOS) -> RGB float, z obrotem i próbkowaniem prosto do rozmiaru wejścia modelu.
   void _fillInput(CameraImage img, int sensorOrientation) {
     final rot = ((sensorOrientation % 360) + 360) % 360;
     final sw = img.width;
@@ -184,9 +184,8 @@ class DetectorService {
     }
   }
 
-  // ---------------------------------------------------------------------------
-  // Postprocessing: dekodowanie boxów + NMS (osobno dla każdej klasy)
-  // ---------------------------------------------------------------------------
+
+  /// Postprocessing: dekodowanie boxów + NMS (osobno dla każdej klasy)
   List<Detection> _postprocess() {
     final out = _output[0];
     final nc = _numChannels - 4;
@@ -230,8 +229,7 @@ class DetectorService {
         c.cls,
         c.score,
       );
-    }).toList()
-      ..sort((a, b) => b.score.compareTo(a.score));
+    }).toList()..sort((a, b) => b.score.compareTo(a.score));
 
     final kept = <_Scored>[];
     for (final b in boxes) {
@@ -247,11 +245,13 @@ class DetectorService {
     }
 
     return kept
-        .map((k) => Detection(
-              label: k.cls < _labels.length ? _labels[k.cls] : 'class_${k.cls}',
-              confidence: k.score,
-              boundingBox: k.rect,
-            ))
+        .map(
+          (k) => Detection(
+            label: k.cls < _labels.length ? _labels[k.cls] : 'class_${k.cls}',
+            confidence: k.score,
+            boundingBox: k.rect,
+          ),
+        )
         .toList();
   }
 

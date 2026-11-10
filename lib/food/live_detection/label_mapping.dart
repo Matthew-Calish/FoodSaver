@@ -1,12 +1,11 @@
 /// Mapowanie klas modelu (z labels.txt) na nazwy produktów w aplikacji
 /// (takie, jakie widzi FoodPreset.match / lista podpowiedzi).
 ///
-/// UZUPEŁNIJ pod swój dataset. Jeśli klasa nie jest tu wpisana, używana jest
-/// oryginalna etykieta z modelu.
+/// Jeżeli się okaże, że te dwa systemy będą spójne, to można wywalić to mapowanie
 const Map<String, String> kModelLabelToFoodName = {
-  // 'apple': 'jabłko',
-  // 'banana': 'banan',
-  // 'milk': 'mleko',
+  'apple': 'apple',
+  'banana': 'banana',
+  'milk': 'milk',
 };
 
 String mapLabelToName(String label) => kModelLabelToFoodName[label] ?? label;

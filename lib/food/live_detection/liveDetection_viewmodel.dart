@@ -1,93 +1,111 @@
 import 'dart:async';
 import 'dart:io';
-
 import 'package:camera/camera.dart';
-import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:flutter/widgets.dart';
 import 'package:provider/provider.dart';
-
 import '../add&edit/add&edit_food_screen.dart';
 import '../add&edit/food_adding_session_viewmodel.dart';
 import 'detection.dart';
-import 'detector_service.dart';
+import 'detection_service.dart';
 import '../../common/foodPresets.dart';
 import 'label_mapping.dart';
 
 class LiveDetectionViewModel extends ChangeNotifier with WidgetsBindingObserver {
-  LiveDetectionViewModel(this._detectorService, this._sessionVM);
+  LiveDetectionViewModel(this._detectionService, this._sessionVM);
 
-  final DetectorService _detectorService;
+  final DetectionService _detectionService;
   final FoodAddingSessionViewModel _sessionVM;
 
-  // ---- parametry ----
+  // Stałe
   static const double _minConfidence = 0.60; // próg dla przycisku "Zatwierdź"
-  static const int _framesNeeded = 3; // tyle klatek z rzędu ta sama klasa
-  static const Duration _minInterval = Duration(milliseconds: 80); // ~12 FPS inferencji
-  static const Duration _cooldown = Duration(milliseconds: 1500);
+  static const int _sameDetectionsNeeded = 3; // tyle takich samych detekcji musi byc do uznania za stable
+  static const Duration _detectionInterval = Duration(milliseconds: 80); // ~12 FPS inferencji
+  static const Duration _cooldownAfterConfirmedDetection = Duration(
+    milliseconds: 1500,
+  ); // czas, który musi upłynąć przed rozpoczęciem nowej detekcji
 
-  // ---- stan widoczny dla UI ----
-  CameraController? controller;
+  // Zmienne globalne dla UI
+  CameraController? camController;
   List<Detection> detections = const [];
   Detection? stableDetection;
-  bool isReady = false;
+  bool isCameraViewReady = false;
   String? error;
   String? toast;
 
-  bool get canConfirmDetection => stableDetection != null && !_confirming;
+  bool get canConfirmDetection => stableDetection != null && !_isConfirmingDetection;
   int get confirmedDetectionCount => _sessionVM.count;
 
-  // ---- stan wewnętrzny ----
-  bool _busy = false;
-  bool _confirming = false;
-  bool _initializing = false;
-  bool _disposed = false;
-  DateTime _lastRun = DateTime(0);
+  // Zmienne lokalne
+  bool _isDetecting = false;
+  bool _isConfirmingDetection = false;
+  bool _isCameraInitializing = false;
+  bool _isDisposed = false;
+
+  DateTime _lastFrameTime = DateTime(0);
   DateTime _cooldownUntil = DateTime(0);
+
   String? _candidate;
   int _streak = 0;
   Timer? _toastTimer;
 
+  /// Inicjalizacja obiektu LiveDetectionViewModel
   Future<void> init() async {
+    // Dodanie obserwera stanu aplikacji
     WidgetsBinding.instance.addObserver(this);
+
+    // Uruchomienie kamery
     await _startCamera();
   }
 
   Future<void> retry() => _startCamera();
 
+  void _notify() {
+    if (!_isDisposed) notifyListeners();
+  }
+
+  /// Uruchomienie kamery. Zwraca info o ewentualnym błędzie.
   Future<void> _startCamera() async {
-    if (_initializing || _disposed || controller != null) return;
-    _initializing = true;
+    if (_isCameraInitializing || _isDisposed || camController != null) return;
+
+    // Rozpoczęcie inicjalizacji kamery
+    _isCameraInitializing = true;
     error = null;
     _notify();
 
     try {
-      if (!_detectorService.isLoaded) await _detectorService.load();
+      // Załadowanie modelu
+      if (!_detectionService.isModelLoaded) await _detectionService.loadModel();
 
+      // Pobranie i wybranie kamery
       final cams = await availableCameras();
       if (cams.isEmpty) {
         throw CameraException('no_camera', 'Brak dostępnej kamery.');
       }
       final cam = cams.firstWhere((c) => c.lensDirection == CameraLensDirection.back, orElse: () => cams.first);
 
-      final c = CameraController(
+      // Utworzenie kontrolera i zainicjalizowanie go
+      final camController = CameraController(
         cam,
         ResolutionPreset.medium,
         enableAudio: false,
         imageFormatGroup: Platform.isAndroid ? ImageFormatGroup.yuv420 : ImageFormatGroup.bgra8888,
       );
-      await c.initialize();
-      await c.lockCaptureOrientation(DeviceOrientation.portraitUp);
+      await camController.initialize();
+      await camController.lockCaptureOrientation(DeviceOrientation.portraitUp);
 
-      if (_disposed) {
-        await c.dispose();
+      // Zabezpieczenie przed działaniem kamery w tle gdy użytkownik wyjdzie z apki podczas inicjalizacji kamery
+      if (_isDisposed ||
+          WidgetsBinding.instance.lifecycleState == AppLifecycleState.paused) {
+        await camController.dispose();
         return;
       }
 
-      controller = c;
-      await c.startImageStream(_onFrame);
-      isReady = true;
+      // Przypisanie zainicjalizowanego kontrolera oraz rozpoczęcie przesyłania obrazu
+      this.camController = camController;
+      await camController.startImageStream(_onFrameDetect);
+
+      isCameraViewReady = true;
     } on CameraException catch (e) {
       error = e.code == 'CameraAccessDenied' || e.code == 'CameraAccessDeniedWithoutPrompt'
           ? 'Brak dostępu do kamery. Włącz uprawnienie w ustawieniach telefonu '
@@ -96,30 +114,40 @@ class LiveDetectionViewModel extends ChangeNotifier with WidgetsBindingObserver 
     } catch (e) {
       error = 'Nie udało się uruchomić detekcji: $e';
     } finally {
-      _initializing = false;
+      _isCameraInitializing = false;
       _notify();
     }
   }
 
+  /// Zatrzymanie kamery
   Future<void> _stopCamera() async {
-    final c = controller;
-    if (c == null) return;
-    controller = null;
-    isReady = false;
+    final camController = this.camController;
+
+    // Jeżeli kontrolera nie ma, nie trzeba nic robić
+    if (camController == null) return;
+
+    // Reset
+    this.camController = null;
+    isCameraViewReady = false;
     detections = const [];
     stableDetection = null;
     _candidate = null;
     _streak = 0;
+
     _notify();
 
     try {
-      if (c.value.isStreamingImages) await c.stopImageStream();
+      // Jeżeli przesyłą obraz to zakończ
+      if (camController.value.isStreamingImages) await camController.stopImageStream();
     } catch (_) {}
+
     try {
-      await c.dispose();
+      // Usuń
+      await camController.dispose();
     } catch (_) {}
   }
 
+  /// Funkcja wywołująca się przy zmianie stanu aplikacji. Dzieje się to automatycznie przez dodanie obserwera w [init]
   @override
   void didChangeAppLifecycleState(AppLifecycleState state) {
     if (state == AppLifecycleState.inactive || state == AppLifecycleState.paused) {
@@ -129,36 +157,53 @@ class LiveDetectionViewModel extends ChangeNotifier with WidgetsBindingObserver 
     }
   }
 
-  Future<void> _onFrame(CameraImage img) async {
-    if (_busy || _confirming || _disposed) return;
+  /// Funkcja wywoływana dla każdej klatki.
+  /// Detekcja wykonuje się tylko co [_detectionInterval].
+  Future<void> _onFrameDetect(CameraImage img) async {
+    // Jeżeli coś robi to zwraca
+    if (_isDetecting || _isConfirmingDetection || _isDisposed) return;
+
+    // Jeżeli ostatnia klatka była mniej niż minFrameInterval temu to zwraca
     final now = DateTime.now();
-    if (now.difference(_lastRun) < _minInterval) return;
+    if (now.difference(_lastFrameTime) < _detectionInterval) return;
 
-    final c = controller;
-    if (c == null) return;
+    // Jeżeli z jakiegoś powodu kontroler nie istnieje to zwraca
+    final camCon = camController;
+    if (camCon == null) return;
 
-    _busy = true;
-    _lastRun = now;
+    // Rozpoczęcie logiki
+    _isDetecting = true;
+    _lastFrameTime = now;
+
+    // Przetwarzanie obrazu dla tej klatki
     try {
-      final result = await _detectorService.detect(img, c.description.sensorOrientation);
-      if (_disposed || controller == null) return;
-      detections = result;
-      _updateStability(result);
+      final detectionResults = await _detectionService.detect(img, camCon.description.sensorOrientation);
+
+      if (_isDisposed || camController == null) return;
+
+      // Przekazanie wyników
+      detections = detectionResults;
+      _isAnyDetectionStable(detectionResults);
+
       _notify();
     } catch (e) {
       debugPrint('Detection error: $e');
     } finally {
-      _busy = false;
+      _isDetecting = false;
     }
   }
 
-  void _updateStability(List<Detection> dets) {
+  /// Sprawdza czy któraś z detekcji jest stabilna.
+  void _isAnyDetectionStable(List<Detection> detectionResults) {
     Detection? best;
-    for (final d in dets) {
+
+    // Wybranie najlepszej z detekcji, która spełnia kryterium progu
+    for (final d in detectionResults) {
       if (d.confidence < _minConfidence) continue;
       if (best == null || d.confidence > best.confidence) best = d;
     }
 
+    // Jeżeli żaden nie spełnia kryterium lub jest poniżej cooldownu
     if (best == null || DateTime.now().isBefore(_cooldownUntil)) {
       _candidate = null;
       _streak = 0;
@@ -167,60 +212,81 @@ class LiveDetectionViewModel extends ChangeNotifier with WidgetsBindingObserver 
     }
 
     if (best.label == _candidate) {
+      // Jeżeli to ten sam kandydat to zwiększ jego streak
       _streak++;
     } else {
+      // Ustawienie nowego lepszego kandydata
       _candidate = best.label;
       _streak = 1;
     }
-    stableDetection = _streak >= _framesNeeded ? best : null;
+
+    // Jeżeli streak kandydata jest wystarczający to zatwierdź stableDetection
+    stableDetection = _streak >= _sameDetectionsNeeded ? best : null;
   }
 
-  /// Zatwierdza aktualnie wykryty produkt: robi zdjęcie i dodaje szkic do sesji.
+  /// Zatwierdza aktualnie stabilnie wykryty produkt: robi zdjęcie i dodaje draft do sesji.
   Future<void> confirmDetection() async {
-    final det = stableDetection;
-    if (det == null || _confirming) return;
+    final detection = stableDetection;
 
-    _confirming = true;
+    // Ostatnie sprawdzenie poprawności
+    if (detection == null || _isConfirmingDetection) return;
+
+    // Rozpoczęcie zatwierdzania
+    _isConfirmingDetection = true;
     _notify();
 
     try {
-      final shot = await _takeSnapshot();
+      final picture = await _takePicture();
 
-      final mapped = mapLabelToName(det.label);
+      // Mapowanie labela z modelu na nazwe produktu w aplikacji
+      final mapped = mapLabelToName(detection.label);
+
+      // Przypisanie presetu produktu
       final preset = FoodPreset.match(mapped);
+
+      // Nazwa produktu
       final name = preset?.name ?? mapped;
 
-      _sessionVM.addDetected(name: name, label: det.label, confidence: det.confidence, image: shot);
+      // Dodanie wykrytego produktu do sesji dodawania produktów
+      _sessionVM.addDetected(name: name, label: detection.label, confidence: detection.confidence, image: picture);
 
-      _cooldownUntil = DateTime.now().add(_cooldown);
+      // Reset wyników detekcji
+      _cooldownUntil = DateTime.now().add(_cooldownAfterConfirmedDetection);
       stableDetection = null;
       _candidate = null;
       _streak = 0;
+
       _showToast('Dodano: $name');
     } catch (e) {
       debugPrint('Confirm error: $e');
       _showToast('Nie udało się zrobić zdjęcia, spróbuj ponownie');
     } finally {
-      _confirming = false;
+      _isConfirmingDetection = false;
       _notify();
     }
   }
 
-  Future<File> _takeSnapshot() async {
-    final c = controller!;
-    if (c.value.isStreamingImages) await c.stopImageStream();
+  /// Wstrzymuje stream aby zrobić zdjęcie i je zwrócić. Finalnie wznawia stream.
+  Future<File> _takePicture() async {
+    final camCon = camController!;
+
+    // Zatrzymanie streamu obrazu
+    if (camCon.value.isStreamingImages) await camCon.stopImageStream();
+
+    // Zrobienie zdjęcia
     try {
-      final shot = await c.takePicture();
-      return File(shot.path);
+      final picture = await camCon.takePicture();
+      return File(picture.path);
     } finally {
-      if (!_disposed && controller == c && c.value.isInitialized) {
-        await c.startImageStream(_onFrame);
+      if (!_isDisposed && camController == camCon && camCon.value.isInitialized) {
+        await camCon.startImageStream(_onFrameDetect);
       }
     }
   }
 
   void _showToast(String text) {
     toast = text;
+
     _toastTimer?.cancel();
     _toastTimer = Timer(const Duration(seconds: 2), () {
       toast = null;
@@ -228,13 +294,10 @@ class LiveDetectionViewModel extends ChangeNotifier with WidgetsBindingObserver 
     });
   }
 
-  void _notify() {
-    if (!_disposed) notifyListeners();
-  }
-
+  /// Nawigacja do AddEditFoodScreen. Zwalnia kamerę i jej ViewModel.
   void goToFoodAddingScreen(BuildContext context) {
     final sessionVM = context.read<FoodAddingSessionViewModel>();
-    if (!sessionVM.hasDrafts) sessionVM.addEmptyDraft(); // case gdy nie wykonano żadnej detekcji
+    if (!sessionVM.hasDrafts) sessionVM.addEmptyDraft(); // sztuczne dodanie draftu w przypadku gdy nie było detekcji
 
     // przechodzi do AddEditFoodScreen
     // pushReplacement żeby zwolnić kamerę i jej ViewModel
@@ -243,24 +306,32 @@ class LiveDetectionViewModel extends ChangeNotifier with WidgetsBindingObserver 
 
   @override
   void dispose() {
-    _disposed = true;
+    _isDisposed = true;
     _toastTimer?.cancel();
+
+    // Zdjęcie obserwera stanu
     WidgetsBinding.instance.removeObserver(this);
 
-    final c = controller;
-    controller = null;
-    if (c != null) {
+    // Usunięcie kontrolera
+    final camCon = camController;
+    camController = null;
+
+    if (camCon != null) {
       () async {
         try {
-          if (c.value.isStreamingImages) await c.stopImageStream();
+          // Zakończenie przesyłania obrazów jeżeli trwa
+          if (camCon.value.isStreamingImages) await camCon.stopImageStream();
         } catch (_) {}
+
         try {
-          await c.dispose();
+          // Usuń
+          await camCon.dispose();
         } catch (_) {}
       }();
     }
 
-    _detectorService.dispose();
+    // Usunięcie serwisu
+    _detectionService.dispose();
     super.dispose();
   }
 }

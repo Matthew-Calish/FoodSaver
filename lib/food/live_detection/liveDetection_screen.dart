@@ -6,7 +6,7 @@ import '../../common/widgets.dart';
 import '../add&edit/add&edit_food_screen.dart';
 import '../add&edit/food_adding_session_viewmodel.dart';
 import 'detection.dart';
-import 'detector_service.dart';
+import 'detection_service.dart';
 import '../add&edit/discard_dialog.dart';
 import 'label_mapping.dart';
 import 'liveDetection_viewmodel.dart';
@@ -17,7 +17,7 @@ class FoodLiveDetectionScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return ChangeNotifierProvider(
-      create: (c) => LiveDetectionViewModel(DetectorService(), c.read<FoodAddingSessionViewModel>())..init(),
+      create: (c) => LiveDetectionViewModel(DetectionService(), c.read<FoodAddingSessionViewModel>())..init(),
       child: const _LiveDetectionView(),
     );
   }
@@ -30,9 +30,10 @@ class _LiveDetectionView extends StatelessWidget {
   Widget build(BuildContext context) {
     final liveDetectionVM = context.read<LiveDetectionViewModel>();
 
-    final ready = context.select((LiveDetectionViewModel v) => v.isReady);
+    final ready = context.select((LiveDetectionViewModel v) => v.isCameraViewReady);
     final error = context.select((LiveDetectionViewModel v) => v.error);
     final toast = context.select((LiveDetectionViewModel v) => v.toast);
+
     final canConfirmDetection = context.select((LiveDetectionViewModel v) => v.canConfirmDetection);
     final confirmedCount = context.select((LiveDetectionViewModel v) => v.confirmedDetectionCount);
 
@@ -40,7 +41,7 @@ class _LiveDetectionView extends StatelessWidget {
       canPop: confirmedCount == 0,
       onPopInvokedWithResult: (didPop, _) async {
         if (didPop) return;
-        if (await showDiscardDialog(context) && context.mounted) {
+        if (await discardUnsavedDialog(context) && context.mounted) {
           Navigator.pop(context);
         }
       },
@@ -49,8 +50,8 @@ class _LiveDetectionView extends StatelessWidget {
         body: Stack(
           fit: StackFit.expand,
           children: [
-            if (ready && liveDetectionVM.controller != null)
-              _cameraLayer(liveDetectionVM.controller!)
+            if (ready && liveDetectionVM.camController != null)
+              _cameraLayer(liveDetectionVM.camController!)
             else if (error != null)
               _errorLayer(error, liveDetectionVM)
             else
@@ -78,11 +79,7 @@ class _LiveDetectionView extends StatelessWidget {
 
                         const SizedBox(height: 5),
 
-                        TextButton(
-                          onPressed: () => liveDetectionVM.goToFoodAddingScreen(context),
-                          style: TextButton.styleFrom(foregroundColor: Colors.white),
-                          child: const Text('Dodaj produkty ręcznie'),
-                        ),
+                        _manualFoodAddButton(context, liveDetectionVM)
                       ],
                     ),
                   ),
@@ -114,6 +111,15 @@ class _LiveDetectionView extends StatelessWidget {
     );
   }
 
+  // Przejscie do manualnego dodawania produktów
+  Widget _manualFoodAddButton(BuildContext context, LiveDetectionViewModel liveDetectionVM) {
+    return TextButton(
+      onPressed: () => liveDetectionVM.goToFoodAddingScreen(context),
+      style: TextButton.styleFrom(foregroundColor: Colors.white),
+      child: const Text('Dodaj produkty ręcznie'),
+    );
+  }
+
   // Banner tłumaczący użytkownikowi co ma zrobić na tym ekranie.
   Widget _instructionBanner() => Container(
     margin: const EdgeInsets.all(16),
@@ -126,6 +132,7 @@ class _LiveDetectionView extends StatelessWidget {
     ),
   );
 
+  // Toast z informacją
   Widget _toastPill(String text) => Container(
     padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
     decoration: BoxDecoration(color: Colors.green.shade700, borderRadius: BorderRadius.circular(20)),
@@ -135,6 +142,7 @@ class _LiveDetectionView extends StatelessWidget {
     ),
   );
 
+  // Warstwa dla błędów
   Widget _errorLayer(String message, LiveDetectionViewModel vm) => Center(
     child: Padding(
       padding: const EdgeInsets.all(32),
@@ -160,8 +168,6 @@ class _LiveDetectionView extends StatelessWidget {
   );
 
   /// Ekran musi być zablokowany w pionie. previewSize jest "landscape", stąd zamiana osi.
-  /// Overlay rysujemy w tym samym FittedBox co podgląd, więc ramki mają te same
-  /// współrzędne co obraz (nie trzeba liczyć przesunięć po przycięciu BoxFit.cover).
   Widget _cameraLayer(CameraController c) {
     final size = c.value.previewSize!;
     return SizedBox.expand(
@@ -187,6 +193,7 @@ class _LiveDetectionView extends StatelessWidget {
   }
 }
 
+// Klasa do wyświetlania wyników detekcji na obrazie kamery
 class DetectionPainter extends CustomPainter {
   DetectionPainter(this.detections);
 

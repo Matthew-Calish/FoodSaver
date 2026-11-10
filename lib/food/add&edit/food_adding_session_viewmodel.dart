@@ -22,10 +22,10 @@ class FoodAddingSessionViewModel extends ChangeNotifier {
 
   bool get hasPrevious => _index > 0;
   bool get isLast => _index == _drafts.length - 1;
-  FoodDraft get current => _drafts[_index];
+  FoodDraft get currentDraft => _drafts[_index];
 
-  bool _isEditing = false;
-  bool get isEditing => _isEditing;
+  bool _isEditingMode = false;
+  bool get isEditingMode => _isEditingMode;
 
   bool _isSaving = false;
   bool get isSaving => _isSaving;
@@ -33,25 +33,25 @@ class FoodAddingSessionViewModel extends ChangeNotifier {
   /// Czy jest cokolwiek, co zostałoby utracone przy wyjściu z ekranu.
   bool get hasUnsavedData => _drafts.any((d) => !d.isBlank);
 
-  // Używane przy dodawaniu produktów
+  /// Używane przy dodawaniu produktów
   void startNewSession() {
     _drafts.clear();
 
     _index = 0;
-    _isEditing = false;
+    _isEditingMode = false;
     _isSaving = false;
 
     notifyListeners();
   }
 
-  // Używanie przy edytowaniu produktów
+  /// Używanie przy edytowaniu produktów
   void startExistingFoodEditing(FoodDraft draft) {
     _drafts
       ..clear()
       ..add(draft);
 
     _index = 0;
-    _isEditing = true;
+    _isEditingMode = true;
     _isSaving = false;
 
     notifyListeners();

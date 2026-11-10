@@ -9,30 +9,29 @@ import 'discard_dialog.dart';
 import 'food_draft.dart';
 import '../main/food_viewmodel.dart';
 
-/// Ekran dodawania wielu produktów (po detekcji / ręcznie) albo edycji jednego.
+/// Ekran dodawania produktów po detekcji lub ręcznie albo też edycji już istniejącego.
 /// Dane trzyma AddFoodSessionViewModel; formularz edytuje aktualny FoodDraft.
 class AddEditFoodScreen extends StatelessWidget {
   const AddEditFoodScreen({super.key});
 
   @override
   Widget build(BuildContext context) {
-    final session = context.watch<FoodAddingSessionViewModel>();
-    final draft = session.current;
+    final sessionVM = context.watch<FoodAddingSessionViewModel>();
+    final draft = sessionVM.currentDraft;
+    final isEditingMode = sessionVM.isEditingMode;
 
     return PopScope(
-      canPop: session.isEditing,
+      canPop: isEditingMode,
       onPopInvokedWithResult: (didPop, _) async {
         if (didPop) return;
-        final s = context.read<FoodAddingSessionViewModel>();
-        if (!s.hasUnsavedData || await showDiscardDialog(context)) {
+
+        final vm = context.read<FoodAddingSessionViewModel>();
+        if (!vm.hasUnsavedData || await discardUnsavedDialog(context)) {
           if (context.mounted) Navigator.pop(context);
         }
       },
       child: Scaffold(
-        appBar: secondaryScreenAppBar(
-          context,
-          session.isEditing ? 'Edytuj produkt' : 'Dodaj produkty',
-        ),
+        appBar: secondaryScreenAppBar(context, isEditingMode ? 'Edytuj produkt' : 'Dodaj produkty'),
         body: GestureDetector(
           behavior: HitTestBehavior.opaque,
           onTap: () => FocusManager.instance.primaryFocus?.unfocus(),
@@ -49,15 +48,16 @@ class AddEditFoodScreen extends StatelessWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
-                    if (!session.isEditing) _header(session),
-                    // ValueKey => przy zmianie produktu State formularza tworzy się od nowa
+                    if (!isEditingMode) _header(sessionVM),
+
                     _FoodDraftForm(key: ValueKey(draft.uid), draft: draft),
+
                     const SizedBox(height: 24),
-                    if (!session.isEditing) ...[
-                      _navRow(session),
-                      const SizedBox(height: 16),
-                    ],
-                    _saveAllButton(context, session),
+
+                    if (!isEditingMode) ...[_navRow(sessionVM), const SizedBox(height: 16)],
+
+                    _saveAllButton(context, sessionVM),
+
                     const SizedBox(height: 20),
                   ],
                 ),
@@ -69,26 +69,28 @@ class AddEditFoodScreen extends StatelessWidget {
     );
   }
 
-  Widget _header(FoodAddingSessionViewModel s) => Padding(
-        padding: const EdgeInsets.only(bottom: 12),
-        child: Row(
-          children: [
-            Text(
-              'Produkt ${s.index + 1} z ${s.count}',
-              style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w700),
-            ),
-            const Spacer(),
-            if (s.count > 1)
-              IconButton(
-                tooltip: 'Usuń ten produkt',
-                icon: const Icon(Icons.delete_outline),
-                onPressed: s.removeCurrent,
-              ),
-          ],
+  /// Nagłówek z liczbą dodanych produktów.
+  Widget _header(FoodAddingSessionViewModel sessionVM) => Padding(
+    padding: const EdgeInsets.only(bottom: 12),
+    child: Row(
+      children: [
+        Text(
+          'Produkt ${sessionVM.index + 1} z ${sessionVM.count}',
+          style: const TextStyle(fontSize: 18, fontWeight: FontWeight.w700),
         ),
-      );
+        const Spacer(),
+        if (sessionVM.count > 1)
+          IconButton(
+            tooltip: 'Usuń ten produkt',
+            icon: const Icon(Icons.delete_outline),
+            onPressed: sessionVM.removeCurrent,
+          ),
+      ],
+    ),
+  );
 
-  Widget _navRow(FoodAddingSessionViewModel s) {
+  /// Nawigacja pomiędzy draftami
+  Widget _navRow(FoodAddingSessionViewModel sessionVM) {
     final style = OutlinedButton.styleFrom(
       padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 14),
       shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(30)),
@@ -98,10 +100,10 @@ class AddEditFoodScreen extends StatelessWidget {
         Expanded(
           child: OutlinedButton.icon(
             style: style,
-            onPressed: s.hasPrevious
+            onPressed: sessionVM.hasPrevious
                 ? () {
                     FocusManager.instance.primaryFocus?.unfocus();
-                    s.goPrevious();
+                    sessionVM.goPrevious();
                   }
                 : null,
             icon: const Icon(Icons.arrow_back, size: 18),
@@ -114,9 +116,9 @@ class AddEditFoodScreen extends StatelessWidget {
             style: style,
             onPressed: () {
               FocusManager.instance.primaryFocus?.unfocus();
-              s.goNext(); // na ostatnim tworzy nowy pusty produkt
+              sessionVM.goNext();
             },
-            icon: Icon(s.isLast ? Icons.add : Icons.arrow_forward, size: 18),
+            icon: Icon(sessionVM.isLast ? Icons.add : Icons.arrow_forward, size: 18),
             label: const Text('Następny produkt', textAlign: TextAlign.center),
           ),
         ),
@@ -124,14 +126,15 @@ class AddEditFoodScreen extends StatelessWidget {
     );
   }
 
-  Widget _saveAllButton(BuildContext context, FoodAddingSessionViewModel s) {
+  /// Przycisk do zapisywania wszystkich draftów
+  Widget _saveAllButton(BuildContext context, FoodAddingSessionViewModel sessionVM) {
     return foodSaverGradientContainer(
       borderRadius: 30,
       child: FilledButton.icon(
-        onPressed: s.isSaving ? null : () => _saveAll(context),
+        onPressed: sessionVM.isSaving ? null : () => _saveAll(context),
         icon: const Icon(Icons.save),
         label: Text(
-          s.count > 1 ? 'Zapisz wszystkie (${s.count})' : 'Zapisz',
+          sessionVM.count > 1 ? 'Zapisz wszystkie (${sessionVM.count})' : 'Zapisz',
           style: const TextStyle(fontSize: 16),
         ),
         style: FilledButton.styleFrom(
@@ -155,13 +158,15 @@ class AddEditFoodScreen extends StatelessWidget {
 
     final bad = session.validateForSave();
     if (bad != null) {
-      messenger.showSnackBar(SnackBar(
-        content: Text(
-          session.count > 1
-              ? 'Uzupełnij dane produktu ${bad + 1} (nazwa i termin ważności)'
-              : 'Uzupełnij nazwę i termin ważności',
+      messenger.showSnackBar(
+        SnackBar(
+          content: Text(
+            session.count > 1
+                ? 'Uzupełnij dane produktu ${bad + 1} (nazwa i termin ważności)'
+                : 'Uzupełnij nazwę i termin ważności',
+          ),
         ),
-      ));
+      );
       return;
     }
 
@@ -174,11 +179,9 @@ class AddEditFoodScreen extends StatelessWidget {
       return;
     }
 
-    messenger.showSnackBar(SnackBar(
-      content: Text(session.count == 1
-          ? 'Zapisano produkt!'
-          : 'Zapisano produkty: ${session.count}'),
-    ));
+    messenger.showSnackBar(
+      SnackBar(content: Text(session.count == 1 ? 'Zapisano produkt!' : 'Zapisano produkty: ${session.count}')),
+    );
     navigator.pop();
   }
 }
@@ -201,14 +204,12 @@ class _FoodDraftFormState extends State<_FoodDraftForm> {
 
   FoodDraft get draft => widget.draft;
 
-  static String _capitalize(String s) =>
-      s.isEmpty ? s : s[0].toUpperCase() + s.substring(1);
+  static String _capitalize(String s) => s.isEmpty ? s : s[0].toUpperCase() + s.substring(1);
 
   @override
   void initState() {
     super.initState();
-    _nameController = TextEditingController(text: _capitalize(draft.name))
-      ..addListener(_onNameChanged);
+    _nameController = TextEditingController(text: _capitalize(draft.name))..addListener(_onNameChanged);
     _descriptionController = TextEditingController(text: draft.description)
       ..addListener(() => draft.description = _descriptionController.text);
   }
@@ -226,8 +227,7 @@ class _FoodDraftFormState extends State<_FoodDraftForm> {
     final viewModel = context.read<FoodViewModel>();
 
     return Form(
-      autovalidateMode:
-          draft.showErrors ? AutovalidateMode.always : AutovalidateMode.disabled,
+      autovalidateMode: draft.showErrors ? AutovalidateMode.always : AutovalidateMode.disabled,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
@@ -238,10 +238,7 @@ class _FoodDraftFormState extends State<_FoodDraftForm> {
           TextFormField(
             controller: _descriptionController,
             maxLines: 3,
-            decoration: const InputDecoration(
-              labelText: 'Opis (opcjonalnie)',
-              prefixIcon: Icon(Icons.notes),
-            ),
+            decoration: const InputDecoration(labelText: 'Opis (opcjonalnie)', prefixIcon: Icon(Icons.notes)),
           ),
           const SizedBox(height: 24),
           _dateSelectorsRow(),
@@ -261,27 +258,18 @@ class _FoodDraftFormState extends State<_FoodDraftForm> {
           controller: controller,
           focusNode: focusNode,
           validator: (v) => (v ?? '').trim().isEmpty ? 'Wpisz nazwę produktu' : null,
-          decoration: const InputDecoration(
-            labelText: 'Nazwa produktu',
-            prefixIcon: Icon(Icons.fastfood_outlined),
-          ),
+          decoration: const InputDecoration(labelText: 'Nazwa produktu', prefixIcon: Icon(Icons.fastfood_outlined)),
           onEditingComplete: () => FocusManager.instance.primaryFocus?.unfocus(),
         );
       },
-      itemBuilder: (context, suggestion) => ListTile(
-        dense: true,
-        title: Text(_capitalize(suggestion), style: const TextStyle(fontSize: 16)),
-      ),
+      itemBuilder: (context, suggestion) =>
+          ListTile(dense: true, title: Text(_capitalize(suggestion), style: const TextStyle(fontSize: 16))),
       emptyBuilder: (context) => const Padding(
         padding: EdgeInsets.all(16.0),
         child: Text(
           'Brak wyników',
           textAlign: TextAlign.center,
-          style: TextStyle(
-            color: Colors.grey,
-            fontSize: 16,
-            fontWeight: FontWeight.w600,
-          ),
+          style: TextStyle(color: Colors.grey, fontSize: 16, fontWeight: FontWeight.w600),
         ),
       ),
       suggestionsCallback: (pattern) => viewModel.availableFoodPresets
@@ -349,11 +337,7 @@ class _FoodDraftFormState extends State<_FoodDraftForm> {
           children: [
             Text(
               label,
-              style: TextStyle(
-                fontSize: 12,
-                color: Colors.grey[700],
-                fontWeight: FontWeight.w600,
-              ),
+              style: TextStyle(fontSize: 12, color: Colors.grey[700], fontWeight: FontWeight.w600),
             ),
             const SizedBox(height: 4),
             Row(
@@ -376,9 +360,7 @@ class _FoodDraftFormState extends State<_FoodDraftForm> {
 
   Future<void> _selectDate(bool isExpiration) async {
     final now = DateTime.now();
-    final initial = isExpiration
-        ? (draft.expirationDate ?? now.add(const Duration(days: 3)))
-        : draft.addedDate;
+    final initial = isExpiration ? (draft.expirationDate ?? now.add(const Duration(days: 3))) : draft.addedDate;
 
     // initialDate nie może być przed firstDate (przy edycji przeterminowanego
     // produktu poprzednia wersja rzucała tu assertion).
@@ -419,11 +401,9 @@ class _FoodDraftFormState extends State<_FoodDraftForm> {
     final state = (hasImage: file != null, hasCategory: categoryPath != null);
 
     Widget editOverlay() => Container(
-          color: Colors.black.withOpacity(0.2),
-          child: const Center(
-            child: Icon(Icons.edit, color: Colors.white70, size: 40),
-          ),
-        );
+      color: Colors.black.withOpacity(0.2),
+      child: const Center(child: Icon(Icons.edit, color: Colors.white70, size: 40)),
+    );
 
     return GestureDetector(
       onTap: _pickImage,
@@ -438,40 +418,35 @@ class _FoodDraftFormState extends State<_FoodDraftForm> {
           borderRadius: BorderRadius.circular(15),
           child: switch (state) {
             (hasImage: true, hasCategory: _) => Stack(
-                fit: StackFit.expand,
-                children: [
-                  Image.file(
-                    file!,
-                    fit: BoxFit.cover,
-                    errorBuilder: (_, __, ___) => const Center(
-                      child: Icon(Icons.broken_image_outlined,
-                          size: 48, color: Colors.grey),
-                    ),
-                  ),
-                  editOverlay(),
-                ],
-              ),
+              fit: StackFit.expand,
+              children: [
+                Image.file(
+                  file!,
+                  fit: BoxFit.cover,
+                  errorBuilder: (_, __, ___) =>
+                      const Center(child: Icon(Icons.broken_image_outlined, size: 48, color: Colors.grey)),
+                ),
+                editOverlay(),
+              ],
+            ),
             (hasImage: false, hasCategory: true) => Stack(
-                fit: StackFit.expand,
-                children: [
-                  Image.asset(categoryPath!, fit: BoxFit.cover),
-                  editOverlay(),
-                ],
-              ),
+              fit: StackFit.expand,
+              children: [
+                Image.asset(categoryPath!, fit: BoxFit.cover),
+                editOverlay(),
+              ],
+            ),
             _ => const Column(
-                mainAxisAlignment: MainAxisAlignment.center,
-                children: [
-                  Icon(Icons.camera_alt_outlined, size: 48, color: Colors.grey),
-                  SizedBox(height: 8),
-                  Text(
-                    'Zrób zdjęcie produktu',
-                    style: TextStyle(
-                      color: Colors.grey,
-                      fontWeight: FontWeight.w700,
-                    ),
-                  ),
-                ],
-              ),
+              mainAxisAlignment: MainAxisAlignment.center,
+              children: [
+                Icon(Icons.camera_alt_outlined, size: 48, color: Colors.grey),
+                SizedBox(height: 8),
+                Text(
+                  'Zrób zdjęcie produktu',
+                  style: TextStyle(color: Colors.grey, fontWeight: FontWeight.w700),
+                ),
+              ],
+            ),
           },
         ),
       ),

@@ -1,8 +1,6 @@
 import 'dart:ui';
 
-/// Jedna detekcja z modelu.
-/// [boundingBox] jest znormalizowany (0..1) w układzie obrazu ustawionego PIONOWO.
-
+/// Obiekt detekcji z modelu.
 class Detection {
   const Detection({
     required this.label,
