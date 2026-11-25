@@ -17,11 +17,14 @@ class LiveDetectionViewModel extends ChangeNotifier with WidgetsBindingObserver 
   final FoodAddingSessionViewModel _sessionVM;
 
   // Stałe
-  static const double _minConfidence = 0.60; // próg dla przycisku "Zatwierdź"
-  static const int _sameDetectionsNeeded = 3; // tyle takich samych detekcji musi byc do uznania za stable
+  static const double _minConfidence = 0.45; // próg dla przycisku "Zatwierdź" (zbliżony do progu rysowania ramki)
+  static const int _sameDetectionsNeeded = 2; // 2 kolejne klatki wystarczą do uznania detekcji za stabilną
   static const Duration _detectionInterval = Duration(milliseconds: 80); // ~12 FPS inferencji
+  static const Duration _stableHoldDuration = Duration(
+    milliseconds: 1200,
+  ); // podtrzymuje aktywny przycisk przy chwilowym drgnięciu dłoni podczas klikania
   static const Duration _cooldownAfterConfirmedDetection = Duration(
-    milliseconds: 1500,
+    milliseconds: 800,
   ); // czas, który musi upłynąć przed rozpoczęciem nowej detekcji
 
   // Zmienne globalne dla UI
@@ -43,6 +46,7 @@ class LiveDetectionViewModel extends ChangeNotifier with WidgetsBindingObserver 
 
   DateTime _lastFrameTime = DateTime(0);
   DateTime _cooldownUntil = DateTime(0);
+  DateTime _stableHoldUntil = DateTime(0);
 
   String? _candidate;
   int _streak = 0;
@@ -86,12 +90,19 @@ class LiveDetectionViewModel extends ChangeNotifier with WidgetsBindingObserver 
       // Utworzenie kontrolera i zainicjalizowanie go
       final camController = CameraController(
         cam,
-        ResolutionPreset.medium,
+        ResolutionPreset.high,
         enableAudio: false,
         imageFormatGroup: Platform.isAndroid ? ImageFormatGroup.yuv420 : ImageFormatGroup.bgra8888,
       );
       await camController.initialize();
       await camController.lockCaptureOrientation(DeviceOrientation.portraitUp);
+
+      // Upewnienie się, że kamera startuje bez przybliżenia cyfrowego (1.0x lub mniej jeśli dostępny szerszy kąt)
+      try {
+        final minZoom = await camController.getMinZoomLevel();
+        final maxZoom = await camController.getMaxZoomLevel();
+        await camController.setZoomLevel(1.0.clamp(minZoom, maxZoom));
+      } catch (_) {}
 
       // Zabezpieczenie przed działaniem kamery w tle gdy użytkownik wyjdzie z apki podczas inicjalizacji kamery
       if (_isDisposed ||
@@ -130,6 +141,7 @@ class LiveDetectionViewModel extends ChangeNotifier with WidgetsBindingObserver 
     isCameraViewReady = false;
     detections = const [];
     stableDetection = null;
+    _stableHoldUntil = DateTime(0);
     _candidate = null;
     _streak = 0;
 
@@ -194,6 +206,14 @@ class LiveDetectionViewModel extends ChangeNotifier with WidgetsBindingObserver 
 
   /// Sprawdza czy któraś z detekcji jest stabilna.
   void _isAnyDetectionStable(List<Detection> detectionResults) {
+    final now = DateTime.now();
+    if (now.isBefore(_cooldownUntil)) {
+      _candidate = null;
+      _streak = 0;
+      stableDetection = null;
+      return;
+    }
+
     Detection? best;
 
     // Wybranie najlepszej z detekcji, która spełnia kryterium progu
@@ -202,25 +222,31 @@ class LiveDetectionViewModel extends ChangeNotifier with WidgetsBindingObserver 
       if (best == null || d.confidence > best.confidence) best = d;
     }
 
-    // Jeżeli żaden nie spełnia kryterium lub jest poniżej cooldownu
-    if (best == null || DateTime.now().isBefore(_cooldownUntil)) {
+    // Przy chwilowym braku detekcji podtrzymaj ostatni stabilny wynik przez krótki czas,
+    // żeby przycisk nie gasł w momencie sięgania kciukiem.
+    if (best == null) {
       _candidate = null;
       _streak = 0;
-      stableDetection = null;
+      if (stableDetection != null && now.isAfter(_stableHoldUntil)) {
+        stableDetection = null;
+      }
       return;
     }
 
     if (best.label == _candidate) {
-      // Jeżeli to ten sam kandydat to zwiększ jego streak
       _streak++;
     } else {
-      // Ustawienie nowego lepszego kandydata
       _candidate = best.label;
       _streak = 1;
     }
 
-    // Jeżeli streak kandydata jest wystarczający to zatwierdź stableDetection
-    stableDetection = _streak >= _sameDetectionsNeeded ? best : null;
+    if (_streak >= _sameDetectionsNeeded ||
+        (stableDetection != null && stableDetection!.label == best.label)) {
+      stableDetection = best;
+      _stableHoldUntil = now.add(_stableHoldDuration);
+    } else if (stableDetection != null && now.isAfter(_stableHoldUntil)) {
+      stableDetection = null;
+    }
   }
 
   /// Zatwierdza aktualnie stabilnie wykryty produkt: robi zdjęcie i dodaje draft do sesji.
@@ -245,6 +271,7 @@ class LiveDetectionViewModel extends ChangeNotifier with WidgetsBindingObserver 
 
       // Reset wyników detekcji
       _cooldownUntil = DateTime.now().add(_cooldownAfterConfirmedDetection);
+      _stableHoldUntil = DateTime(0);
       stableDetection = null;
       _candidate = null;
       _streak = 0;

@@ -171,21 +171,23 @@ class _LiveDetectionView extends StatelessWidget {
   Widget _cameraLayer(CameraController c) {
     final size = c.value.previewSize!;
     return SizedBox.expand(
-      child: FittedBox(
-        fit: BoxFit.cover,
-        child: SizedBox(
-          width: size.height,
-          height: size.width,
-          child: Stack(
-            children: [
-              Positioned.fill(child: CameraPreview(c)),
-              Positioned.fill(
-                child: Selector<LiveDetectionViewModel, List<Detection>>(
-                  selector: (_, v) => v.detections,
-                  builder: (_, dets, __) => CustomPaint(painter: DetectionPainter(dets)),
+      child: Center(
+        child: FittedBox(
+          fit: BoxFit.contain,
+          child: SizedBox(
+            width: size.height,
+            height: size.width,
+            child: Stack(
+              children: [
+                Positioned.fill(child: CameraPreview(c)),
+                Positioned.fill(
+                  child: Selector<LiveDetectionViewModel, List<Detection>>(
+                    selector: (_, v) => v.detections,
+                    builder: (_, dets, __) => CustomPaint(painter: DetectionPainter(dets)),
+                  ),
                 ),
-              ),
-            ],
+              ],
+            ),
           ),
         ),
       ),

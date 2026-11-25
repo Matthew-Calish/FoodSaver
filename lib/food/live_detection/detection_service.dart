@@ -17,6 +17,7 @@ import 'detection.dart';
 ///  - model YOLOv8/YOLO11 wyeksportowany do TFLite, wejście float32 [1, H, W, 3] w zakresie 0..1,
 ///  - wyjście [1, 4 + liczba_klas, N] albo [1, N, 4 + liczba_klas] (boxy cx, cy, w, h),
 ///    BEZ wbudowanego NMS (NMS robimy tutaj),
+///  - klatka jest skalowana z zachowaniem proporcji (letterbox z szarym tłem 114/255, tak jak podczas treningu YOLO),
 ///  - cały cykl życia Interpretera (utworzenie, invoke, close) odbywa się w jednym wątku izolatu,
 ///    bez współdzielenia surowych wskaźników C++ pomiędzy izolatami.
 class DetectionService {
@@ -313,7 +314,7 @@ class _WorkerEngine {
   final Float32List _inputBuffer;
 
   List<_RawDetection> runFrame(_DetectMsg msg) {
-    _fillInput(msg);
+    final lb = _fillInput(msg);
 
     _interpreter.getInputTensor(0).data = _inputBuffer.buffer.asUint8List();
     _interpreter.invoke();
@@ -324,15 +325,27 @@ class _WorkerEngine {
         ? outBytes.buffer.asFloat32List(outBytes.offsetInBytes, totalFloats)
         : Uint8List.fromList(outBytes).buffer.asFloat32List(0, totalFloats);
 
-    return _postprocess(outFloats);
+    return _postprocess(outFloats, lb);
   }
 
-  /// Preprocessing: YUV420 (Android) / BGRA8888 (iOS) -> RGB float, z obrotem i próbkowaniem prosto do rozmiaru wejścia modelu.
-  void _fillInput(_DetectMsg msg) {
+  /// Preprocessing: YUV420 (Android) / BGRA8888 (iOS) -> RGB float z letterboxem (114/255) zachowującym proporcje.
+  _Letterbox _fillInput(_DetectMsg msg) {
     final rot = ((msg.sensorOrientation % 360) + 360) % 360;
     final sw = msg.width;
     final sh = msg.height;
+    final swapped = rot == 90 || rot == 270;
+    final upW = swapped ? sh : sw;
+    final upH = swapped ? sw : sh;
+
+    final scale = math.min(_inW / upW, _inH / upH);
+    final newW = math.max(1, (upW * scale).round());
+    final newH = math.max(1, (upH * scale).round());
+    final padX = (_inW - newW) ~/ 2;
+    final padY = (_inH - newH) ~/ 2;
+
     final buf = _inputBuffer;
+    // Domyślny kolor letterboxa w Ultralytics YOLO: 114 / 255
+    buf.fillRange(0, buf.length, 114.0 / 255.0);
 
     final isYuv = msg.isYuv;
     final yBytes = msg.yPlane.materialize().asUint8List();
@@ -342,66 +355,83 @@ class _WorkerEngine {
     final uvRowStride = msg.uvRowStride;
     final uvPixStride = msg.uvPixStride;
 
-    double clamp255(double x) => x < 0 ? 0 : (x > 255 ? 255 : x);
+    // Tablice LUT dla współrzędnych w buforze sensora (brak operacji zmiennoprzecinkowych w pętli wewnętrznej)
+    final uCoord = Int32List(newW);
+    final vCoord = Int32List(newH);
 
-    var o = 0;
-    for (var oy = 0; oy < _inH; oy++) {
-      final v = (oy + 0.5) / _inH;
-      for (var ox = 0; ox < _inW; ox++) {
-        final u = (ox + 0.5) / _inW;
+    for (var ox = 0; ox < newW; ox++) {
+      final u = (ox + 0.5) / newW;
+      final f = (rot == 90 || rot == 180) ? (1.0 - u) : u;
+      final limit = swapped ? sh : sw;
+      var c = (f * limit).floor();
+      if (c < 0) c = 0;
+      if (c >= limit) c = limit - 1;
+      uCoord[ox] = c;
+    }
 
-        double fx;
-        double fy;
-        switch (rot) {
-          case 90:
-            fx = v;
-            fy = 1 - u;
-            break;
-          case 180:
-            fx = 1 - u;
-            fy = 1 - v;
-            break;
-          case 270:
-            fx = 1 - v;
-            fy = u;
-            break;
-          default:
-            fx = u;
-            fy = v;
-        }
+    for (var oy = 0; oy < newH; oy++) {
+      final v = (oy + 0.5) / newH;
+      final f = (rot == 180 || rot == 270) ? (1.0 - v) : v;
+      final limit = swapped ? sw : sh;
+      var c = (f * limit).floor();
+      if (c < 0) c = 0;
+      if (c >= limit) c = limit - 1;
+      vCoord[oy] = c;
+    }
 
-        var sx = (fx * sw).floor();
-        var sy = (fy * sh).floor();
-        if (sx < 0) sx = 0;
-        if (sy < 0) sy = 0;
-        if (sx >= sw) sx = sw - 1;
-        if (sy >= sh) sy = sh - 1;
+    const inv255 = 1.0 / 255.0;
 
-        double r, g, b;
+    for (var oy = 0; oy < newH; oy++) {
+      final vc = vCoord[oy];
+      var o = ((padY + oy) * _inW + padX) * 3;
+
+      for (var ox = 0; ox < newW; ox++) {
+        final uc = uCoord[ox];
+        final sx = swapped ? vc : uc;
+        final sy = swapped ? uc : vc;
+
+        int r, g, b;
         if (isYuv) {
-          final y = yBytes[sy * yStride + sx].toDouble();
+          final y = yBytes[sy * yStride + sx];
           final uvIndex = (sy >> 1) * uvRowStride + (sx >> 1) * uvPixStride;
-          final uu = uBytes[uvIndex].toDouble() - 128;
-          final vv = vBytes[uvIndex].toDouble() - 128;
-          r = clamp255(y + 1.402 * vv);
-          g = clamp255(y - 0.344136 * uu - 0.714136 * vv);
-          b = clamp255(y + 1.772 * uu);
+          final uu = uBytes[uvIndex] - 128;
+          final vv = vBytes[uvIndex] - 128;
+          r = y + ((1436 * vv) >> 10);
+          g = y - ((352 * uu + 731 * vv) >> 10);
+          b = y + ((1815 * uu) >> 10);
+          if (r < 0) {
+            r = 0;
+          } else if (r > 255) {
+            r = 255;
+          }
+          if (g < 0) {
+            g = 0;
+          } else if (g > 255) {
+            g = 255;
+          }
+          if (b < 0) {
+            b = 0;
+          } else if (b > 255) {
+            b = 255;
+          }
         } else {
           final idx = sy * yStride + sx * 4; // BGRA
-          b = yBytes[idx].toDouble();
-          g = yBytes[idx + 1].toDouble();
-          r = yBytes[idx + 2].toDouble();
+          b = yBytes[idx];
+          g = yBytes[idx + 1];
+          r = yBytes[idx + 2];
         }
 
-        buf[o++] = r / 255.0;
-        buf[o++] = g / 255.0;
-        buf[o++] = b / 255.0;
+        buf[o++] = r * inv255;
+        buf[o++] = g * inv255;
+        buf[o++] = b * inv255;
       }
     }
+
+    return _Letterbox(padX: padX, padY: padY, newW: newW, newH: newH);
   }
 
-  /// Postprocessing: dekodowanie boxów + NMS (osobno dla każdej klasy)
-  List<_RawDetection> _postprocess(Float32List out) {
+  /// Postprocessing: dekodowanie boxów (z odwróceniem letterboxa) + NMS (osobno dla każdej klasy)
+  List<_RawDetection> _postprocess(Float32List out, _Letterbox lb) {
     final nc = _numChannels - 4;
     final cands = <_Candidate>[];
     double maxCoord = 0;
@@ -426,17 +456,22 @@ class _WorkerEngine {
     }
 
     final pixelBoxes = maxCoord > 1.5;
-    final kx = pixelBoxes ? 1.0 / _inW : 1.0;
-    final ky = pixelBoxes ? 1.0 / _inH : 1.0;
+    final toModelPxX = pixelBoxes ? 1.0 : _inW.toDouble();
+    final toModelPxY = pixelBoxes ? 1.0 : _inH.toDouble();
 
     double norm(double v) => v < 0 ? 0 : (v > 1 ? 1 : v);
 
     final boxes = cands.map((c) {
+      final x1Px = (c.cx - c.w / 2) * toModelPxX;
+      final y1Px = (c.cy - c.h / 2) * toModelPxY;
+      final x2Px = (c.cx + c.w / 2) * toModelPxX;
+      final y2Px = (c.cy + c.h / 2) * toModelPxY;
+
       return _Scored(
-        norm((c.cx - c.w / 2) * kx),
-        norm((c.cy - c.h / 2) * ky),
-        norm((c.cx + c.w / 2) * kx),
-        norm((c.cy + c.h / 2) * ky),
+        norm((x1Px - lb.padX) / lb.newW),
+        norm((y1Px - lb.padY) / lb.newH),
+        norm((x2Px - lb.padX) / lb.newW),
+        norm((y2Px - lb.padY) / lb.newH),
         c.cls,
         c.score,
       );
@@ -485,6 +520,20 @@ class _WorkerEngine {
   void close() {
     _interpreter.close();
   }
+}
+
+class _Letterbox {
+  const _Letterbox({
+    required this.padX,
+    required this.padY,
+    required this.newW,
+    required this.newH,
+  });
+
+  final int padX;
+  final int padY;
+  final int newW;
+  final int newH;
 }
 
 class _Candidate {
