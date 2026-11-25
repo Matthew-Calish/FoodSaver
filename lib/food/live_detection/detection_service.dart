@@ -1,3 +1,5 @@
+import 'dart:async';
+import 'dart:isolate';
 import 'dart:math' as math;
 import 'dart:typed_data';
 import 'dart:ui';
@@ -9,13 +11,14 @@ import 'package:tflite_flutter/tflite_flutter.dart';
 
 import 'detection.dart';
 
-/// Uruchamia model detekcji (TFLite) na klatkach z kamery.
+/// Uruchamia model detekcji (TFLite / LiteRT) na klatkach z kamery w dedykowanym izolacie.
 ///
 /// ZAŁOŻENIA:
 ///  - model YOLOv8/YOLO11 wyeksportowany do TFLite, wejście float32 [1, H, W, 3] w zakresie 0..1,
 ///  - wyjście [1, 4 + liczba_klas, N] albo [1, N, 4 + liczba_klas] (boxy cx, cy, w, h),
 ///    BEZ wbudowanego NMS (NMS robimy tutaj),
-///  - klatka jest skalowana (rozciągana) do rozmiaru wejścia modelu, bez letterboxa.
+///  - cały cykl życia Interpretera (utworzenie, invoke, close) odbywa się w jednym wątku izolatu,
+///    bez współdzielenia surowych wskaźników C++ pomiędzy izolatami.
 class DetectionService {
   // Stałe
   static const String modelAsset = 'assets/model/best_float32.tflite';
@@ -25,28 +28,234 @@ class DetectionService {
   static const int maxDetections = 5;
   static const int threads = 4;
 
-  Interpreter? _interpreter;
-  IsolateInterpreter? _isolate;
-  List<String> _labels = const [];
+  SendPort? _workerPort;
+  Future<void>? _loadingFuture;
+  bool _isDisposed = false;
 
-  late int _inH;
-  late int _inW;
-  late bool _channelsFirst;
-  late int _numAnchors;
-  late int _numChannels;
-  late List<List<List<double>>> _output;
-  late Float32List _inputBuffer;
+  bool get isModelLoaded => _workerPort != null && !_isDisposed;
 
-  bool get isModelLoaded => _interpreter != null;
+  /// Załadowanie modelu w dedykowanym izolacie roboczym i sprawdzenie jego poprawności.
+  Future<void> loadModel() {
+    if (isModelLoaded || _isDisposed) return Future.value();
+    return _loadingFuture ??= _loadModelInternal();
+  }
 
-  /// Załadowanie modelu do pamięci i sprawdzenie jego poprawności.
-  Future<void> loadModel() async {
-    if (isModelLoaded) return;
+  Future<void> _loadModelInternal() async {
+    try {
+      final rawModel = await rootBundle.load(modelAsset);
+      final modelBytes = rawModel.buffer.asUint8List(
+        rawModel.offsetInBytes,
+        rawModel.lengthInBytes,
+      );
 
-    final interpreter = await Interpreter.fromAsset(modelAsset, options: InterpreterOptions()..threads = threads);
+      final rawLabels = await rootBundle.loadString(labelsAsset);
+      final labels = rawLabels
+          .split('\n')
+          .map((l) => l.trim())
+          .where((l) => l.isNotEmpty)
+          .toList(growable: false);
+
+      if (_isDisposed) return;
+
+      final handshake = ReceivePort();
+      await Isolate.spawn(
+        _workerMain,
+        _InitMsg(
+          handshakePort: handshake.sendPort,
+          modelData: TransferableTypedData.fromList([modelBytes]),
+          labels: labels,
+        ),
+        debugName: 'DetectionWorkerIsolate',
+      );
+
+      final response = await handshake.first;
+      handshake.close();
+
+      if (response is _InitError) {
+        throw StateError(response.message);
+      }
+
+      final port = response as SendPort;
+      if (_isDisposed) {
+        port.send(const _CloseMsg());
+        return;
+      }
+
+      _workerPort = port;
+    } finally {
+      _loadingFuture = null;
+    }
+  }
+
+  /// Wykonuje i zwraca detekcje ze współrzędnymi znormalizowanymi do obrazu ustawionego pionowo.
+  Future<List<Detection>> detect(CameraImage image, int sensorOrientation) async {
+    final port = _workerPort;
+    if (port == null || _isDisposed) return const [];
+
+    final planes = image.planes;
+    if (planes.isEmpty) return const [];
+
+    final isYuv = planes.length >= 3;
+    final reply = ReceivePort();
+
+    try {
+      port.send(
+        _DetectMsg(
+          replyPort: reply.sendPort,
+          width: image.width,
+          height: image.height,
+          sensorOrientation: sensorOrientation,
+          isYuv: isYuv,
+          yPlane: TransferableTypedData.fromList([planes[0].bytes]),
+          yStride: planes[0].bytesPerRow,
+          uPlane: isYuv ? TransferableTypedData.fromList([planes[1].bytes]) : null,
+          vPlane: isYuv ? TransferableTypedData.fromList([planes[2].bytes]) : null,
+          uvRowStride: isYuv ? planes[1].bytesPerRow : 0,
+          uvPixStride: isYuv ? (planes[1].bytesPerPixel ?? 1) : 0,
+        ),
+      );
+
+      final result = await reply.first;
+      if (_isDisposed || result is! List<_RawDetection>) return const [];
+
+      return result
+          .map(
+            (r) => Detection(
+              label: r.label,
+              confidence: r.confidence,
+              boundingBox: Rect.fromLTRB(r.left, r.top, r.right, r.bottom),
+            ),
+          )
+          .toList(growable: false);
+    } finally {
+      reply.close();
+    }
+  }
+
+  void dispose() {
+    _isDisposed = true;
+    final port = _workerPort;
+    _workerPort = null;
+    port?.send(const _CloseMsg());
+  }
+}
+
+// =============================================================================
+// Komunikaty i logika izolatu roboczego
+// =============================================================================
+
+class _InitMsg {
+  const _InitMsg({
+    required this.handshakePort,
+    required this.modelData,
+    required this.labels,
+  });
+
+  final SendPort handshakePort;
+  final TransferableTypedData modelData;
+  final List<String> labels;
+}
+
+class _InitError {
+  const _InitError(this.message);
+  final String message;
+}
+
+class _CloseMsg {
+  const _CloseMsg();
+}
+
+class _DetectMsg {
+  const _DetectMsg({
+    required this.replyPort,
+    required this.width,
+    required this.height,
+    required this.sensorOrientation,
+    required this.isYuv,
+    required this.yPlane,
+    required this.yStride,
+    required this.uPlane,
+    required this.vPlane,
+    required this.uvRowStride,
+    required this.uvPixStride,
+  });
+
+  final SendPort replyPort;
+  final int width;
+  final int height;
+  final int sensorOrientation;
+  final bool isYuv;
+  final TransferableTypedData yPlane;
+  final int yStride;
+  final TransferableTypedData? uPlane;
+  final TransferableTypedData? vPlane;
+  final int uvRowStride;
+  final int uvPixStride;
+}
+
+class _RawDetection {
+  const _RawDetection(this.label, this.confidence, this.left, this.top, this.right, this.bottom);
+  final String label;
+  final double confidence;
+  final double left, top, right, bottom;
+}
+
+Future<void> _workerMain(_InitMsg init) async {
+  final port = ReceivePort();
+  _WorkerEngine? engine;
+
+  try {
+    final modelBytes = init.modelData.materialize().asUint8List();
+    engine = _WorkerEngine.create(modelBytes, init.labels);
+    init.handshakePort.send(port.sendPort);
+  } catch (e) {
+    engine?.close();
+    port.close();
+    init.handshakePort.send(_InitError('$e'));
+    return;
+  }
+
+  await for (final msg in port) {
+    if (msg is _CloseMsg) {
+      engine.close();
+      port.close();
+      break;
+    } else if (msg is _DetectMsg) {
+      try {
+        msg.replyPort.send(engine.runFrame(msg));
+      } catch (e) {
+        debugPrint('DetectionWorker error: $e');
+        msg.replyPort.send(const <_RawDetection>[]);
+      }
+    }
+  }
+}
+
+class _WorkerEngine {
+  _WorkerEngine._({
+    required Interpreter interpreter,
+    required List<String> labels,
+    required int inH,
+    required int inW,
+    required bool channelsFirst,
+    required int numChannels,
+    required int numAnchors,
+  }) : _interpreter = interpreter,
+       _labels = labels,
+       _inH = inH,
+       _inW = inW,
+       _channelsFirst = channelsFirst,
+       _numChannels = numChannels,
+       _numAnchors = numAnchors,
+       _inputBuffer = Float32List(inH * inW * 3);
+
+  factory _WorkerEngine.create(Uint8List modelBytes, List<String> labels) {
+    final interpreter = Interpreter.fromBuffer(
+      modelBytes,
+      options: InterpreterOptions()..threads = DetectionService.threads,
+    );
+
     final inTensor = interpreter.getInputTensor(0);
-
-    // Sprawdza wejście modelu
     if (!inTensor.type.toString().toLowerCase().contains('float32')) {
       interpreter.close();
       throw StateError(
@@ -56,12 +265,14 @@ class DetectionService {
     }
 
     final inShape = inTensor.shape; // [1, H, W, 3]
-    _inH = inShape[1];
-    _inW = inShape[2];
+    if (inShape.length != 4 || inShape[3] != 3) {
+      interpreter.close();
+      throw StateError('Nieobsługiwany kształt wejścia modelu: $inShape (oczekiwano [1, H, W, 3])');
+    }
+    final inH = inShape[1];
+    final inW = inShape[2];
 
     final outShape = interpreter.getOutputTensor(0).shape; // [1, d1, d2]
-
-    //Sprawdza kształt wyjścia modelu
     if (outShape.length != 3) {
       interpreter.close();
       throw StateError('Nieobsługiwany kształt wyjścia modelu: $outShape');
@@ -69,61 +280,67 @@ class DetectionService {
 
     final d1 = outShape[1];
     final d2 = outShape[2];
+    final channelsFirst = d1 < d2;
+    final numChannels = channelsFirst ? d1 : d2;
+    final numAnchors = channelsFirst ? d2 : d1;
 
-    _channelsFirst = d1 < d2; // [1, 4+nc, N] vs [1, N, 4+nc]
-    _numChannels = _channelsFirst ? d1 : d2;
-    _numAnchors = _channelsFirst ? d2 : d1;
-
-    _output = List.generate(1, (_) => List.generate(d1, (_) => List<double>.filled(d2, 0.0)));
-    _inputBuffer = Float32List(_inH * _inW * 3);
-
-    // Przygotowanie labeli
-    final raw = await rootBundle.loadString(labelsAsset);
-    _labels = raw.split('\n').map((l) => l.trim()).where((l) => l.isNotEmpty).toList();
-
-    // Sprawdzenie poprawności labeli
-    final nc = _numChannels - 4;
-    if (_labels.length != nc) {
+    final nc = numChannels - 4;
+    if (labels.length != nc) {
       debugPrint(
-        'DetectorService: labels.txt ma ${_labels.length} klas, '
+        'DetectionService: labels.txt ma ${labels.length} klas, '
         'a model $nc. Sprawdź kolejność i liczbę etykiet.',
       );
     }
 
-    _interpreter = interpreter;
-    _isolate = await IsolateInterpreter.create(address: interpreter.address);
+    return _WorkerEngine._(
+      interpreter: interpreter,
+      labels: labels,
+      inH: inH,
+      inW: inW,
+      channelsFirst: channelsFirst,
+      numChannels: numChannels,
+      numAnchors: numAnchors,
+    );
   }
 
-  /// Wykonuje i zwraca detekcje ze współrzędnymi znormalizowanymi do obrazu ustawionego pionowo.
-  Future<List<Detection>> detect(CameraImage image, int sensorOrientation) async {
-    final isolate = _isolate;
-    if (isolate == null) return const [];
+  final Interpreter _interpreter;
+  final List<String> _labels;
+  final int _inH;
+  final int _inW;
+  final bool _channelsFirst;
+  final int _numChannels;
+  final int _numAnchors;
+  final Float32List _inputBuffer;
 
-    // Konwersja klatki robiona synchronicznie, zanim oddamy sterowanie.
-    _fillInput(image, sensorOrientation);
+  List<_RawDetection> runFrame(_DetectMsg msg) {
+    _fillInput(msg);
 
-    final input = _inputBuffer.reshape([1, _inH, _inW, 3]);
-    await isolate.run(input, _output);
+    _interpreter.getInputTensor(0).data = _inputBuffer.buffer.asUint8List();
+    _interpreter.invoke();
 
-    return _postprocess();
+    final outBytes = _interpreter.getOutputTensor(0).data;
+    final totalFloats = _numChannels * _numAnchors;
+    final outFloats = (outBytes.offsetInBytes & 3) == 0
+        ? outBytes.buffer.asFloat32List(outBytes.offsetInBytes, totalFloats)
+        : Uint8List.fromList(outBytes).buffer.asFloat32List(0, totalFloats);
+
+    return _postprocess(outFloats);
   }
-
 
   /// Preprocessing: YUV420 (Android) / BGRA8888 (iOS) -> RGB float, z obrotem i próbkowaniem prosto do rozmiaru wejścia modelu.
-  void _fillInput(CameraImage img, int sensorOrientation) {
-    final rot = ((sensorOrientation % 360) + 360) % 360;
-    final sw = img.width;
-    final sh = img.height;
-    final planes = img.planes;
+  void _fillInput(_DetectMsg msg) {
+    final rot = ((msg.sensorOrientation % 360) + 360) % 360;
+    final sw = msg.width;
+    final sh = msg.height;
     final buf = _inputBuffer;
 
-    final isYuv = planes.length >= 3;
-    final yBytes = planes[0].bytes;
-    final yStride = planes[0].bytesPerRow;
-    final uBytes = isYuv ? planes[1].bytes : yBytes;
-    final vBytes = isYuv ? planes[2].bytes : yBytes;
-    final uvRowStride = isYuv ? planes[1].bytesPerRow : 0;
-    final uvPixStride = isYuv ? (planes[1].bytesPerPixel ?? 1) : 0;
+    final isYuv = msg.isYuv;
+    final yBytes = msg.yPlane.materialize().asUint8List();
+    final yStride = msg.yStride;
+    final uBytes = isYuv ? msg.uPlane!.materialize().asUint8List() : yBytes;
+    final vBytes = isYuv ? msg.vPlane!.materialize().asUint8List() : yBytes;
+    final uvRowStride = msg.uvRowStride;
+    final uvPixStride = msg.uvPixStride;
 
     double clamp255(double x) => x < 0 ? 0 : (x > 255 ? 255 : x);
 
@@ -133,11 +350,10 @@ class DetectionService {
       for (var ox = 0; ox < _inW; ox++) {
         final u = (ox + 0.5) / _inW;
 
-        // Współrzędne (0..1) w buforze sensora dla piksela (u, v) obrazu pionowego.
         double fx;
         double fy;
         switch (rot) {
-          case 90: // obrót o 90° w prawo (typowy tył telefonu)
+          case 90:
             fx = v;
             fy = 1 - u;
             break;
@@ -184,16 +400,14 @@ class DetectionService {
     }
   }
 
-
   /// Postprocessing: dekodowanie boxów + NMS (osobno dla każdej klasy)
-  List<Detection> _postprocess() {
-    final out = _output[0];
+  List<_RawDetection> _postprocess(Float32List out) {
     final nc = _numChannels - 4;
     final cands = <_Candidate>[];
     double maxCoord = 0;
 
     for (var a = 0; a < _numAnchors; a++) {
-      double val(int c) => _channelsFirst ? out[c][a] : out[a][c];
+      double val(int c) => _channelsFirst ? out[c * _numAnchors + a] : out[a * _numChannels + c];
 
       var bestClass = -1;
       var bestScore = 0.0;
@@ -204,14 +418,13 @@ class DetectionService {
           bestClass = c;
         }
       }
-      if (bestClass < 0 || bestScore < scoreThreshold) continue;
+      if (bestClass < 0 || bestScore < DetectionService.scoreThreshold) continue;
 
       final cx = val(0), cy = val(1), w = val(2), h = val(3);
       maxCoord = math.max(maxCoord, math.max(math.max(cx, cy), math.max(w, h)));
       cands.add(_Candidate(cx, cy, w, h, bestClass, bestScore));
     }
 
-    // Część eksportów daje boxy w pikselach (0..H/W), część znormalizowane (0..1).
     final pixelBoxes = maxCoord > 1.5;
     final kx = pixelBoxes ? 1.0 / _inW : 1.0;
     final ky = pixelBoxes ? 1.0 / _inH : 1.0;
@@ -220,12 +433,10 @@ class DetectionService {
 
     final boxes = cands.map((c) {
       return _Scored(
-        Rect.fromLTRB(
-          norm((c.cx - c.w / 2) * kx),
-          norm((c.cy - c.h / 2) * ky),
-          norm((c.cx + c.w / 2) * kx),
-          norm((c.cy + c.h / 2) * ky),
-        ),
+        norm((c.cx - c.w / 2) * kx),
+        norm((c.cy - c.h / 2) * ky),
+        norm((c.cx + c.w / 2) * kx),
+        norm((c.cy + c.h / 2) * ky),
         c.cls,
         c.score,
       );
@@ -235,52 +446,57 @@ class DetectionService {
     for (final b in boxes) {
       var suppressed = false;
       for (final k in kept) {
-        if (k.cls == b.cls && _iou(k.rect, b.rect) > iouThreshold) {
+        if (k.cls == b.cls && _iou(k, b) > DetectionService.iouThreshold) {
           suppressed = true;
           break;
         }
       }
       if (!suppressed) kept.add(b);
-      if (kept.length >= maxDetections) break;
+      if (kept.length >= DetectionService.maxDetections) break;
     }
 
     return kept
         .map(
-          (k) => Detection(
-            label: k.cls < _labels.length ? _labels[k.cls] : 'class_${k.cls}',
-            confidence: k.score,
-            boundingBox: k.rect,
+          (k) => _RawDetection(
+            k.cls < _labels.length ? _labels[k.cls] : 'class_${k.cls}',
+            k.score,
+            k.left,
+            k.top,
+            k.right,
+            k.bottom,
           ),
         )
-        .toList();
+        .toList(growable: false);
   }
 
-  double _iou(Rect a, Rect b) {
-    final inter = a.intersect(b);
-    if (inter.width <= 0 || inter.height <= 0) return 0;
-    final interArea = inter.width * inter.height;
-    final union = a.width * a.height + b.width * b.height - interArea;
+  double _iou(_Scored a, _Scored b) {
+    final left = math.max(a.left, b.left);
+    final top = math.max(a.top, b.top);
+    final right = math.min(a.right, b.right);
+    final bottom = math.min(a.bottom, b.bottom);
+    final iw = right - left;
+    final ih = bottom - top;
+    if (iw <= 0 || ih <= 0) return 0;
+    final interArea = iw * ih;
+    final union = (a.right - a.left) * (a.bottom - a.top) + (b.right - b.left) * (b.bottom - b.top) - interArea;
     return union <= 0 ? 0 : interArea / union;
   }
 
-  void dispose() {
-    _isolate?.close();
-    _interpreter?.close();
-    _isolate = null;
-    _interpreter = null;
+  void close() {
+    _interpreter.close();
   }
 }
 
 class _Candidate {
-  _Candidate(this.cx, this.cy, this.w, this.h, this.cls, this.score);
+  const _Candidate(this.cx, this.cy, this.w, this.h, this.cls, this.score);
   final double cx, cy, w, h;
   final int cls;
   final double score;
 }
 
 class _Scored {
-  _Scored(this.rect, this.cls, this.score);
-  final Rect rect;
+  const _Scored(this.left, this.top, this.right, this.bottom, this.cls, this.score);
+  final double left, top, right, bottom;
   final int cls;
   final double score;
 }

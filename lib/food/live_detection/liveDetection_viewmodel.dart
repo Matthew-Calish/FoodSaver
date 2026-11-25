@@ -8,7 +8,6 @@ import '../add&edit/add&edit_food_screen.dart';
 import '../add&edit/food_adding_session_viewmodel.dart';
 import 'detection.dart';
 import 'detection_service.dart';
-import '../../common/foodPresets.dart';
 import 'label_mapping.dart';
 
 class LiveDetectionViewModel extends ChangeNotifier with WidgetsBindingObserver {
@@ -238,14 +237,8 @@ class LiveDetectionViewModel extends ChangeNotifier with WidgetsBindingObserver 
     try {
       final picture = await _takePicture();
 
-      // Mapowanie labela z modelu na nazwe produktu w aplikacji
-      final mapped = mapLabelToName(detection.label);
-
-      // Przypisanie presetu produktu
-      final preset = FoodPreset.match(mapped);
-
-      // Nazwa produktu
-      final name = preset?.name ?? mapped;
+      // Mapowanie labela z modelu na polską nazwę produktu w aplikacji
+      final name = mapLabelToName(detection.label);
 
       // Dodanie wykrytego produktu do sesji dodawania produktów
       _sessionVM.addDetected(name: name, label: detection.label, confidence: detection.confidence, image: picture);
