@@ -10,7 +10,6 @@ import 'detection_service.dart';
 import '../add&edit/discard_dialog.dart';
 import 'label_mapping.dart';
 import 'liveDetection_viewmodel.dart';
-
 class FoodLiveDetectionScreen extends StatelessWidget {
   const FoodLiveDetectionScreen({super.key});
 
@@ -59,6 +58,9 @@ class _LiveDetectionView extends StatelessWidget {
             SafeArea(
               child: Column(
                 children: [
+
+                  SizedBox(height: 25),
+
                   _instructionBanner(),
 
                   if (toast != null) _toastPill(toast),
@@ -181,9 +183,9 @@ class _LiveDetectionView extends StatelessWidget {
               children: [
                 Positioned.fill(child: CameraPreview(c)),
                 Positioned.fill(
-                  child: Selector<LiveDetectionViewModel, List<Detection>>(
-                    selector: (_, v) => v.detections,
-                    builder: (_, dets, __) => CustomPaint(painter: DetectionPainter(dets)),
+                  child: Selector<LiveDetectionViewModel, Detection?>(
+                    selector: (_, vm) => vm.stableDetection,
+                    builder: (_, det, __) => CustomPaint(painter: DetectionPainter(det)),
                   ),
                 ),
               ],
@@ -197,58 +199,110 @@ class _LiveDetectionView extends StatelessWidget {
 
 // Klasa do wyświetlania wyników detekcji na obrazie kamery
 class DetectionPainter extends CustomPainter {
-  DetectionPainter(this.detections);
+  DetectionPainter(this.detection);
 
-  final List<Detection> detections;
+  final Detection? detection;
 
   @override
   void paint(Canvas canvas, Size size) {
+    if (detection == null) return;
+    final d = detection!;
+
+    final color = switch (d.confidence) {
+      >= 0.85 => Colors.green,
+      >= 0.7 => Colors.orange,
+      _ => Colors.red,
+    };
+
+    final strokeWidth = size.width * 0.008;
+    final halfStroke = strokeWidth / 2;
+    const radius = Radius.circular(20);
+
     final boxPaint = Paint()
       ..style = PaintingStyle.stroke
-      ..strokeWidth = size.width * 0.008
-      ..color = Colors.greenAccent;
+      ..strokeWidth = strokeWidth
+      ..color = color;
 
-    for (final d in detections) {
-      final b = d.boundingBox; // znormalizowany 0..1, w orientacji pionowej
-      final rect = Rect.fromLTRB(
-        b.left * size.width,
-        b.top * size.height,
-        b.right * size.width,
-        b.bottom * size.height,
-      );
-      canvas.drawRRect(RRect.fromRectAndRadius(rect, const Radius.circular(12)), boxPaint);
+    final b = d.boundingBox;
+    final rect = Rect.fromLTRB(
+      b.left * size.width,
+      b.top * size.height,
+      b.right * size.width,
+      b.bottom * size.height,
+    );
 
-      final text = mapLabelToName(d.label);
-      final tp = TextPainter(
-        text: TextSpan(
-          text: ' $text ${(d.confidence * 100).round()}% ',
-          style: TextStyle(
-            color: Colors.black,
-            fontSize: size.width * 0.04,
-            fontWeight: FontWeight.w700,
-            backgroundColor: Colors.greenAccent,
-          ),
+    // Padding i tekst ograniczony do szerokości boxa
+    const padH = 12.0;
+    const padV = 6.0;
+    final maxTextWidth = (rect.width - padH * 2).clamp(0.0, size.width);
+
+    final label = TextPainter(
+      text: TextSpan(
+        text: mapLabelToName(d.label),
+        style: TextStyle(
+          color: Colors.white,
+          fontSize: size.width * 0.04,
+          fontWeight: FontWeight.w700,
         ),
-        textDirection: TextDirection.ltr,
-      )..layout(maxWidth: size.width);
+      ),
+      textDirection: TextDirection.ltr,
+      maxLines: 1,
+      ellipsis: '...',
+    )..layout(maxWidth: maxTextWidth);
 
-      final y = rect.top - tp.height < 0 ? rect.top : rect.top - tp.height;
-      tp.paint(canvas, Offset(rect.left, y));
-    }
+    final labelHeight = label.height + padV * 2;
+    final fitsAbove = rect.top - labelHeight >= 0;
+
+    // Główny box
+    final boxRRect = RRect.fromRectAndCorners(
+      rect,
+      topLeft: fitsAbove ? Radius.zero : radius,
+      topRight: fitsAbove ? Radius.zero : radius,
+      bottomLeft: radius,
+      bottomRight: radius,
+    );
+    canvas.drawRRect(boxRRect, boxPaint);
+
+    // Etykieta
+    final labelTop = fitsAbove ? rect.top - labelHeight : rect.top - halfStroke;
+    final labelRect = Rect.fromLTWH(
+      rect.left - halfStroke,
+      labelTop,
+      rect.width + strokeWidth,
+      labelHeight + halfStroke,
+    );
+
+    final labelBgPaint = Paint()
+      ..color = color
+      ..style = PaintingStyle.fill;
+
+    canvas.drawRRect(
+      RRect.fromRectAndCorners(
+        labelRect,
+        topLeft: radius,
+        topRight: radius,
+        bottomLeft: Radius.zero,
+        bottomRight: Radius.zero,
+      ),
+      labelBgPaint,
+    );
+
+    label.paint(canvas, Offset(rect.left + padH, labelTop + padV));
   }
 
   @override
-  bool shouldRepaint(DetectionPainter old) => old.detections != detections;
+  bool shouldRepaint(DetectionPainter old) => old.detection != detection;
 }
 
 // Przycisk w kształcie pigułki, który zmienia swój wygląd w zależności od tego czy jest aktywny.
 class _AnimatedPillButton extends StatelessWidget {
-  const _AnimatedPillButton({required this.label, required this.onPressed, this.icon, this.verticalPadding = 16});
+  const _AnimatedPillButton({required this.label, required this.onPressed, this.icon, this.verticalPadding = 16, this.horizontalPadding = 16});
 
   final String label;
   final IconData? icon;
   final VoidCallback? onPressed;
   final double verticalPadding;
+  final double horizontalPadding;
 
   static const double _radius = 30;
 
@@ -256,10 +310,11 @@ class _AnimatedPillButton extends StatelessWidget {
   Widget build(BuildContext context) {
     final enabled = onPressed != null;
     final shape = RoundedRectangleBorder(borderRadius: BorderRadius.circular(_radius));
-    final padding = EdgeInsets.symmetric(vertical: verticalPadding);
+    final padding = EdgeInsets.symmetric(vertical: verticalPadding, horizontal: horizontalPadding);
 
     return AnimatedSwitcher(
       duration: const Duration(milliseconds: 250),
+      reverseDuration: const Duration(milliseconds: 100),
       child: enabled
           ? foodSaverGradientContainer(
               key: const ValueKey('pill_enabled'),

@@ -17,11 +17,11 @@ class LiveDetectionViewModel extends ChangeNotifier with WidgetsBindingObserver 
   final FoodAddingSessionViewModel _sessionVM;
 
   // Stałe
-  static const double _minConfidence = 0.45; // próg dla przycisku "Zatwierdź" (zbliżony do progu rysowania ramki)
-  static const int _sameDetectionsNeeded = 2; // 2 kolejne klatki wystarczą do uznania detekcji za stabilną
+  static const double _minConfidence = 0.5; // próg dla przycisku "Zatwierdź" (zbliżony do progu rysowania ramki)
+  static const int _sameDetectionsNeeded = 3; // 2 kolejne klatki wystarczą do uznania detekcji za stabilną
   static const Duration _detectionInterval = Duration(milliseconds: 80); // ~12 FPS inferencji
   static const Duration _stableHoldDuration = Duration(
-    milliseconds: 1200,
+    milliseconds: 1000,
   ); // podtrzymuje aktywny przycisk przy chwilowym drgnięciu dłoni podczas klikania
   static const Duration _cooldownAfterConfirmedDetection = Duration(
     milliseconds: 800,
@@ -105,8 +105,7 @@ class LiveDetectionViewModel extends ChangeNotifier with WidgetsBindingObserver 
       } catch (_) {}
 
       // Zabezpieczenie przed działaniem kamery w tle gdy użytkownik wyjdzie z apki podczas inicjalizacji kamery
-      if (_isDisposed ||
-          WidgetsBinding.instance.lifecycleState == AppLifecycleState.paused) {
+      if (_isDisposed || WidgetsBinding.instance.lifecycleState == AppLifecycleState.paused) {
         await camController.dispose();
         return;
       }
@@ -174,7 +173,7 @@ class LiveDetectionViewModel extends ChangeNotifier with WidgetsBindingObserver 
     // Jeżeli coś robi to zwraca
     if (_isDetecting || _isConfirmingDetection || _isDisposed) return;
 
-    // Jeżeli ostatnia klatka była mniej niż minFrameInterval temu to zwraca
+    // Jeżeli ostatnia klatka była mniej niż _detectionInterval temu to zwraca
     final now = DateTime.now();
     if (now.difference(_lastFrameTime) < _detectionInterval) return;
 
@@ -240,8 +239,7 @@ class LiveDetectionViewModel extends ChangeNotifier with WidgetsBindingObserver 
       _streak = 1;
     }
 
-    if (_streak >= _sameDetectionsNeeded ||
-        (stableDetection != null && stableDetection!.label == best.label)) {
+    if (_streak >= _sameDetectionsNeeded || (stableDetection != null && stableDetection!.label == best.label)) {
       stableDetection = best;
       _stableHoldUntil = now.add(_stableHoldDuration);
     } else if (stableDetection != null && now.isAfter(_stableHoldUntil)) {
