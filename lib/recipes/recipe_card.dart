@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:foodsaver/db_model/recipe.dart';
+import 'package:foodsaver/database/recipe.dart';
 import 'package:foodsaver/recipes/recipes_viewmodel.dart';
 
 class RecipeCard extends StatelessWidget {

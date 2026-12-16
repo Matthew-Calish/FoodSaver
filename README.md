@@ -1,249 +1,213 @@
-# FoodSaver
+<div align="center">
+  <img src="assets/drawable/logo/food_saver_logo.png" alt="FoodSaver Logo" width="110" />
+
+  # FoodSaver
+
+  **Smart Pantry Management, AI Product Recognition & Zero-Waste Recipe Companion**
+
+  [![Flutter](https://img.shields.io/badge/Flutter-Cross--Platform-02569B?logo=flutter&logoColor=white)](https://flutter.dev)
+  [![Dart](https://img.shields.io/badge/Dart-3.11+-0175C2?logo=dart&logoColor=white)](https://dart.dev)
+  [![SQLite](https://img.shields.io/badge/SQLite-Offline--First-003B57?logo=sqlite&logoColor=white)](https://pub.dev/packages/sqflite)
+  [![Firebase](https://img.shields.io/badge/Cloud_Firestore-Recipes-FFCA28?logo=firebase&logoColor=black)](https://firebase.google.com/docs/firestore)
+  [![TensorFlow Lite](https://img.shields.io/badge/TFLite-On--Device_CV-FF6F00?logo=tensorflow&logoColor=white)](https://pub.dev/packages/tflite_flutter)
+  [![Tests](https://img.shields.io/badge/Tests-flutter__test_%2B_mocktail-2E7D32)](#testing)
+</div>
+
+---
+
+## Overview
+
+**FoodSaver** is a cross-platform mobile application (**Android & iOS**) built with **Flutter** and **Dart** to help households reduce food waste through effortless pantry tracking and intelligent meal planning.
+
+Users store their groceries in an **offline-first local SQLite database**, track remaining shelf life visually, and receive **configurable local push notifications** before items expire - no user account or internet connection required. When deciding what to cook, FoodSaver matches the user's current pantry inventory against a **Firebase Cloud Firestore** recipe catalog (populated via an automated Python scraping and LLM-assisted ingredient normalization pipeline), highlighting both **direct ingredient matches** and **valid culinary substitutes**.
+
+The project is actively expanding with **real-time on-device Computer Vision**: users can point their phone camera at groceries to automatically detect and queue multiple products in a single scanning session, reducing manual input to simply picking an expiration date.
+
+---
+
+## Screenshots
+
+| My Pantry | Live AI Scanner | Batch Add Wizard | Recipe Matching | Recipe Details |
+|:---:|:---:|:---:|:---:|:---:|
+| <img src="docs/screenshots/pantry.jpg" alt="My Pantry" width="155" /> | <img src="docs/screenshots/scanner.jpg" alt="Live AI Scanner" width="155" /> | <img src="docs/screenshots/add_food.jpg" alt="Batch Add Wizard" width="155" /> | <img src="docs/screenshots/recipes.jpg" alt="Recipe Matching" width="155" /> | <img src="docs/screenshots/recipe_details.jpg" alt="Recipe Details" width="155" /> |
+
+---
+
+## Key Features
+
+- **Offline-First Smart Pantry**
+  - Add, edit, and remove food items persisted locally via **SQLite (`sqflite`)** with schema migration support.
+  - Visual shelf-life progress bars with smooth color interpolation (`green → yellow → orange → red`) based on remaining days, plus a dynamic stamp overlay for expired items.
+  - Custom product photos captured with the device camera (with automatic fallback to built-in `.webp` category illustrations and dynamic autocomplete suggestions).
+  - Instant filtering (*All*, *Fresh*, *Expired*) and 6-way sorting (expiration urgency, date added, alphabetical).
+- **On-Device Computer Vision Scanner *(In Active Development)***
+  - Real-time live camera object detection powered by a custom **YOLO (`float32` TFLite)** model capable of recognizing **53 grocery categories** entirely on-device.
+  - **Multi-item batch scanning workflow**: scan and confirm multiple groceries consecutively in one camera session, then review and assign expiration dates in a guided multi-draft wizard (`Product 1 of N`).
+- **Pantry-Aware Recipe Discovery**
+  - Cloud-hosted recipe database in **Firebase Cloud Firestore** featuring preparation time, nutritional density (`kcal / 100g`), step-by-step instructions, and source attribution.
+  - **Two-tier ingredient matching**: automatically matches pantry items against recipe requirements via both **exact matches** (green pills) and **culinary alternatives/substitutes** (orange pills), with interactive modals displaying exact quantities and swap options.
+  - Filter between *Matched to Pantry* and *All Recipes*, search by title, and sort by matched ingredient count.
+- **Configurable Expiration Notifications**
+  - Timezone-aware local notifications (`flutter_local_notifications`) scheduled natively on Android (`exactAllowWhileIdle`) and iOS.
+  - User-configurable advance warning window (**1–14 days** before expiration) and preferred daily notification time, automatically rescheduling active reminders whenever settings or pantry items change.
+
+---
+
+## Architecture & Engineering Highlights
+
+FoodSaver follows a clean **MVVM + Repository** architecture using `Provider` for dependency injection and reactive state management.
+
+```mermaid
+flowchart TD
+    subgraph UI["Presentation Layer (Flutter Widgets)"]
+        FS["FoodScreen"]
+        LDS["FoodLiveDetectionScreen"]
+        AES["AddEditFoodScreen"]
+        RS["RecipesScreen & SelectedRecipeScreen"]
+        SS["SettingsScreen"]
+    end
+
+    subgraph VM["ViewModel Layer (ChangeNotifier / Provider)"]
+        FVM["FoodViewModel"]
+        LDVM["LiveDetectionViewModel"]
+        FASVM["FoodAddingSessionViewModel"]
+        RVM["RecipesViewModel"]
+        SVM["SettingsViewModel"]
+    end
+
+    subgraph DATA["Domain & Data Layer"]
+        REPO["Repository (Single Source of Truth)"]
+        SQL["DataBase (SQLite / sqflite)"]
+        FIRE["Firebase Cloud Firestore"]
+        NOTIF["NotificationService (Local Notifications)"]
+        DET["DetectionService (Background Isolate + TFLite)"]
+    end
+
+    FS --> FVM
+    LDS --> LDVM
+    LDS --> FASVM
+    AES --> FASVM
+    AES --> FVM
+    RS --> RVM
+    SS --> SVM
+
+    LDVM --> DET
+    LDVM --> FASVM
+    FVM --> REPO
+    RVM --> REPO
+    SVM --> REPO
+
+    REPO --> SQL
+    REPO --> FIRE
+    REPO --> NOTIF
+```
+
+
+
+## Tech Stack
+
+| Layer | Technologies & Packages |
+| :--- | :--- |
+| **Framework & Language** | Flutter (Material 3, Custom Theme, PL/EN Localization), Dart `^3.11.0` |
+| **State Management & DI** | `provider` (`MultiProvider`, `ChangeNotifier`, `Selector`, `context.select`) |
+| **Local Persistence** | `sqflite` (SQLite with versioned migrations), `path_provider` (local image storage) |
+| **Cloud Backend** | `firebase_core`, `cloud_firestore` |
+| **Computer Vision / ML** | `tflite_flutter` (LiteRT / YOLOv8-YOLO11 float32), `camera`, `image_picker`, Dart `Isolate` |
+| **Notifications** | `flutter_local_notifications`, `timezone`, `flutter_timezone` |
+| **UI & UX Utilities** | `flutter_typeahead`, `google_fonts` (Quicksand), `intl`, `url_launcher` |
+| **Testing & Quality** | `flutter_test`, `mocktail`, `flutter_lints` |
+| **Data Engineering (ETL)** | Python, `BeautifulSoup4`, `requests`, `google-genai` (Gemini API) |
+
+---
+
+## Project Structure
+
+```text
+lib/
+├── main.dart                          # App entry point, Firebase/SQLite/Notifications init & MultiProvider setup
+├── root_screen.dart                   # Bottom navigation shell with FadeIndexedStack
+├── common/
+│   ├── foodPresets.dart               # Category asset matching & preset definitions
+│   ├── navigation.dart                # Custom slide/fade route transitions
+│   ├── notification_service.dart      # Timezone-aware local push notification scheduler
+│   └── widgets.dart                   # Reusable gradient containers, app bars & sort menu items
+├── database/
+│   ├── database.dart                  # SQLite singleton with schema creation & versioned migrations
+│   ├── food_fields.dart               # SQLite table & column constants
+│   ├── food_item.dart                 # Pantry item domain model & shelf-life calculations
+│   ├── recipe.dart                    # Recipe & Ingredient models with direct/alternative match types
+│   ├── repository.dart                # Single source of truth coordinating SQLite, Firestore & notifications
+│   └── firebase/firebase_options.dart # Platform-specific Firebase configuration
+├── food/
+│   ├── main/                          # Pantry dashboard screen, FoodItemCard & FoodViewModel
+│   ├── add&edit/                      # Multi-item draft wizard, FoodDraft model & FoodAddingSessionViewModel
+│   └── live_detection/                # Real-time camera UI, CustomPainter overlay, Isolate TFLite DetectionService
+├── recipes/                           # Recipe discovery screen, detail view, filters & RecipesViewModel
+├── settings/                          # Notification lead-time & time-of-day settings screen & ViewModel
+└── themes/                            # Centralized typography (Quicksand) & color palette configuration
+
+assets/
+├── drawable/                          # App launcher icons & WebP food category illustrations
+├── fonts/Quicksand/                   # Bundled Quicksand font family weights
+└── model/                             # On-device TFLite object detection model (best_float32.tflite) & labels.txt
+
+docs/screenshots/                      # Application UI screenshots for documentation
+web-scraping/                          # Python recipe scraper & Gemini LLM ingredient normalization scripts
+test/                                  # Unit tests for models, repository, ViewModels & NotificationService
+```
+
+---
+
+## Getting Started
+
+### Prerequisites
+
+- **Flutter SDK** compatible with Dart `^3.11.0`
+- **Android Studio** / **Xcode** with an emulator or physical device (a physical device is recommended for testing live camera detection)
+- Firebase project configuration (`firebase_options.dart` and Android `google-services.json` / iOS `GoogleService-Info.plist`)
+
+### Installation & Run
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/Matthew-Calish/FoodSaver.git
+   cd FoodSaver
+   ```
+
+2. **Install dependencies:**
+   ```bash
+   flutter pub get
+   ```
+
+3. **Run the application:**
+   ```bash
+   flutter run
+   ```
+
+### Testing
+
+Run the unit test suite with:
+
+```bash
+flutter test
+```
+
+---
+
+## Future Improvements
+
+- **Smart Expiration Date Suggestions**: Automatically propose default shelf-life durations based on the recognized product category (e.g., dairy vs. dry goods) to make adding groceries nearly one-tap.
+- **Expanded Computer Vision Capabilities**: Train on a broader dataset covering more grocery categories, experiment with `int8` / `float16` quantization and GPU/NNAPI/CoreML delegates for even faster inference, and add receipt/expiration-date OCR.
+- **Larger Recipe Catalog**: Scrape, normalize, and index additional culinary sources in Cloud Firestore and prioritize recipes using ingredients closest to expiring.
+- **Consumption & Zero-Waste Analytics**: Track user shopping habits, most frequently purchased categories, and saved-vs-expired food statistics over time.
+
+---
+
+## Contributors
+
+| Contributor | Role & Responsibilities |
+| :--- | :--- |
+| **Patryk Kusper** | Model Training & Dataset Preparation |
+| **Mateusz Kalisz** | Mobile Application Development (UI & Architecture) |
+| **Kamil Chlebiej** | Recipe Web Scraping & Firebase Data Import |
 
-Foodsaver to nowoczesna aplikacja mobilna stworzona w duchu idei Zero Waste. Pomaga użytkownikom efektywnie zarządzać domowymi zapasami żywności, kontrolować daty ważności produktów oraz odkrywać nowe przepisy kulinarne na podstawie tego, co aktualnie znajduje się w ich lodówce.
-
-# Zespół
-- Kamil Chlebiej
-- Mateusz Kalisz
-- Patryk Kusper
-
-# Założenia projektowe
-1. Aplikacja mobilna przechowująca informacje o posiadanych produktach spożywczych 
-
-2. Powiadamianie o zbliżającym się końcu terminie ważności danego produktu 
-
-3. Dodawanie produktów do wirtualnej spiżarni poprzez skanowanie ich aparatem telefonu – wykrywanie, rozpoznawanie i klasyfikowanie 
-
-# Plan realizacji
-- Utworzenie głównych elementów aplikacji 
-
-- Wykorzystanie datasetu w celu wytrenowania modelu 
-
-- Dodanie modułu odpowiedzialnego za skanowanie produktów 
-
-- Integracja aplikacji z modułem skanowania. 
-
-# Dataset
-- https://universe.roboflow.com/michael-ringer/pantry-tjufh 
-<!-- # Analiza MoSCoW
-### Must Have
-- Ręczne dodawanie produktu z wyborem daty ważności
-- Wysyłanie powiadomień o zbliżającym się końcu daty ważności
-- Propozycje przepisów
-- Lista wszystkich dodanych produktów posortowanych po najkrótszej dacie ważności
-- Zarządzanie produktami (usuwanie, edycja)
-### Should Have
-- Skanowanie paragonów (OCR)
-- Konfiguracja powiadomień
-- eksport i import przepisów
-### Could Have
-- Statystki (ile jedzenia zostało uratowane)
-### Won't Have
-- Funkcje społiecznościowe (znajomi, udostępnianie ugotowanych dań na swoim profilu) -->
-
-# Analiza MoSCoW
-### Must have: 
-
-- Ręczne dodawanie produktu z wyborem daty ważności 
-
-- Skanowanie produktów w celu ich automatycznej detekcji, rozpoznania i dodania do bazy 
-
-- Wysyłanie powiadomień o zbliżającym się końcu daty ważności 
-
-- Wyświetlanie wszystkich produktów w bazie 
-
-- Zarządzanie produktami (usuwanie, edycja) 
-
-### Should have: 
-
-- Propozycje przepisów na bazie posiadanych produktów 
-
-- Konfiguracja powiadomień 
-
-- eksport i import przepisów 
-
-### Could Have: 
-
-- Skanowanie paragonów (OCR) 
-
-- Statystki żwyności 
-
-### Won't Have: 
-
-- Funkcje społecznościowe (znajomi, udostępnianie swoich produktów innym domownikom)  
-
-<!-- # Diagram przypadków użycia
-[Diagram](https://drive.google.com/file/d/1JdHCj8W3XwfKXEae4G97gfSRQZvGuAv9/view?usp=drive_link)
-
-# Koncepcja wizualna aplikacji
-[Figma](https://www.figma.com/design/jXnzTljSGhO3NrrnNabjv5/FoodSaver?node-id=0-1&t=vtYVs7qHf3augcY6-1)
-
-# Wymagania funkcjonalne i niefunkcjonalne
-### Wymagania funkcjonalne
-1. Ręczne dodawanie produktu
-
-    Użytkownik może dodać produkt do listy, podając jego nazwę oraz datę ważności. 
-
-2. Lista produktów
-
-    System wyświetla wszystkie dodane produkty posortowane rosnąco według daty ważności — produkty kończące się najwcześniej są na górze listy.
-
-3. Edycja i usuwanie produktów
-
-    Użytkownik może edytować dane dowolnego produktu (nazwę, datę ważności) oraz go usunąć. Usunięcie wymaga potwierdzenia.
-
-4. Powiadomienia o dacie ważności
-
-    System wysyła powiadomienie push, gdy data ważności produktu zbliża się do końca. Domyślny próg to 2 dni przed upływem terminu. Powiadomienie zawiera nazwę produktu i datę ważności.
-
-5. Konfiguracja powiadomień
-
-    Użytkownik może zmienić próg czasowy powiadomień (np. 1, 3 lub 7 dni przed terminem) oraz godzinę ich wysyłania.
-
-6. Baza przepisów
-
-    Aplikacja posiada bazę przepisów kulinarnych zasilaną metodą web scrapingu z zewnętrznych serwisów. Każdy przepis zawiera tytuł, listę składników, kroki przygotowania
-
-7. Propozycje przepisów
-
-    System proponuje przepisy na podstawie produktów aktualnie dostępnych u użytkownika, priorytetyzując te z najkrótszą datą ważności. Co najmniej 50% składników proponowanego przepisu powinno pokrywać się z posiadanymi produktami.
-
-8. Skanowanie paragonów (OCR)
-
-    Użytkownik może sfotografować paragon, a aplikacja automatycznie rozpoznaje nazwy produktów i proponuje ich dodanie do listy. Użytkownik może edytować wyniki przed zapisaniem.
-
-9. Eksport i import przepisów
-
-    Użytkownik może eksportować przepisy do pliku (np. PDF) oraz importować przepisy z pliku.
-
-10. Statystyki
-
-    Aplikacja śledzi i wyświetla statystyki uratowanej żywności: liczbę produktów wykorzystanych przed upływem terminu, szacowaną wartość finansową.
-
-### Opis klas i metod
-
-#### Klasa MyApp
-Główny widżet aplikacji. Konfiguruje MaterialApp, ustawia główny motyw, polską lokalizację oraz definiuje RootScreen jako ekran startowy.
-
-#### Klasa RootScreen
-Główny ekran z BottomNavigationBar.
-
-#### Klasa FoodViewModel
-Zarządza stanem i logiką biznesową dla produktów spożywczych.
-
-- _initAndLoadFoods(): Inicjalizuje bazę danych i ładuje listę produktów.
-
-- addOrUpdateFood() / deleteFood(): Dodaje, aktualizuje lub usuwa produkt z bazy.
-
-- takePicture() / saveImageLocally(): Odpowiada za zrobienie zdjęcia aparatem i zapisanie go w pamięci urządzenia.
-
-- checkAndSetCategory(): Dopasowuje wpisaną przez użytkownika kategorię do predefiniowanej listy.
-
-- getProgressColor(): Zwraca odpowiedni kolor (zielony, żółty, czerwony) na podstawie liczby dni pozostałych do końca terminu ważności.
-
-- goToAddEditFoodScreen(): Obsługuje płynną nawigację z animacją do ekranu dodawania/edycji.
-
-#### Klasa FoodScreen
-Ekran wyświetlający listę produktów.
-
-- _buildContent(): Logika warunkowa wyświetlająca wskaźnik ładowania, komunikaty o błędach, pusty stan lub docelową listę produktów (używając FoodItemCard).
-
-- _buildTopMenu(): Wyświetla pasek z przyciskami do filtrowania i sortowania 
-
-#### Klasa AddEditFoodScreen
-Ekran służący do dodawania nowego lub edycji istniejącego produktu.
-
-- _categorySelector(): Pole tekstowe z autouzupełnianiem kategorii 
-
-- _dateSelectorsRow() / _selectDate(): Interfejs i logika do otwierania kalendarza i wyboru daty zakupu oraz terminu ważności.
-
-- _imagePicker(): Widżet wyświetlający wybrane zdjęcie, domyślną grafikę kategorii lub przycisk do otwarcia aparatu.
-
-- _saveButton(): Waliduje formularz i wywołuje zapis danych w FoodViewModel.
-
-#### Klasa FoodItemCard
-Widżet reprezentujący pojedynczy produkt na liście. Wzbogacony o wskaźnik paska postępu terminu ważności.
-
-- _actionButtons(): Przyciski akcji (edycja, usuwanie) na karcie.
-
-- _expirationStamp(): Znacznik wyświetlany, gdy produkt jest po terminie ważności.
-
-#### Klasa DataBase
-Klasa wykorzystująca wzorzec Singleton, służąca do zarządzania lokalną bazą danych SQLite.
-
-- initializeDB(): Inicjalizacja bazy
-
-- closeDB(): Zamyka połączenie z bazą danych
-
-- _createDatabase(): Wykonuje zapytanie SQL tworzące tabelę na podstawie schematu zdefiniowanego w FoodFields.
-
-- insertFood(): Dodaje nowy produkt do bazy danych. 
-
-- retrieveFood(): Pobiera wszystkie rekordy z bazy i mapuje je na listę obiektów FoodItem.
-
-- deleteFood(): Usuwa produkt z tabeli na podstawie jego unikalnego id.
-
-- updateFood(): Aktualizuje dane wskazanego produktu w bazie danych.
-
-#### Klasa FoodFields
-Klasa pełniąca funkcję słownika ze stałymi 
-
-
-#### Klasa FoodItem
-Główny model danych reprezentujący pojedynczy produkt spożywczy w aplikacji.
-
-- daysLeft (getter): Oblicza i zwraca różnicę w dniach między dzisiejszą datą a datą przydatności do spożycia.
-
-- isExpired (getter): Zwraca wartość true, jeśli daysLeft jest mniejsze od zera (produkt jest po terminie).
-
-- formattedExpirationDate (getter): Formatuje datę ważności do czytelnego tekstu w formacie DD.MM.YYYY.
-
-- remainingLifePercentage (getter): Oblicza ułamek (od 0.0 do 1.0) określający, jaki procent "życia" produktu pozostał od daty dodania do daty ważności, co jest wykorzystywane do renderowania paska postępu.
-
-- fromMap() / toMap(): Metody serializacji i deserializacji. Konwertują surowe dane pobrane z bazy SQLite (Map) na obiekt FoodItem oraz odwrotnie – z obiektu na Map podczas zapisu.
-
-
-### Wymagania niefunkcjonalne
-1. Trwałość danych
-
-    Dane użytkownika są trwale zapisywane lokalnie i nie są tracone po zamknięciu ani restarcie aplikacji.
-
-2. Powiadomienia offline
-
-    Powiadomienia są dostarczane niezależnie od połączenia z Internetem.
-
-3. Działanie bez konta
-
-    Aplikacja nie wymaga rejestracji. Wszystkie funkcje podstawowe działają bez konta użytkownika i bez połączenia z Internetem.
-
-4. Zgodność z platformami
-
-    Aplikacja działa na Androidzie i na iOS
-
-# Testy 
-![testy](https://i.imgur.com/07eJWn1.png)
-
-# Raport ze stosowania metodologii programowania zwinnego
-### Tablica kanban
-
-Praca była organizowana na tablicy Kanban w GitHub Projects z podziałem na trzy kolumny: Todo, In Progress i Done. Każde zadanie było reprezentowane jako osobny element tablicy powiązany z odpowiednim issue. 
-
-#### Tydzień 1
-
-![tablica kanban 1](https://i.imgur.com/5Doq6oi.png)
-
-#### Tydzień 2
-
-![tablica kanban 2](https://i.imgur.com/YZVHdUD.png)
-
-#### Tydzień 3/4
-![tablica kanban 3](https://i.imgur.com/fCUHfkc.png)
-
-### Tydzień 5
-![tablica kanban 4](https://i.imgur.com/Av09ATC.png)
-
-### Tydzień 6
-![tablica kanban 5](https://i.imgur.com/qNJaSM9.png)
-
-### Tydzień 7
-![tablica kanban 6](https://imgur.com/MoloTHQ.png) -->

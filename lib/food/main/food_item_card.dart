@@ -2,7 +2,7 @@ import 'dart:io';
 import 'dart:ui';
 
 import 'package:flutter/material.dart';
-import 'package:foodsaver/db_model/food_item.dart';
+import 'package:foodsaver/database/food_item.dart';
 import 'dart:math' as math;
 
 import 'food_viewmodel.dart';

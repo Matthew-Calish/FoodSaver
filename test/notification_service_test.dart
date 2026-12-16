@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_local_notifications/flutter_local_notifications.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:foodsaver/common/notification_service.dart';
-import 'package:foodsaver/db_model/food_item.dart';
+import 'package:foodsaver/database/food_item.dart';
 import 'package:mocktail/mocktail.dart';
 import 'package:timezone/data/latest.dart' as tz_data;
 import 'package:timezone/timezone.dart' as tz;
@@ -62,7 +62,7 @@ void main() {
       final food = FoodItem(
         id: 1,
         name: 'Milk',
-        dateAdded: DateTime.now(),
+        addedDate: DateTime.now(),
         expirationDate: DateTime.now().add(const Duration(days: 5)),
       );
 
@@ -93,7 +93,7 @@ void main() {
       final food = FoodItem(
         id: null,
         name: 'Milk',
-        dateAdded: DateTime.now(),
+        addedDate: DateTime.now(),
         expirationDate: DateTime.now().add(const Duration(days: 5)),
       );
 
@@ -114,7 +114,7 @@ void main() {
       final food = FoodItem(
         id: 1,
         name: 'Old Milk',
-        dateAdded: DateTime.now().subtract(const Duration(days: 10)),
+        addedDate: DateTime.now().subtract(const Duration(days: 10)),
         expirationDate: DateTime.now().subtract(const Duration(days: 5)),
       );
 

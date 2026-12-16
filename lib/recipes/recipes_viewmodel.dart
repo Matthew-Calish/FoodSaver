@@ -2,9 +2,9 @@ import 'dart:developer' as Logger;
 import 'package:flutter/material.dart';
 import 'package:foodsaver/recipes/selected_recipe_screen.dart';
 import '../common/navigation.dart';
-import '../db_model/repository.dart';
+import '../database/repository.dart';
 import 'package:foodsaver/recipes/filter_options.dart';
-import '../db_model/recipe.dart';
+import '../database/recipe.dart';
 
 class RecipesViewModel extends ChangeNotifier {
   final Repository _repository;
@@ -93,7 +93,7 @@ class RecipesViewModel extends ChangeNotifier {
   }
 
   void goToSelectedRecipeScreen(BuildContext context) {
-    animatedNavigation(
+    slideScreenNavigation(
       context,
       const SelectedRecipeScreen(),
       _selectedRecipeScreenDispose,

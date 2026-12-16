@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:foodsaver/recipes/recipe_card.dart';
 import 'package:provider/provider.dart';
 import '../common/widgets.dart';
-import '../food/food_viewmodel.dart';
+import '../food/main/food_viewmodel.dart';
 import 'package:foodsaver/recipes/filter_options.dart';
 import 'package:foodsaver/recipes/recipes_viewmodel.dart';
 

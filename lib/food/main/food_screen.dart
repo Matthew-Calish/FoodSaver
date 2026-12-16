@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
-import '../common/widgets.dart';
+import '../../common/widgets.dart';
 import 'food_viewmodel.dart';
 import 'food_item_card.dart';
-import 'package:foodsaver/db_model/food_item.dart';
-import 'add&edit_food_screen.dart';
+import 'package:foodsaver/database/food_item.dart';
+import '../add&edit/add&edit_food_screen.dart';
 
 class FoodScreen extends StatelessWidget {
   const FoodScreen({super.key});
@@ -78,7 +78,7 @@ class FoodScreen extends StatelessWidget {
               foodItem: foodItem,
               onEdit: () {
                 viewModel.currentFood = foodItem;
-                viewModel.goToAddEditFoodScreen(context);
+                viewModel.goToEditingFood(context);
               },
               onDelete: () {
                 viewModel.deleteFood(foodItem.id!);
@@ -157,7 +157,7 @@ class FoodScreen extends StatelessWidget {
 
   Widget _mainFloatingButton(BuildContext context, FoodViewModel viewModel){
     return FloatingActionButton(
-      onPressed: () => viewModel.goToAddEditFoodScreen(context),
+      onPressed: () => viewModel.goToAddingFood(context),
       backgroundColor: Colors.green,
       child: const Icon(Icons.add, color: Colors.white),
     );

@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:foodsaver/db_model/recipe.dart';
-import 'package:foodsaver/db_model/repository.dart';
+import 'package:foodsaver/database/recipe.dart';
+import 'package:foodsaver/database/repository.dart';
 import 'package:foodsaver/recipes/filter_options.dart';
 import 'package:foodsaver/recipes/recipes_viewmodel.dart';
 import 'package:mocktail/mocktail.dart';

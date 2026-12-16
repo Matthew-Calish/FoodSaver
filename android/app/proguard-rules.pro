@@ -9,3 +9,7 @@
 # Keep Flutter Local Notifications plugin classes
 -keep class com.dexterous.flutterlocalnotifications.** { *; }
 -keep class com.dexterous.flutterlocalnotifications.models.** { *; }
+
+# Keep TensorFlow Lite / LiteRT JNI classes
+-keep class org.tensorflow.lite.** { *; }
+-keep class com.google.ai.edge.litert.** { *; }

@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:url_launcher/url_launcher.dart';
 import '../common/widgets.dart';
-import '../db_model/recipe.dart';
+import '../database/recipe.dart';
 import 'recipes_viewmodel.dart';
 
 class SelectedRecipeScreen extends StatelessWidget {

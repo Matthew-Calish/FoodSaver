@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'common/navigation.dart';
-import 'food/food_screen.dart';
+import 'food/main/food_screen.dart';
 import 'recipes/recipes_screen.dart';
 import 'settings/settings_screen.dart';
 import 'common/widgets.dart';
@@ -33,7 +33,7 @@ class _RootScreenState extends State<RootScreen> {
         actions: [
           IconButton(
             icon: const Icon(Icons.settings, color: Colors.white),
-            onPressed: () => animatedNavigation(context, const SettingsScreen(), () {}),
+            onPressed: () => slideScreenNavigation(context, const SettingsScreen(), () {}),
           ),
         ],
         backgroundColor: Colors.transparent,
